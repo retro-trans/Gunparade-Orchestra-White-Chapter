@@ -8,15 +8,25 @@ Join the [Retro Trans Discord](https://discord.gg/nZBZfTDfCP) for proofreading a
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.85 is a local test build. Its English text covers story scenes, character biographies, menus and battle interfaces. Some text and graphics still need review.
+[Download v0.8.0](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.0), the first English patch for the Japanese PS2 edition. It covers story scenes, character biographies, menus and battle interfaces. Some text and graphics still need review.
 
 ### Apply
 
-There is no downloadable patch to apply yet. Contributors can [build a test image](docs/editing.md) from their own unmodified Japanese ISO. Start each build from the clean disc image. Save compatibility has not been established.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog, choose **Automatic**, select your clean ISO, choose **Latest** and patch to a new file. Verified with 0.5.28.
+
+For manual installation, download [GPO-White-v0.8.0.xdelta](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.0/GPO-White-v0.8.0.xdelta) and run the following command with your unmodified Japanese disc image named `original.iso`.
+
+```powershell
+xdelta3 -d -s original.iso GPO-White-v0.8.0.xdelta White-Chapter-English.iso
+```
+
+Back up saves and cold boot the patched game. Save compatibility is unverified.
 
 | Source | Size in bytes | SHA-256 |
 | --- | ---: | --- |
 | Japanese PS2 SCPS-15104 | 2,468,544,512 | `20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096` |
+
+The patched ISO has the same size. Its SHA-256 is `fa0695b06f8d3695bde3d362b3dd7e4cd492cd014e2c12c95c96e1a39e26eb7a`.
 
 ## Check the translation
 
@@ -53,6 +63,6 @@ Please keep this fan project free. Players must supply their own copy of the gam
 
 ## Status
 
-The [0.1.85 build](CHANGELOG.md) applied 152,712 translation entries. Another 136 entries use display aliases so the game retains its original lookup keys. Entry counts include UI labels and repeated lines. They are not a measure of story completion.
+The [0.8.0 build](CHANGELOG.md) applied 152,712 translation entries. Another 136 entries use display aliases so the game retains its original lookup keys. Entry counts include UI labels and repeated lines. They are not a measure of story completion.
 
 The biography checks cover 644 English lines. Selected screens have been tested in PCSX2, including the revised letter spacing in the Initial Cast panel. Full playthrough testing and original PS2 hardware testing remain outstanding. A separate human proofreading total is unavailable.
