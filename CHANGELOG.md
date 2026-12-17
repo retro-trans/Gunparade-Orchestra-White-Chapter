@@ -1,5 +1,11 @@
 # White Chapter changelog
 
+## 0.8.0 — first English patch
+
+The full patch targets the original Japanese PS2 disc SCPS-15104. It includes story and biography text, menus, battle interfaces, translated graphics, proportional fonts and optical spacing in large text boxes. The release build omits the local controller debug hook. No earlier public patch or DLC is required.
+
+### Local test history
+
 Local English test builds for SCPS-15104. Versions through 0.1.17 date to 2026-12-15. Each patch uses the original Japanese disc. Use the newest image for testing. Earlier patches are retained for regression checks.
 
 ## 0.1.85 (local debug ISO)
