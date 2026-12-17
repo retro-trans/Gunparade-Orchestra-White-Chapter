@@ -1,0 +1,20 @@
+{
+ "free:0bd958": "*Clear",
+ "free:0bd960": "Clear",
+ "free:0bd968": "*Cloudy",
+ "free:0bd970": "Cloudy",
+ "free:0bd978": "*Snow",
+ "free:0bd980": "Snow",
+ "free:0bd988": "*Day",
+ "free:0bd990": "Day",
+ "free:0bd998": "*Dusk",
+ "free:0bd9a0": "Dusk",
+ "free:0bd9a8": "*Night",
+ "free:0bd9b0": "Night",
+ "free:0bda00": "Uniform",
+ "free:0bda08": "Wardress",
+ "free:0bda18": "Gym Kit",
+ "free:0bda20": "School Swimsuit",
+ "free:0bda30": "Date Swimsuit",
+ "free:0bda40": "Wedding Dress"
+}

@@ -1,0 +1,570 @@
+{
+ "characters": [
+  {
+   "jp": "芝村 舞",
+   "en": "Mai Shibamura",
+   "short": "Mai",
+   "nickname": "Electronic Shrine Maiden",
+   "gender": "female",
+   "role": "Atsushi's partner in Platoon 5121",
+   "voice": "Proud and brilliant, sometimes naive about ordinary life.",
+   "sources": [
+    "10449_GT_ENDDING.TXT",
+    "10917:000e56",
+    "https://www.alfasystem.net/game/gp/character_syoukai.html",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/12.html",
+    "https://reviewne.jp/contents/1783/characters"
+   ]
+  },
+  {
+   "jp": "善行 忠孝",
+   "en": "Tadataka Zengyo",
+   "short": "Zengyo",
+   "nickname": "Chairman Zengyo",
+   "gender": "male",
+   "role": "Platoon 5121 commander",
+   "voice": "Calm and courteous. He puts the lives of his people first.",
+   "sources": [
+    "10667_GT_NOGU_012.TXT",
+    "https://yaruo.fandom.com/wiki/%E5%96%84%E8%A1%8C%E5%BF%A0%E5%AD%9D",
+    "https://reviewne.jp/characters/9781"
+   ]
+  },
+  {
+   "jp": "シマシマ",
+   "en": "Shimashima",
+   "short": "Shimashima",
+   "nickname": null,
+   "gender": null,
+   "role": "Blue Chapter mascot, speaker 319",
+   "voice": "The wind carries a tune or whispers. The narrator interprets the sound tentatively.",
+   "sources": [
+    "10008:001b9a",
+    "10008:002d13",
+    "10008:004bb0",
+    "https://www.alfasystem.net/game/gpo/gpob/wall.html",
+    "https://w.atwiki.jp/storytellermirror/pages/184.html"
+   ]
+  },
+  {
+   "jp": "鷺宮 透子",
+   "en": "Toko Saginomiya",
+   "short": "Toko",
+   "nickname": "the Count",
+   "gender": "female",
+   "role": "Homeroom teacher",
+   "voice": "Introduces herself formally, then mentions her nickname.",
+   "sources": [
+    "09383:0004ef",
+    "09383:0005b9",
+    "https://w.atwiki.jp/gpo_white/pages/162.html",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "芝村 英吏",
+   "en": "Eiri Shibamura",
+   "short": "Eiri",
+   "nickname": null,
+   "gender": "male",
+   "role": "Officer, provisional rank Centurion",
+   "voice": "Gentle smile followed by an abrupt order.",
+   "sources": [
+    "11022 D-04.TXT",
+    "09383:000dc5",
+    "09383:000e92",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "クイーンオブハート",
+   "en": "Queen of Hearts",
+   "short": "Queen",
+   "nickname": "Queen",
+   "gender": null,
+   "role": "Eiri's mount",
+   "voice": null,
+   "sources": [
+    "09383:000e92",
+    "09383:000ef5"
+   ]
+  },
+  {
+   "jp": "結城火焔",
+   "en": "Kaen Yuki",
+   "short": "Kaen",
+   "nickname": null,
+   "gender": "female",
+   "role": "Student soldier in the mountain cavalry",
+   "voice": "Blunt and spirited. Tries to laugh off the pain, then asks for privacy.",
+   "sources": [
+    "11022:005b82",
+    "10157 CS150TXT.BIN, section 2, scenes 010 through 034",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "源健司",
+   "en": "Kenji Gen",
+   "short": "Gen",
+   "nickname": null,
+   "gender": "male",
+   "role": "Student soldier, comrade of Shibamura",
+   "voice": "Blunt and irreverent, with deep affection for his father in the memory scenes.",
+   "sources": [
+    "11022:003994",
+    "10157 CS150TXT.BIN, section 2, scene 024",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "山本 えりす",
+   "en": "Eris Yamamoto",
+   "short": "Eris",
+   "nickname": null,
+   "gender": "female",
+   "role": "Former school broadcaster, now a civilian with the military",
+   "voice": "Playful. Often calls herself Eris.",
+   "sources": [
+    "11022:008d78",
+    "10909:004b6b",
+    "10909:006b5d",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "森 精華",
+   "en": "Seika Mori",
+   "short": "Seika",
+   "nickname": null,
+   "gender": "female",
+   "role": "Mechanic transferred from Platoon 5121",
+   "voice": "Rather awkward, especially when the subject of tutoring comes up.",
+   "sources": [
+    "11022:00a3b0",
+    "https://www.alfasystem.net/game/gp/character_syoukai3.html"
+   ]
+  },
+  {
+   "jp": "茜 大介",
+   "en": "Daisuke Akane",
+   "short": "Daisuke",
+   "nickname": null,
+   "gender": "male",
+   "role": "Soldier transferred from Platoon 5121",
+   "voice": "Sardonic even when helping Sis study.",
+   "sources": [
+    "11022:00a5a5",
+    "10909:006ed5",
+    "https://www.alfasystem.net/game/gp/character_syoukai5.html"
+   ]
+  },
+  {
+   "jp": "大迫 太平",
+   "en": "Taihei Osako",
+   "short": "Osako",
+   "nickname": null,
+   "gender": null,
+   "role": "PE teacher",
+   "voice": "Loud and enthusiastic about exams.",
+   "sources": [
+    "10909:00028d",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://w.atwiki.jp/aniwotawiki/pages/17382.html"
+   ]
+  },
+  {
+   "jp": "柱 空歌",
+   "en": "Kuka Hashira",
+   "short": "Hashira",
+   "nickname": null,
+   "gender": "female",
+   "role": "Student soldier",
+   "voice": "Quietly self-deprecating. Private memories of parental rejection and affection for Gen.",
+   "sources": [
+    "11022:00413a",
+    "09972:000aa5",
+    "09976:000e23",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "斎藤 奈津子",
+   "en": "Natsuko Saito",
+   "short": "Saito",
+   "nickname": null,
+   "gender": "female",
+   "role": "Student soldier raised in care",
+   "voice": "Hesitant in conversation. Her memories of the lab are stark and direct.",
+   "sources": [
+    "11022:004e74",
+    "09972:000b48",
+    "09974:000e15",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "神海 那美",
+   "en": "Nami Komi",
+   "short": "Komi",
+   "nickname": null,
+   "gender": "female",
+   "role": "Nursing student drafted into service",
+   "voice": "Polite, with a fierce sense of duty to patients.",
+   "sources": [
+    "11022:005e32",
+    "09972:000da3",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "田島 順一",
+   "en": "Junichi Tajima",
+   "short": "Tajima",
+   "nickname": null,
+   "gender": "male",
+   "role": "Student soldier from the island",
+   "voice": "Matter-of-fact about extraordinary powers. Admires Takeda for perseverance.",
+   "sources": [
+    "11022:006d0c",
+    "09972:000eba",
+    "09976:001364",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "武田 裕和",
+   "en": "Hirokazu Takeda",
+   "short": "Takeda",
+   "nickname": null,
+   "gender": "male",
+   "role": "Student and martial artist",
+   "voice": "Persistent in training. Tajima admires his willingness to learn from setbacks.",
+   "sources": [
+    "11022:007365",
+    "09976:0012f4",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "田上 由加里",
+   "en": "Yukari Tagami",
+   "short": "Tagami",
+   "nickname": null,
+   "gender": "female",
+   "role": "Conscript and student",
+   "voice": "Studious, eager to earn her father’s approval. The White biography gives Tanoue. The series reference reads Tagami.",
+   "sources": [
+    "11022:007f2a",
+    "09972:000fbb",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "石塚 弘",
+   "en": "Hiroshi Ishizuka",
+   "short": "Ishizuka",
+   "nickname": null,
+   "gender": "male",
+   "role": "Fisherman’s son who joined the military",
+   "voice": "Deeply attached to his sister. Bitter about the island after losing her.",
+   "sources": [
+    "11022:008a5d",
+    "09972:001128",
+    "09972:00120c",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "大塚 浩二",
+   "en": "Koji Otsuka",
+   "short": "Otsuka",
+   "nickname": null,
+   "gender": "male",
+   "role": "Island student, Kanako’s fiancé",
+   "voice": "Unconcerned about his grades. Lost his fiancée in an accident.",
+   "sources": [
+    "11022:009054",
+    "09974:0015bc",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "中山 千恵",
+   "en": "Chie Nakayama",
+   "short": "Nakayama",
+   "nickname": null,
+   "gender": "female",
+   "role": "Conscript and aspiring singer",
+   "voice": "Frightened of losing her identity in her alternate memories.",
+   "sources": [
+    "11022:00934d",
+    "09972:00126d",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+   ]
+  },
+  {
+   "jp": "金城 美姫",
+   "en": "Miki Kinjo",
+   "short": "Kinjo",
+   "nickname": null,
+   "gender": "female",
+   "role": "Student soldier",
+   "voice": "Bold, inspired by her grandfather.",
+   "sources": [
+    "11247:000cef",
+    "09359",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "深澤 正俊",
+   "en": "Masatoshi Fukazawa",
+   "short": "Fukazawa",
+   "nickname": null,
+   "gender": "male",
+   "role": "Mechanic",
+   "voice": "A skilled mechanic absorbed in his hobbies.",
+   "sources": [
+    "11247:000e54",
+    "09359",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "紅・エステル・ヴァラ",
+   "en": "Hoan Estel Vara",
+   "short": "Hoan",
+   "nickname": null,
+   "gender": "female",
+   "role": "Raiden rider",
+   "voice": "Reserved and still learning Japanese.",
+   "sources": [
+    "11247:00113b",
+    "09359",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ],
+   "note": "Provisional romanization based on the reading and the hoan code in CHR001."
+  },
+  {
+   "jp": "牧原 倖",
+   "en": "Yuki Makihara",
+   "short": "Yuki",
+   "nickname": null,
+   "gender": "male",
+   "role": "Raiden rider",
+   "voice": "Bookish former prodigy who retreats into fantasy.",
+   "sources": [
+    "11247:0011b2",
+    "09359",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "牧原 輝春",
+   "en": "Hikaru Makihara",
+   "short": "Hikaru",
+   "nickname": null,
+   "gender": "female",
+   "role": "Yuki's younger twin sister",
+   "voice": "Cool and fiercely protective of her brother.",
+   "sources": [
+    "11247:00122e",
+    "09359",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "風間 東二",
+   "en": "Toji Kazama",
+   "short": "Kazama",
+   "nickname": null,
+   "gender": "male",
+   "role": "Sergeant and instructor",
+   "voice": "Stern career soldier with a soft spot for spirited students.",
+   "sources": [
+    "11247:0013a7",
+    "09359",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "佐久間 誠司",
+   "en": "Seiji Sakuma",
+   "short": "Sakuma",
+   "nickname": null,
+   "gender": "male",
+   "role": "Student soldier",
+   "voice": "Foul-mouthed braggart with an honest heart.",
+   "sources": [
+    "11247:001d76",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "辻野 友美",
+   "en": "Tomomi Tsujino",
+   "short": "Tsujino",
+   "nickname": null,
+   "gender": "female",
+   "role": "Island student and runner",
+   "voice": "Determined to stay cheerful through the war.",
+   "sources": [
+    "11247:001f65",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ],
+   "aliases": [
+    "辻野 知美"
+   ]
+  },
+  {
+   "jp": "鈴木 俊郎",
+   "en": "Toshiro Suzuki",
+   "short": "Suzuki",
+   "nickname": null,
+   "gender": "male",
+   "role": "Student soldier",
+   "voice": "A single-minded gourmet.",
+   "sources": [
+    "11247:001ff1",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "松尾 健太郎",
+   "en": "Kentaro Matsuo",
+   "short": "Matsuo",
+   "nickname": null,
+   "gender": "male",
+   "role": "Student soldier",
+   "voice": "An optimist who dreams big and avoids hard work.",
+   "sources": [
+    "11247:002061",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "小野 真義",
+   "en": "Masayoshi Ono",
+   "short": "Ono",
+   "nickname": "Maggie",
+   "gender": "male",
+   "role": "Youngest member of the platoon",
+   "voice": "Upbeat, quick to cry and eager to seem mature.",
+   "sources": [
+    "11247:0021df",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "古関 里美",
+   "en": "Satomi Kozeki",
+   "short": "Kozeki",
+   "nickname": null,
+   "gender": "female",
+   "role": "Ono's self-appointed guardian",
+   "voice": "Fond of ribbons and curls, deeply caring.",
+   "sources": [
+    "11247:00226b",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "篠山 瀬利恵",
+   "en": "Serie Shinoyama",
+   "short": "Shinoyama",
+   "nickname": null,
+   "gender": "female",
+   "role": "Student soldier",
+   "voice": "Curious about romance.",
+   "sources": [
+    "11247:0024ce",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "永野 英太郎",
+   "en": "Eitaro Nagano",
+   "short": "Nagano",
+   "nickname": null,
+   "gender": "male",
+   "role": "Officer formerly under Ishizuka",
+   "voice": "Follows military regulations to the letter.",
+   "sources": [
+    "11247:00254b",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "嶋 丈晴",
+   "en": "Takeharu Shima",
+   "short": "Shima",
+   "nickname": null,
+   "gender": "male",
+   "role": "Mechanic and designer",
+   "voice": "Insatiably curious, with an unusual way of speaking.",
+   "sources": [
+    "11247:0025d4",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ],
+   "aliases": [
+    "島 丈晴"
+   ]
+  },
+  {
+   "jp": "都 綾子",
+   "en": "Ayako Miyako",
+   "short": "Miyako",
+   "nickname": null,
+   "gender": "female",
+   "role": "School doctor",
+   "voice": "Calm and adept at brushing off advances.",
+   "sources": [
+    "11247:00265c",
+    "09360",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "https://www.b-ch.com/titles/438/"
+   ]
+  },
+  {
+   "jp": "若宮 康光",
+   "en": "Yasumitsu Wakamiya",
+   "short": "Wakamiya",
+   "nickname": null,
+   "gender": "male",
+   "role": "Scout in the 5121st Platoon",
+   "voice": "Friendly veteran. Makes his declaration with emphatic military formality.",
+   "sources": [
+    "10077:003028",
+    "09360:006c77",
+    "https://w.atwiki.jp/sakaki-gunparade/pages/12.html",
+    "https://reviewne.jp/characters/9782",
+    "https://www.tvguide.com/tvshows/gunparade-march/cast/1030077883/"
+   ]
+  }
+ ]
+}

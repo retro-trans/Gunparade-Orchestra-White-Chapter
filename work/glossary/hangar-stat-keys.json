@@ -1,0 +1,65 @@
+{
+ "ee:281fb0": {
+  "en": "Experience",
+  "sites": [
+   "0x492cc"
+  ]
+ },
+ "ee:2a4fa8": {
+  "en": "Stamina",
+  "sites": [
+   "0x1b12c4",
+   "0x1b12e8"
+  ]
+ },
+ "ee:2a4fb0": {
+  "en": "Energy",
+  "sites": [
+   "0x1b1354",
+   "0x1b1378"
+  ]
+ },
+ "ee:2a4fb8": {
+  "en": "Morale",
+  "sites": [
+   "0x1b13e4",
+   "0x1b1408"
+  ]
+ },
+ "ee:2a5088": {
+  "en": "Proficiency",
+  "sites": [
+   "0x1b308c",
+   "0x1b4114"
+  ]
+ },
+ "ee:2a5090": {
+  "en": "Influence",
+  "sites": [
+   "0x1b36e4",
+   "0x1b4178",
+   "0x1b4354"
+  ]
+ },
+ "ee:2a5248": {
+  "en": "Stamina",
+  "sites": [
+   "0x1b6220",
+   "0x1b6244"
+  ]
+ },
+ "ee:2a5250": {
+  "en": "Energy",
+  "sites": [
+   "0x1b62b0",
+   "0x1b62d4"
+  ]
+ },
+ "ee:2a5258": {
+  "en": "Morale",
+  "sites": [
+   "0x1b6340",
+   "0x1b6364"
+  ]
+ }
+}

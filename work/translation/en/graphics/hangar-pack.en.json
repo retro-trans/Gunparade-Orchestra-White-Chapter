@@ -1,0 +1,6 @@
+{
+ "roles": ["Tank","Air","Rush","Recon","Snipe","Arty.","Medic"],
+ "fields": ["Arms","Weapon info","Class limit","Status","Class","Skill req.","Durability","Modifier","State","Pilot","Mag","Load","Hangar stock"],
+ "actions": ["OK","Back","Change","Info","Discard","Select","Remove","Select gear","Reload","End"],
+ "cost": ["Cost","Influence"]
+}

@@ -1,0 +1,43 @@
+{
+ "source": "OVL_FREE.BIN 0xbd958 through 0xbda40",
+ "terms": {
+  "晴れ": "Clear",
+  "＊晴れ": "*Clear",
+  "曇り": "Cloudy",
+  "＊曇り": "*Cloudy",
+  "雪": "Snow",
+  "＊雪": "*Snow",
+  "昼": "Day",
+  "＊昼": "*Day",
+  "夕方": "Evening",
+  "＊夕方": "*Evening",
+  "夜": "Night",
+  "＊夜": "*Night",
+  "制服": "School Uniform",
+  "ウォードレス": "Wardress",
+  "体操服": "Gym Clothes",
+  "体育水着": "School Swimsuit",
+  "デート水着": "Date Swimsuit",
+  "ウェディング": "Wedding Dress"
+ },
+ "menu": {
+  "晴れ": "Clear",
+  "＊晴れ": "*Clear",
+  "曇り": "Cloudy",
+  "＊曇り": "*Cloudy",
+  "雪": "Snow",
+  "＊雪": "*Snow",
+  "昼": "Day",
+  "＊昼": "*Day",
+  "夕方": "Dusk",
+  "＊夕方": "*Dusk",
+  "夜": "Night",
+  "＊夜": "*Night",
+  "制服": "Uniform",
+  "ウォードレス": "Wardress",
+  "体操服": "Gym Kit",
+  "体育水着": "School Swimsuit",
+  "デート水着": "Date Swimsuit",
+  "ウェディング": "Wedding Dress"
+ }
+}

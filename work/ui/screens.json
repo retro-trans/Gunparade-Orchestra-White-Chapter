@@ -1,0 +1,5705 @@
+{
+ "frame": [
+  640,
+  480
+ ],
+ "unit": "pixels",
+ "bounds": "[left, top, width, height], estimates from original PCSX2 state screenshots",
+ "fontHeight": 24,
+ "linePitch": 28,
+ "screens": [
+  {
+   "file": "title.png",
+   "state": "v014_title_20261215_191409_897093",
+   "areas": [
+    {
+     "label": "New Game",
+     "id": "ee:287a28",
+     "rect": [
+      48,
+      69,
+      192,
+      34
+     ],
+     "origin": [
+      68,
+      76
+     ]
+    },
+    {
+     "label": "Continue",
+     "id": "ee:287a38",
+     "rect": [
+      48,
+      111,
+      192,
+      35
+     ],
+     "origin": [
+      68,
+      118
+     ]
+    }
+   ]
+  },
+  {
+   "file": "story.png",
+   "state": "v014_story_20261215_191417_691745",
+   "areas": [
+    {
+     "label": "Story Type",
+     "id": "ee:287e90",
+     "rect": [
+      30,
+      23,
+      560,
+      26
+     ]
+    },
+    {
+     "label": "War Log",
+     "ids": [
+      "11247:00004b",
+      "11247:00019a",
+      "11247:000311",
+      "ee:287a58"
+     ],
+     "rect": [
+      48,
+      69,
+      356,
+      34
+     ]
+    },
+    {
+     "label": "Help",
+     "ids": [
+      "11247:000057",
+      "11247:0001a6",
+      "11247:00031d"
+     ],
+     "rect": [
+      48,
+      364,
+      550,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "file": "cast.png",
+   "state": "v014_cast_20261215_191422_135849",
+   "areas": [
+    {
+     "label": "Initial Cast",
+     "id": "ee:287ee0",
+     "rect": [
+      30,
+      23,
+      560,
+      26
+     ]
+    },
+    {
+     "label": "Name, lookup key held back",
+     "id": "11247:000455",
+     "rect": [
+      174,
+      86,
+      249,
+      35
+     ]
+    },
+    {
+     "label": "Profile",
+     "ids": [
+      "11247:000464",
+      "11247:00158f",
+      "11247:0028cf"
+     ],
+     "rect": [
+      48,
+      335,
+      550,
+      82
+     ],
+     "maxLines": 3
+    }
+   ]
+  },
+  {
+   "file": "opening.png",
+   "state": "v014_caption9_20261215_191624_019708",
+   "areas": [
+    {
+     "label": "K1 narration, three-line sample",
+     "id": "11072:00026e",
+     "rect": [
+      43,
+      217,
+      452,
+      82
+     ],
+     "maxAsciiPerLine": 46,
+     "layout": "Vertical position varies by caption"
+    }
+   ]
+  },
+  {
+   "file": "opening-k3.png",
+   "state": "v015_fixed_wrap_b_20261215_192840_701770",
+   "areas": [
+    {
+     "label": "K3 narration, corrected word break",
+     "id": "11076:0007f0",
+     "rect": [
+      43,
+      178,
+      452,
+      194
+     ],
+     "maxAsciiPerLine": 46
+    }
+   ]
+  },
+  {
+   "file": "ami.png",
+   "state": "v017_ami_birth_20261215_202255_533520",
+   "areas": [
+    {
+     "label": "Ami's biography",
+     "rect": [
+      48,
+      334,
+      550,
+      82
+     ],
+     "ids": [
+      "11022:000494",
+      "11022:0004b1",
+      "11022:0004d0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "assignment.png",
+   "state": "v017_ami_briefing_20261215_202337_294383",
+   "areas": [
+    {
+     "label": "Assignment with a substituted name",
+     "rect": [
+      48,
+      158,
+      544,
+      140
+     ],
+     "ids": [
+      "09654:000091",
+      "09654:00009d",
+      "09654:0000c3",
+      "09654:0000ec"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "briefing.png",
+   "state": "v017_officer_en_20261215_202358_532956",
+   "areas": [
+    {
+     "label": "Officer's dialogue",
+     "rect": [
+      48,
+      323,
+      530,
+      82
+     ],
+     "ids": [
+      "09654:000135",
+      "09654:00015e",
+      "09654:000181"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "choice.png",
+   "state": "v017_choice_second_20261215_202425_257411",
+   "areas": [
+    {
+     "label": "Inactive answer",
+     "rect": [
+      56,
+      86,
+      256,
+      38
+     ],
+     "ids": [
+      "09653:000f4a"
+     ]
+    },
+    {
+     "label": "Highlighted answer",
+     "rect": [
+      68,
+      127,
+      363,
+      36
+     ],
+     "ids": [
+      "09653:000f62"
+     ]
+    },
+    {
+     "label": "Question",
+     "rect": [
+      48,
+      357,
+      540,
+      28
+     ],
+     "ids": [
+      "09653:000f34"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "first-impression.png",
+   "state": "v017_sora_menu_20261215_202534_995627",
+   "areas": [
+    {
+     "label": "Title with name",
+     "rect": [
+      36,
+      17,
+      540,
+      27
+     ],
+     "ids": [
+      "09653:0015ce"
+     ]
+    },
+    {
+     "label": "Six choices at 38 pixel intervals",
+     "rect": [
+      56,
+      88,
+      268,
+      230
+     ],
+     "ids": [
+      "09653:001634",
+      "09653:00164a",
+      "09653:00165a",
+      "09653:00166a",
+      "09653:00167a",
+      "09653:001692"
+     ]
+    },
+    {
+     "label": "Prompt with name",
+     "rect": [
+      48,
+      355,
+      540,
+      28
+     ],
+     "ids": [
+      "09653:0015f0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "relationships.png",
+   "state": "v018_relations_20261215_203437_709589",
+   "areas": [
+    {
+     "label": "Panel title",
+     "rect": [
+      36,
+      17,
+      540,
+      28
+     ],
+     "id": "free:0c1a70"
+    },
+    {
+     "label": "Ami's opinion",
+     "rect": [
+      32,
+      359,
+      190,
+      39
+     ],
+     "id": "free:0c16a8"
+    },
+    {
+     "label": "Pair assessment",
+     "rect": [
+      238,
+      359,
+      164,
+      39
+     ],
+     "id": "free:0c1938"
+    },
+    {
+     "label": "Sora's opinion",
+     "rect": [
+      418,
+      359,
+      190,
+      39
+     ],
+     "id": "free:0c16a8"
+    }
+   ]
+  },
+  {
+   "file": "homeroom.png",
+   "state": "v019_homeroom_full_20261215_205139_258980",
+   "areas": [
+    {
+     "label": "First homeroom",
+     "rect": [
+      48,
+      323,
+      540,
+      82
+     ],
+     "ids": [
+      "10157:000394",
+      "10157:0003bd"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "lesson.png",
+   "state": "v019_purpose_20261215_205219_624551",
+   "areas": [
+    {
+     "label": "Three-line lesson",
+     "rect": [
+      48,
+      323,
+      540,
+      82
+     ],
+     "ids": [
+      "10157:000581",
+      "10157:0005aa",
+      "10157:0005bd"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "commander.png",
+   "state": "v019_lead_20261215_205229_227666",
+   "areas": [
+    {
+     "label": "Runtime surname",
+     "rect": [
+      48,
+      323,
+      540,
+      82
+     ],
+     "ids": [
+      "10157:0025d7",
+      "10157:0025f5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "school-map-key.png",
+   "state": "v019_map_key_20261215_205406_443094",
+   "areas": [
+    {
+     "label": "SELECT button in a sentence",
+     "rect": [
+      48,
+      323,
+      540,
+      82
+     ],
+     "ids": [
+      "10157:002f6f",
+      "10157:002f94",
+      "10157:002fad"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "period-one.png",
+   "state": "v0110_announcement_20261215_211949_897857",
+   "areas": [
+    {
+     "label": "Period and subject",
+     "rect": [
+      48,
+      322,
+      539,
+      32
+     ],
+     "ids": [
+      "10035:00084b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "attendance.png",
+   "state": "v0110_physics_20261215_211954_794461",
+   "areas": [
+    {
+     "label": "Heading",
+     "rect": [
+      36,
+      16,
+      250,
+      30
+     ],
+     "ids": [
+      "10180:0aa517"
+     ]
+    },
+    {
+     "label": "Attendance duration",
+     "rect": [
+      55,
+      88,
+      270,
+      76
+     ],
+     "ids": [
+      "10180:0aa538",
+      "10180:0aa5b8"
+     ]
+    },
+    {
+     "label": "Normal effort explanation",
+     "rect": [
+      47,
+      353,
+      542,
+      61
+     ],
+     "ids": [
+      "10180:0aa556"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "class-effort.png",
+   "state": "v0110_effort_20261215_212004_023921",
+   "areas": [
+    {
+     "label": "Effort",
+     "rect": [
+      55,
+      88,
+      270,
+      115
+     ],
+     "ids": [
+      "10180:0aa6d1",
+      "10180:0aa6e9",
+      "10180:0aa6ff"
+     ]
+    },
+    {
+     "label": "Subject with question",
+     "rect": [
+      47,
+      353,
+      542,
+      32
+     ],
+     "ids": [
+      "10180:0a9551",
+      "10180:0aa693"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "physics-score.png",
+   "state": "v0110_class_score_20261215_212023_662529",
+   "areas": [
+    {
+     "label": "Disappointing result",
+     "rect": [
+      47,
+      298,
+      542,
+      32
+     ],
+     "ids": [
+      "10035:000428"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "break-choice.png",
+   "state": "v0110_between_20261215_212048_040083",
+   "areas": [
+    {
+     "label": "Break choices",
+     "rect": [
+      55,
+      88,
+      270,
+      76
+     ],
+     "ids": [
+      "10180:0ac2c0",
+      "10180:0ac2dc"
+     ]
+    },
+    {
+     "label": "Break prompt",
+     "rect": [
+      47,
+      353,
+      542,
+      32
+     ],
+     "ids": [
+      "10180:0ac2a8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "all-periods.png",
+   "state": "v0110_all_start_20261215_212123_917580",
+   "areas": [
+    {
+     "label": "Wednesday subjects",
+     "rect": [
+      47,
+      331,
+      542,
+      60
+     ],
+     "ids": [
+      "10035:0009fa",
+      "10035:000a0c",
+      "10180:0a9551",
+      "10180:0a955a",
+      "10180:0a94de",
+      "10180:0a9569"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "morning-over.png",
+   "state": "v0110_morning_end_20261215_212219_804097",
+   "areas": [
+    {
+     "label": "Morning classes",
+     "rect": [
+      47,
+      331,
+      542,
+      32
+     ],
+     "ids": [
+      "10035:00092e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "hunger.png",
+   "state": "v0110_hunger_20261215_212235_313232",
+   "areas": [
+    {
+     "label": "Lunch hint",
+     "rect": [
+      47,
+      331,
+      542,
+      60
+     ],
+     "ids": [
+      "10035:000a80",
+      "10035:000aad"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-score.png",
+   "state": "v0111_score_20261215_212912_871443",
+   "areas": [
+    {
+     "label": "Influence, Stamina, Energy",
+     "rect": [
+      71,
+      331,
+      144,
+      90
+     ],
+     "ids": [
+      "ee:2817b8",
+      "ee:281738",
+      "ee:281740"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-knowledge.png",
+   "state": "v0111_knowledge_20261215_212920_698872",
+   "areas": [
+    {
+     "label": "Military Affairs, World Affairs, Gossip",
+     "rect": [
+      71,
+      331,
+      144,
+      90
+     ],
+     "ids": [
+      "ee:281750",
+      "ee:281760",
+      "ee:281770"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-history.png",
+   "state": "v0111_history_20261215_212924_750492",
+   "areas": [
+    {
+     "label": "History",
+     "rect": [
+      71,
+      331,
+      144,
+      30
+     ],
+     "ids": [
+      "ee:281780"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-traits.png",
+   "state": "v0111_traits_20261215_212928_691224",
+   "areas": [
+    {
+     "label": "Athletics, Charm, Dexterity",
+     "rect": [
+      71,
+      331,
+      144,
+      90
+     ],
+     "ids": [
+      "ee:281748",
+      "ee:281790",
+      "ee:281798"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "study-result.png",
+   "state": "v0111_one_score_20261215_213538_734334",
+   "areas": [
+    {
+     "label": "Physics grade",
+     "rect": [
+      47,
+      299,
+      542,
+      30
+     ],
+     "ids": [
+      "10035:000428"
+     ]
+    },
+    {
+     "label": "Military Affairs and Influence",
+     "rect": [
+      71,
+      331,
+      144,
+      60
+     ],
+     "ids": [
+      "ee:281750",
+      "ee:2817b8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "school-calendar.png",
+   "state": "v0113_calendar_20261215_220244_920231",
+   "areas": [
+    {
+     "label": "December 1 and Wednesday, with snow",
+     "rect": [
+      94,
+      223,
+      225,
+      33
+     ],
+     "ids": [
+      "free:0c3628",
+      "free:0c3660",
+      "free:0c3670",
+      "free:0c3678",
+      "free:0c3680",
+      "free:0c3688",
+      "free:0bf8a8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "school-entrance.png",
+   "state": "v0113_check_walk_20261215_220408_676711",
+   "areas": [
+    {
+     "label": "Main Entrance in the HUD",
+     "rect": [
+      473,
+      18,
+      149,
+      35
+     ],
+     "ids": [
+      "00283:00147d"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "school-hall.png",
+   "state": "v0113_hall_20261215_220418_001441",
+   "areas": [
+    {
+     "label": "Hall with floor number",
+     "rect": [
+      546,
+      19,
+      69,
+      34
+     ],
+     "ids": [
+      "00283:00084e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "map-classroom.png",
+   "state": "v0113_map_20261215_220717_403359",
+   "areas": [
+    {
+     "label": "Gate through Cafeteria",
+     "rect": [
+      20,
+      65,
+      220,
+      347
+     ],
+     "ids": [
+      "free:0bfd38",
+      "free:0bfd48",
+      "free:0bfd60",
+      "free:0bfd78",
+      "free:0bfd88",
+      "free:0bfd98",
+      "free:0bfdb0",
+      "free:0bfdc0",
+      "free:0bfdd0",
+      "free:0bfde0",
+      "free:0bfdf8",
+      "free:0bfe10",
+      "free:0bfe20",
+      "free:0bfe30"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "map-back-gate.png",
+   "state": "v0113_map_end_20261215_220727_986256",
+   "areas": [
+    {
+     "label": "Comms Room through Back Gate",
+     "rect": [
+      20,
+      65,
+      220,
+      347
+     ],
+     "ids": [
+      "free:0bfdd0",
+      "free:0bfde0",
+      "free:0bfdf8",
+      "free:0bfe10",
+      "free:0bfe20",
+      "free:0bfe30",
+      "free:0bfe40",
+      "free:0bfe50",
+      "free:0bfe68",
+      "free:0bfe80",
+      "free:0bfea0",
+      "free:0bfec0",
+      "free:0bfed0",
+      "free:0bfee8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "map-home.png",
+   "state": "v0113_map_home_20261215_220737_391933",
+   "areas": [
+    {
+     "label": "Cafeteria through Home",
+     "rect": [
+      20,
+      65,
+      220,
+      347
+     ],
+     "ids": [
+      "free:0bfe30",
+      "free:0bfe40",
+      "free:0bfe50",
+      "free:0bfe68",
+      "free:0bfe80",
+      "free:0bfea0",
+      "free:0bfec0",
+      "free:0bfed0",
+      "free:0bfee8",
+      "free:0bfef8",
+      "free:0bff08",
+      "free:0bff18",
+      "free:0bff30",
+      "free:0bff48"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "homeroom-title.png",
+   "state": "v0114_heading5080_20261215_223445_600063",
+   "areas": [
+    {
+     "label": "Homeroom title",
+     "rect": [
+      268,
+      223,
+      101,
+      34
+     ],
+     "ids": [
+      "10180:0b9688"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "map-heading.png",
+   "state": "v0114_map_20261215_223409_744408",
+   "areas": [
+    {
+     "label": "Map heading",
+     "rect": [
+      32,
+      15,
+      48,
+      31
+     ],
+     "ids": [
+      "free:0be868"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "chat-topic.png",
+   "state": "v0117_topic_20261215_235739_212519",
+   "areas": [
+    {
+     "label": "Chat heading",
+     "rect": [
+      32,
+      14,
+      61,
+      32
+     ],
+     "ids": [
+      "10180:00243e"
+     ]
+    },
+    {
+     "label": "Available topics",
+     "rect": [
+      55,
+      84,
+      274,
+      120
+     ],
+     "ids": [
+      "10180:000370",
+      "10180:0003b0",
+      "10180:00040e"
+     ]
+    },
+    {
+     "label": "Topic help",
+     "rect": [
+      44,
+      351,
+      473,
+      61
+     ],
+     "ids": [
+      "10180:002450"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "chat-weather.png",
+   "state": "v0117_weather_20261215_235748_335714",
+   "areas": [
+    {
+     "label": "Ami brings up the weather",
+     "rect": [
+      46,
+      318,
+      254,
+      36
+     ],
+     "ids": [
+      "10008:000675",
+      "10180:0003b0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "chat-weatherstory.png",
+   "state": "v0117_weatherstory_20261215_235755_481197",
+   "areas": [
+    {
+     "label": "Speaker and topic substitution",
+     "rect": [
+      44,
+      327,
+      408,
+      39
+     ],
+     "ids": [
+      "10008:000695",
+      "10180:000ce9"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "chat-momokaanswer.png",
+   "state": "v0117_momokaanswer_20261215_235803_766657",
+   "areas": [
+    {
+     "label": "Momoka agrees",
+     "rect": [
+      44,
+      318,
+      146,
+      61
+     ],
+     "ids": [
+      "10008:00244e",
+      "10008:00245d"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "chat-result.png",
+   "state": "v0117_chatresult_20261215_235815_617260",
+   "areas": [
+    {
+     "label": "Momoka listens",
+     "rect": [
+      44,
+      328,
+      270,
+      61
+     ],
+     "ids": [
+      "10008:002e3e",
+      "10008:002e5e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "conversation-pair.png",
+   "state": "v0118_pair_20261216_003531_441707",
+   "areas": [
+    {
+     "label": "Individual lunch invitation",
+     "rect": [
+      33,
+      14,
+      181,
+      34
+     ],
+     "ids": [
+      "10179:0018a4"
+     ]
+    },
+    {
+     "label": "Available replies",
+     "rect": [
+      55,
+      83,
+      275,
+      122
+     ],
+     "ids": [
+      "10179:001900",
+      "10179:0019b8",
+      "10179:001a14"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "conversation-declined.png",
+   "state": "v0118_declined_20261216_003543_113856",
+   "areas": [
+    {
+     "label": "Ami declines lunch",
+     "rect": [
+      33,
+      13,
+      91,
+      31
+     ],
+     "ids": [
+      "10179:001a14"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "conversation-commands.png",
+   "state": "v0118_commands_20261216_003646_839944",
+   "areas": [
+    {
+     "label": "Commands heading",
+     "rect": [
+      33,
+      13,
+      101,
+      31
+     ],
+     "ids": [
+      "ee:2821a0"
+     ]
+    },
+    {
+     "label": "Available commands",
+     "rect": [
+      55,
+      84,
+      275,
+      236
+     ],
+     "ids": [
+      "10179:000298",
+      "10179:0018a4",
+      "10179:001e9e",
+      "10179:002328",
+      "10179:002724",
+      "10179:003094"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "conversation-chats.png",
+   "state": "v0118_chats_20261216_003700_873694",
+   "areas": [
+    {
+     "label": "Chat heading",
+     "rect": [
+      32,
+      14,
+      61,
+      32
+     ],
+     "ids": [
+      "10180:00243e"
+     ]
+    },
+    {
+     "label": "Available topics",
+     "rect": [
+      55,
+      84,
+      274,
+      120
+     ],
+     "ids": [
+      "10180:000370",
+      "10180:0003b0",
+      "10180:00040e"
+     ]
+    },
+    {
+     "label": "Topic help",
+     "rect": [
+      44,
+      351,
+      473,
+      61
+     ],
+     "ids": [
+      "10180:002450"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "conversation-lessonsline.png",
+   "state": "v0118_lessonsline_20261216_003708_491726",
+   "areas": [
+    {
+     "label": "Ami brings up lessons",
+     "rect": [
+      44,
+      317,
+      205,
+      36
+     ],
+     "ids": [
+      "10008:000675",
+      "10180:000370"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-ask.png",
+   "state": "v0119_ask_20261216_010425_988433",
+   "areas": [
+    {
+     "label": "Lunch together",
+     "rect": [
+      32,
+      12,
+      183,
+      34
+     ],
+     "ids": [
+      "10179:0018a4"
+     ]
+    },
+    {
+     "label": "Ami asks for a moment",
+     "rect": [
+      44,
+      317,
+      250,
+      61
+     ],
+     "ids": [
+      "10088:000608",
+      "10088:00061f"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-lunchask.png",
+   "state": "v0119_lunchask_20261216_010430_368526",
+   "areas": [
+    {
+     "label": "Ami invites Ueda to lunch",
+     "rect": [
+      44,
+      318,
+      354,
+      62
+     ],
+     "ids": [
+      "10088:00063e",
+      "10088:000657"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-reply.png",
+   "state": "v0119_reply_20261216_010438_682012",
+   "areas": [
+    {
+     "label": "Ueda accepts",
+     "rect": [
+      44,
+      317,
+      263,
+      36
+     ],
+     "ids": [
+      "10088:001cd6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-arrival.png",
+   "state": "v0119_arrival_20261216_010449_373668",
+   "areas": [
+    {
+     "label": "Lunch together",
+     "rect": [
+      32,
+      12,
+      183,
+      34
+     ],
+     "ids": [
+      "10179:0018a4"
+     ]
+    },
+    {
+     "label": "Confirm shared lunch",
+     "rect": [
+      55,
+      84,
+      275,
+      45
+     ],
+     "ids": [
+      "10179:00195c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-menu.png",
+   "state": "v0119_menu_20261216_010502_912170",
+   "areas": [
+    {
+     "label": "Cafeteria greeting",
+     "rect": [
+      44,
+      317,
+      90,
+      36
+     ],
+     "ids": [
+      "10088:002425"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-comment.png",
+   "state": "v0119_comment_20261216_010542_454716",
+   "areas": [
+    {
+     "label": "Ueda enjoys his meal",
+     "rect": [
+      44,
+      317,
+      321,
+      88
+     ],
+     "ids": [
+      "10088:003b0d",
+      "10088:003b1c",
+      "10088:003b35"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-delicious.png",
+   "state": "v0119_delicious_20261216_010559_070465",
+   "areas": [
+    {
+     "label": "Ami enjoys her meal",
+     "rect": [
+      44,
+      317,
+      270,
+      88
+     ],
+     "ids": [
+      "10088:0027e6",
+      "10088:0027f9",
+      "10088:002812"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "meal-narration.png",
+   "state": "v0119_narration_20261216_010603_996244",
+   "areas": [
+    {
+     "label": "Shared lunch result",
+     "rect": [
+      44,
+      297,
+      308,
+      35
+     ],
+     "ids": [
+      "10088:006386"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "shop-replaymeal.png",
+   "state": "v0120_replaymeal_20261216_011829_690596",
+   "areas": [
+    {
+     "label": "Cafeteria title",
+     "rect": [
+      32,
+      13,
+      106,
+      32
+     ],
+     "ids": [
+      "ee:28c9f8"
+     ]
+    },
+    {
+     "label": "Menu items",
+     "rect": [
+      54,
+      84,
+      274,
+      236
+     ],
+     "ids": [
+      "ee:284598",
+      "ee:2845a8",
+      "ee:2845b0",
+      "ee:2845c0",
+      "ee:2845c8",
+      "ee:2845d0"
+     ]
+    },
+    {
+     "label": "Jumbo Set Meal recovery",
+     "rect": [
+      44,
+      350,
+      273,
+      36
+     ],
+     "ids": [
+      "ee:2846c0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "shop-replaycurry.png",
+   "state": "v0120_replaycurry_20261216_011840_137192",
+   "areas": [
+    {
+     "label": "Cafeteria title",
+     "rect": [
+      32,
+      13,
+      106,
+      32
+     ],
+     "ids": [
+      "ee:28c9f8"
+     ]
+    },
+    {
+     "label": "Menu items",
+     "rect": [
+      54,
+      84,
+      274,
+      236
+     ],
+     "ids": [
+      "ee:284598",
+      "ee:2845a8",
+      "ee:2845b0",
+      "ee:2845c0",
+      "ee:2845c8",
+      "ee:2845d0"
+     ]
+    },
+    {
+     "label": "Curry recovery",
+     "rect": [
+      44,
+      350,
+      252,
+      36
+     ],
+     "ids": [
+      "ee:2846e0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "shop-replayconfirm.png",
+   "state": "v0120_replayconfirm_20261216_011842_704686",
+   "areas": [
+    {
+     "label": "Cafeteria title",
+     "rect": [
+      32,
+      13,
+      106,
+      32
+     ],
+     "ids": [
+      "ee:28c9f8"
+     ]
+    },
+    {
+     "label": "Selected dish",
+     "rect": [
+      55,
+      126,
+      260,
+      38
+     ],
+     "ids": [
+      "ee:2845a8"
+     ]
+    },
+    {
+     "label": "Order choices",
+     "rect": [
+      370,
+      267,
+      156,
+      80
+     ],
+     "ids": [
+      "ee:28c750",
+      "ee:28ca80",
+      "ee:28ca88"
+     ]
+    },
+    {
+     "label": "Order question",
+     "rect": [
+      44,
+      351,
+      153,
+      36
+     ],
+     "ids": [
+      "ee:2845a8",
+      "ee:28c5f8",
+      "ee:28c750",
+      "ee:28c5e0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "shop-replayresult.png",
+   "state": "v0120_replayresult_20261216_011929_567451",
+   "areas": [
+    {
+     "label": "Ami comments on the food",
+     "rect": [
+      44,
+      317,
+      413,
+      88
+     ],
+     "ids": [
+      "10088:0037f7",
+      "10088:00380a",
+      "10088:003827"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "shop-replaystats.png",
+   "state": "v0120_replaystats_20261216_011937_401563",
+   "areas": [
+    {
+     "label": "Curry result",
+     "rect": [
+      44,
+      297,
+      308,
+      35
+     ],
+     "ids": [
+      "10088:006386"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "journal-810.png",
+   "state": "v0121_journal810full_20261216_014459_871344",
+   "areas": [
+    {
+     "label": "Penguin journal, eleven lines",
+     "rect": [
+      44,
+      71,
+      534,
+      337
+     ],
+     "ids": [
+      "10449:008a4d",
+      "10449:008a68",
+      "10449:008a89",
+      "10449:008ab6",
+      "10449:008ad9",
+      "10449:008af6",
+      "10449:008b27",
+      "10449:008b4e",
+      "10449:008b6b",
+      "10449:008b97",
+      "10449:008bae"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "journal-010.png",
+   "state": "v0121_journal010_20261216_014533_034613",
+   "areas": [
+    {
+     "label": "Sara journal",
+     "rect": [
+      44,
+      111,
+      437,
+      256
+     ],
+     "ids": [
+      "10449:0002d7",
+      "10449:000306",
+      "10449:000321",
+      "10449:00034e",
+      "10449:000364",
+      "10449:00037b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed260.png",
+   "state": "v0122_fixed260_20261216_015348_243662",
+   "areas": [
+    {
+     "label": "Hokkaido and the soybeans",
+     "rect": [
+      44,
+      152,
+      450,
+      173
+     ],
+     "ids": [
+      "10449:0033e5",
+      "10449:003410",
+      "10449:003431",
+      "10449:003455",
+      "10449:00346c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed165.png",
+   "state": "v0122_fixed165_20261216_015405_474917",
+   "areas": [
+    {
+     "label": "Applause after the first pause",
+     "rect": [
+      44,
+      209,
+      465,
+      36
+     ],
+     "ids": [
+      "10449:0028a1"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed165a.png",
+   "state": "v0122_fixed165a_20261216_015401_005954",
+   "areas": [
+    {
+     "label": "Suzuki Fantasia applauds",
+     "rect": [
+      44,
+      209,
+      320,
+      62
+     ],
+     "ids": [
+      "10449:00285f",
+      "10449:00288c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed165c.png",
+   "state": "v0122_fixed165c_20261216_015408_552938",
+   "areas": [
+    {
+     "label": "Applause after the second pause",
+     "rect": [
+      44,
+      209,
+      340,
+      36
+     ],
+     "ids": [
+      "10449:0028d0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed060.png",
+   "state": "v0122_fixed060_20261216_015422_017946",
+   "areas": [
+    {
+     "label": "End of isolation",
+     "rect": [
+      44,
+      98,
+      420,
+      256
+     ],
+     "ids": [
+      "10449:000e66",
+      "10449:000e91",
+      "10449:000eb8",
+      "10449:000ec9",
+      "10449:000ee0",
+      "10449:000f0d",
+      "10449:000f27",
+      "10449:000f3e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed310.png",
+   "state": "v0122_fixed310_20261216_015434_194134",
+   "areas": [
+    {
+     "label": "Relief from Hokkaido",
+     "rect": [
+      44,
+      126,
+      423,
+      228
+     ],
+     "ids": [
+      "10449:003baa",
+      "10449:003bd7",
+      "10449:003c04",
+      "10449:003c13",
+      "10449:003c44",
+      "10449:003c60",
+      "10449:003c77"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed510.png",
+   "state": "v0122_fixed510_20261216_015442_496773",
+   "areas": [
+    {
+     "label": "Hazuki before the pause",
+     "rect": [
+      44,
+      153,
+      391,
+      146
+     ],
+     "ids": [
+      "10449:005e10",
+      "10449:005e33",
+      "10449:005e5d",
+      "10449:005e74"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed510b.png",
+   "state": "v0122_fixed510b_20261216_015451_592883",
+   "areas": [
+    {
+     "label": "Hazuki after the pause",
+     "rect": [
+      44,
+      153,
+      414,
+      146
+     ],
+     "ids": [
+      "10449:005ea3",
+      "10449:005ec2",
+      "10449:005eeb",
+      "10449:005f00",
+      "10449:005f25"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed566.png",
+   "state": "v0122_fixed566_20261216_015457_723968",
+   "areas": [
+    {
+     "label": "Iwasaki waits for forgiveness",
+     "rect": [
+      44,
+      181,
+      470,
+      64
+     ],
+     "ids": [
+      "10449:006af4",
+      "10449:006b21"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-fixed860.png",
+   "state": "v0122_fixed860_20261216_015513_350744",
+   "areas": [
+    {
+     "label": "Home in spring",
+     "rect": [
+      44,
+      71,
+      467,
+      312
+     ],
+     "ids": [
+      "10449:0092f9",
+      "10449:009328",
+      "10449:009345",
+      "10449:009374",
+      "10449:009387",
+      "10449:0093ae",
+      "10449:0093d9",
+      "10449:0093fe",
+      "10449:00941a",
+      "10449:009431"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-box561.png",
+   "state": "v0122_box561_20261216_015624_345630",
+   "areas": [
+    {
+     "label": "Knock at the door",
+     "rect": [
+      44,
+      328,
+      450,
+      64
+     ],
+     "ids": [
+      "10449:0067e1",
+      "10449:006812"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-box562.png",
+   "state": "v0122_box562_20261216_015630_395106",
+   "areas": [
+    {
+     "label": "Iwasaki brings sushi",
+     "rect": [
+      44,
+      328,
+      470,
+      64
+     ],
+     "ids": [
+      "10449:006865",
+      "10449:006894"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ending-box815.png",
+   "state": "v0122_box815_20261216_015635_342245",
+   "areas": [
+    {
+     "label": "Torao, 51 characters in one line",
+     "rect": [
+      44,
+      328,
+      503,
+      34
+     ],
+     "ids": [
+      "10449:008eab"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "noel-intro.png",
+   "state": "v0123_door3_20261216_022611_768821",
+   "areas": [
+    {
+     "label": "Noel introduces herself. The speaker label above remains Japanese.",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10630:00012d",
+      "10630:00014c",
+      "10630:000171"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "noel-leaves.png",
+   "state": "v0123_door7_20261216_022651_540561",
+   "areas": [
+    {
+     "label": "Narration after the slap",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10630:00023c",
+      "10630:000259"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "noel-opinion.png",
+   "state": "v0123_door9_20261216_022716_162797",
+   "areas": [
+    {
+     "label": "First impression menu with Japanese name",
+     "rect": [
+      33,
+      12,
+      379,
+      386
+     ],
+     "ids": [
+      "10629:007f88",
+      "10629:007faa",
+      "10629:007fee",
+      "10629:008004",
+      "10629:008014",
+      "10629:008024",
+      "10629:008034",
+      "10629:00804c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "noel-relationship.png",
+   "state": "v0123_door10_20261216_022726_172704",
+   "areas": [
+    {
+     "label": "Relationship descriptions after choosing the first answer",
+     "rect": [
+      18,
+      340,
+      603,
+      76
+     ],
+     "ids": [
+      "free:0c16a8",
+      "free:0c1870",
+      "free:0c1678"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-location.png",
+   "state": "v0123_stick_tv2_20261216_023109_693285",
+   "areas": [
+    {
+     "label": "School Orientation at the TV stand",
+     "rect": [
+      302,
+      155,
+      214,
+      32
+     ],
+     "ids": [
+      "00515:000087"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-tv.png",
+   "state": "v0123_stick_tvmenu_20261216_023126_542405",
+   "areas": [
+    {
+     "label": "Meeting Room TV menu",
+     "rect": [
+      55,
+      82,
+      268,
+      124
+     ],
+     "ids": [
+      "10179:00aed2",
+      "10179:00af60",
+      "10179:00b250"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-greeting.png",
+   "state": "v0123_stick_sora_20261216_023148_278864",
+   "areas": [
+    {
+     "label": "Kojima introduces school life",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10159:000111"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-school.png",
+   "state": "v0123_stick_topics_20261216_023159_995745",
+   "areas": [
+    {
+     "label": "First six school topics",
+     "rect": [
+      30,
+      12,
+      300,
+      390
+     ],
+     "ids": [
+      "10180:092e81",
+      "10180:09309a",
+      "10180:0930c3",
+      "10180:0930ef",
+      "10180:09311b",
+      "10180:093151",
+      "10180:093181",
+      "10180:0931ad"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-protagonist.png",
+   "state": "v0123_stick_protagonist_20261216_023222_133355",
+   "areas": [
+    {
+     "label": "Protagonist full name",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10159:000779",
+      "10159:000796"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-front.png",
+   "state": "v0123_stick_front_20261216_023234_911167",
+   "areas": [
+    {
+     "label": "Frontline troops and mechanics",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10159:000840",
+      "10159:00086b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-troops.png",
+   "state": "v0123_stick_troops_20261216_023244_821803",
+   "areas": [
+    {
+     "label": "Four frontline given names",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10159:0008bc",
+      "10159:0008de",
+      "10159:0008f8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-mechanics.png",
+   "state": "v0123_stick_mechanics_20261216_023254_127763",
+   "areas": [
+    {
+     "label": "Four mechanic given names",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10159:000917",
+      "10159:000939",
+      "10159:000953"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-training.png",
+   "state": "v0123_stick_trainingmenu_20261216_023350_509122",
+   "areas": [
+    {
+     "label": "Three training topics and exit",
+     "rect": [
+      30,
+      12,
+      303,
+      390
+     ],
+     "ids": [
+      "10180:0950f5",
+      "10180:095266",
+      "10180:095284",
+      "10180:09529a",
+      "10180:0952b0",
+      "10180:0952c6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-skills.png",
+   "state": "v0123_stick_skills_20261216_023359_550311",
+   "areas": [
+    {
+     "label": "First six skills",
+     "rect": [
+      30,
+      12,
+      303,
+      390
+     ],
+     "ids": [
+      "10180:0958d6",
+      "10180:095266",
+      "10180:0958f3",
+      "10180:095901",
+      "10180:09590f",
+      "10180:09591d",
+      "10180:09592b",
+      "10180:095939"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-last-skills.png",
+   "state": "v0123_stick_skillsend_20261216_023440_858128",
+   "areas": [
+    {
+     "label": "Last five skills and Back",
+     "rect": [
+      30,
+      12,
+      303,
+      390
+     ],
+     "ids": [
+      "10180:0958d6",
+      "10180:0959c5",
+      "10180:0959d3",
+      "10180:0959e1",
+      "10180:0959ef",
+      "10180:0959fd",
+      "10180:0954d5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-vehicles.png",
+   "state": "v0123_stick_vehicles_20261216_023407_491041",
+   "areas": [
+    {
+     "label": "Vehicles lesson",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10160:005a8c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-turn.png",
+   "state": "v0123_stick_turn_20261216_023417_179569",
+   "areas": [
+    {
+     "label": "Effect of leveling up",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10160:005ab1",
+      "10160:005ad8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-site.png",
+   "state": "v0123_stick_site_20261216_023420_756669",
+   "areas": [
+    {
+     "label": "Training location",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10160:005af5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-helpful.png",
+   "state": "v0123_stick_helpful_20261216_023424_324528",
+   "areas": [
+    {
+     "label": "Traits that help",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10160:005b24",
+      "10160:005b3d"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-hinder.png",
+   "state": "v0123_stick_hinder_20261216_023427_996150",
+   "areas": [
+    {
+     "label": "Traits that hinder",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10160:005b70",
+      "10160:005b89"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-luck.png",
+   "state": "v0123_stick_luck_20261216_023452_668422",
+   "areas": [
+    {
+     "label": "Good Luck lesson",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10160:00bd98",
+      "10160:00bdc5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "guide-luck2.png",
+   "state": "v0123_stick_luck2_20261216_023505_247577",
+   "areas": [
+    {
+     "label": "Effect of Good Luck",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10160:00bdea",
+      "10160:00be19"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "map-guide.png",
+   "state": "v0124_stick_hall_20261216_025958_354563",
+   "areas": [
+    {
+     "label": "R2 map heading",
+     "rect": [
+      29,
+      8,
+      116,
+      34
+     ],
+     "ids": [
+      "free:0c26d8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "hangar-signs.png",
+   "state": "v0124_stick_bay_20261216_030228_669209",
+   "areas": [
+    {
+     "label": "Hangar signs and stairs",
+     "rect": [
+      17,
+      154,
+      616,
+      225
+     ],
+     "ids": [
+      "00919:00004a",
+      "00919:000083",
+      "00919:0000cc"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "maho-encounter.png",
+   "state": "v0124_stick_clear_20261216_030336_153842",
+   "areas": [
+    {
+     "label": "Maho encounter in the hangar",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10556:000062",
+      "10556:00008d",
+      "10556:0000b2"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-console.png",
+   "state": "v0124_stick_sim_20261216_030439_488465",
+   "areas": [
+    {
+     "label": "Simulator and console locations",
+     "rect": [
+      129,
+      225,
+      441,
+      181
+     ],
+     "ids": [
+      "00928:00004a",
+      "00928:0000ce"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-command.png",
+   "state": "v0124_stick_guide_20261216_030502_213760",
+   "areas": [
+    {
+     "label": "Command at the console",
+     "rect": [
+      51,
+      81,
+      270,
+      50
+     ],
+     "ids": [
+      "10179:00afee"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "simulator-command.png",
+   "state": "v0124_stick_pod_20261216_030749_063563",
+   "areas": [
+    {
+     "label": "Command at the simulator pod",
+     "rect": [
+      51,
+      81,
+      279,
+      50
+     ],
+     "ids": [
+      "10179:00a4d6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-confirm.png",
+   "state": "v0124_stick_prompt_20261216_030509_387892",
+   "areas": [
+    {
+     "label": "Prompt and choices",
+     "rect": [
+      33,
+      9,
+      515,
+      382
+     ],
+     "ids": [
+      "10180:096004",
+      "10180:09602e",
+      "10180:09603c",
+      "10180:096057"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-welcome.png",
+   "state": "v0124_stick_welcome_20261216_030523_959921",
+   "areas": [
+    {
+     "label": "Officer greeting",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10161:00010b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-warning.png",
+   "state": "v0124_stick_warning_20261216_030602_427939",
+   "areas": [
+    {
+     "label": "Combat introduction",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10161:00011c",
+      "10161:000145"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-radar.png",
+   "state": "v0124_stick_radar_20261216_030635_121317",
+   "areas": [
+    {
+     "label": "Radar view and L1 glyph",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10161:00e482",
+      "10161:00e4ab",
+      "10161:00e4d6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-volume.png",
+   "state": "v0124_stick_volume_20261216_030714_246500",
+   "areas": [
+    {
+     "label": "Volume choices",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10161:012342",
+      "10161:012365"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-speed.png",
+   "state": "v0124_stick_speed_20261216_030717_912980",
+   "areas": [
+    {
+     "label": "Message speed choices",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10161:01238a",
+      "10161:01239f"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-buttons.png",
+   "state": "v0124_stick_buttons_20261216_030721_016967",
+   "areas": [
+    {
+     "label": "Confirm and cancel glyphs",
+     "rect": [
+      42,
+      318,
+      552,
+      94
+     ],
+     "ids": [
+      "10161:0123c4",
+      "10161:0123e7",
+      "10161:01240c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-topics.png",
+   "state": "v0124_stick_topics_20261216_030606_841035",
+   "areas": [
+    {
+     "label": "First six topics",
+     "rect": [
+      30,
+      10,
+      304,
+      383
+     ],
+     "ids": [
+      "10180:096057",
+      "10180:096381",
+      "10180:0963a5",
+      "10180:0963c3",
+      "10180:0963dd",
+      "10180:0963f7",
+      "10180:09641f",
+      "10180:096363"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-last.png",
+   "state": "v0124_stick_last_20261216_030701_447998",
+   "areas": [
+    {
+     "label": "Last five topics and Exit",
+     "rect": [
+      30,
+      10,
+      304,
+      383
+     ],
+     "ids": [
+      "10180:096057",
+      "10180:0963f7",
+      "10180:09641f",
+      "10180:096447",
+      "10180:09646d",
+      "10180:09648f",
+      "10180:0964b3",
+      "10180:096363"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "combat-return.png",
+   "state": "v0124_stick_return_20261216_030645_530865",
+   "areas": [
+    {
+     "label": "Battle Controls submenu",
+     "rect": [
+      30,
+      10,
+      304,
+      383
+     ],
+     "ids": [
+      "10180:097366",
+      "10180:097395",
+      "10180:0970e0",
+      "10180:0973b2",
+      "10180:0973ca",
+      "10180:0973f2",
+      "10180:0968b8",
+      "10180:096363"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "english-prompts.png",
+   "state": "v0125_intro_20261216_033013_551452",
+   "areas": [
+    {
+     "label": "Title menu",
+     "rect": [
+      46,
+      66,
+      202,
+      87
+     ],
+     "graphics": [],
+     "ids": [
+      "ee:287a28",
+      "ee:287a38"
+     ]
+    },
+    {
+     "label": "Select and OK",
+     "rect": [
+      228,
+      433,
+      152,
+      36
+     ],
+     "graphics": [
+      [
+       11232,
+       3,
+       "Select"
+      ],
+      [
+       11232,
+       0,
+       "OK"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "english-next.png",
+   "state": "v0125_date_20261216_033042_423467",
+   "areas": [
+    {
+     "label": "Advance prompt. Both copies are resident.",
+     "rect": [
+      282,
+      431,
+      83,
+      38
+     ],
+     "graphics": [
+      [
+       11232,
+       2,
+       "Next"
+      ],
+      [
+       11132,
+       2,
+       "Next"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "field-hud.png",
+   "state": "v0125_walk_20261216_033141_805483",
+   "areas": [
+    {
+     "label": "Clock and weekday",
+     "rect": [
+      4,
+      388,
+      211,
+      77
+     ],
+     "graphics": [
+      [
+       11188,
+       0,
+       ":"
+      ],
+      [
+       11185,
+       0,
+       "/"
+      ],
+      [
+       11186,
+       2,
+       "Wed"
+      ]
+     ],
+     "ids": []
+    },
+    {
+     "label": "Influence",
+     "rect": [
+      279,
+      421,
+      238,
+      49
+     ],
+     "graphics": [
+      [
+       11149,
+       0,
+       "Influence"
+      ]
+     ],
+     "ids": []
+    },
+    {
+     "label": "Morale, Stamina and Energy",
+     "rect": [
+      510,
+      346,
+      120,
+      120
+     ],
+     "graphics": [
+      [
+       11145,
+       0,
+       "MOR"
+      ],
+      [
+       11145,
+       1,
+       "STA"
+      ],
+      [
+       11145,
+       2,
+       "EN"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "status-main.png",
+   "state": "v0125_status_20261216_033450_254481",
+   "areas": [
+    {
+     "label": "Profile headers and rank",
+     "rect": [
+      14,
+      12,
+      365,
+      90
+     ],
+     "graphics": [
+      [
+       9327,
+       0,
+       "Name"
+      ],
+      [
+       9327,
+       1,
+       "Age"
+      ],
+      [
+       9327,
+       2,
+       "Sex"
+      ],
+      [
+       9327,
+       3,
+       "Class"
+      ],
+      [
+       9327,
+       4,
+       "Grade"
+      ],
+      [
+       9327,
+       11,
+       "Rank"
+      ],
+      [
+       9327,
+       12,
+       "EXP"
+      ],
+      [
+       9312,
+       3,
+       "Rank"
+      ]
+     ],
+     "ids": []
+    },
+    {
+     "label": "Labels with current and maximum stats",
+     "rect": [
+      66,
+      102,
+      258,
+      322
+     ],
+     "graphics": [
+      [
+       9317,
+       0,
+       "Stats"
+      ],
+      [
+       9328,
+       0,
+       "Stamina"
+      ],
+      [
+       9328,
+       1,
+       "Energy"
+      ],
+      [
+       9328,
+       2,
+       "Morale"
+      ],
+      [
+       9328,
+       3,
+       "Athletics"
+      ],
+      [
+       9328,
+       4,
+       "Knowledge"
+      ],
+      [
+       9328,
+       5,
+       "Military"
+      ],
+      [
+       9328,
+       6,
+       "World"
+      ],
+      [
+       9328,
+       7,
+       "Gossip"
+      ],
+      [
+       9328,
+       8,
+       "History"
+      ],
+      [
+       9328,
+       9,
+       "Charm"
+      ],
+      [
+       9328,
+       10,
+       "Dexterity"
+      ]
+     ],
+     "ids": []
+    },
+    {
+     "label": "Influence and Funds",
+     "rect": [
+      375,
+      340,
+      264,
+      86
+     ],
+     "graphics": [
+      [
+       9308,
+       0,
+       "Influence"
+      ],
+      [
+       9306,
+       0,
+       "Funds"
+      ]
+     ],
+     "ids": []
+    },
+    {
+     "label": "Controls",
+     "rect": [
+      4,
+      431,
+      631,
+      44
+     ],
+     "graphics": [
+      [
+       9305,
+       28,
+       "Sub"
+      ],
+      [
+       9305,
+       26,
+       "Help"
+      ],
+      [
+       9305,
+       1,
+       "Back"
+      ],
+      [
+       9305,
+       32,
+       "Items"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "status-cursor.png",
+   "state": "v0125_help_20261216_033456_891006",
+   "areas": [
+    {
+     "label": "Selection mode",
+     "rect": [
+      200,
+      431,
+      267,
+      43
+     ],
+     "graphics": [
+      [
+       9305,
+       3,
+       "Select"
+      ],
+      [
+       9305,
+       0,
+       "OK"
+      ],
+      [
+       9305,
+       1,
+       "Back"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "status-skills.png",
+   "state": "v0125_skills_20261216_033541_204710",
+   "areas": [
+    {
+     "label": "Bright known skills and dim unavailable skills",
+     "rect": [
+      14,
+      100,
+      615,
+      323
+     ],
+     "graphics": [
+      [
+       9317,
+       3,
+       "Skills"
+      ],
+      [
+       9332,
+       0,
+       "Melee"
+      ],
+      [
+       9332,
+       4,
+       "Drive"
+      ],
+      [
+       9332,
+       10,
+       "Staff"
+      ],
+      [
+       9331,
+       1,
+       "Aim"
+      ],
+      [
+       9331,
+       2,
+       "Arty."
+      ],
+      [
+       9331,
+       3,
+       "Medic"
+      ],
+      [
+       9331,
+       5,
+       "Flight"
+      ],
+      [
+       9331,
+       6,
+       "Intel"
+      ],
+      [
+       9331,
+       7,
+       "Maint."
+      ],
+      [
+       9331,
+       8,
+       "Music"
+      ],
+      [
+       9331,
+       9,
+       "Lead"
+      ],
+      [
+       9331,
+       11,
+       "Dev."
+      ],
+      [
+       9331,
+       12,
+       "Home"
+      ],
+      [
+       9331,
+       13,
+       "Discr."
+      ],
+      [
+       9331,
+       14,
+       "Talk"
+      ],
+      [
+       9331,
+       15,
+       "Admin"
+      ],
+      [
+       9331,
+       16,
+       "Sync"
+      ],
+      [
+       9331,
+       17,
+       "Sight"
+      ],
+      [
+       9331,
+       18,
+       "Genius"
+      ],
+      [
+       9331,
+       19,
+       "Luck"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "status-traits.png",
+   "state": "v0125_traits_20261216_033617_437713",
+   "areas": [
+    {
+     "label": "Trait groups and special abilities. Trait values are still Japanese.",
+     "rect": [
+      13,
+      101,
+      340,
+      319
+     ],
+     "graphics": [
+      [
+       9317,
+       1,
+       "Traits"
+      ],
+      [
+       9317,
+       2,
+       "Special"
+      ],
+      [
+       9327,
+       5,
+       "Main"
+      ],
+      [
+       9327,
+       6,
+       "Sub"
+      ],
+      [
+       9327,
+       7,
+       "Latent"
+      ],
+      [
+       9327,
+       8,
+       "Trait 1"
+      ],
+      [
+       9327,
+       9,
+       "Trait 2"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "status-items.png",
+   "state": "v0125_items_20261216_033525_321412",
+   "areas": [
+    {
+     "label": "Items header and capacity. Name and description still Japanese.",
+     "rect": [
+      12,
+      101,
+      354,
+      32
+     ],
+     "graphics": [
+      [
+       9317,
+       5,
+       "Items"
+      ]
+     ],
+     "ids": [
+      "09315:00cfd7"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "status-medals.png",
+   "state": "v0125_medals_20261216_033538_598034",
+   "areas": [
+    {
+     "label": "Medals heading. The total counter at top right remains Japanese.",
+     "rect": [
+      14,
+      100,
+      68,
+      34
+     ],
+     "graphics": [
+      [
+       9317,
+       4,
+       "Medals"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "help-health.png",
+   "state": "v0125_health_20261216_033510_060360",
+   "areas": [
+    {
+     "label": "Stamina",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:000050",
+      "09310:00005c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-energy.png",
+   "state": "v0125_energy_20261216_033514_276886",
+   "areas": [
+    {
+     "label": "Energy",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:00011a",
+      "09310:000126"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-melee.png",
+   "state": "v0125_melee_20261216_033552_014908",
+   "areas": [
+    {
+     "label": "Melee",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:000dcc",
+      "09310:000dd4"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-mark.png",
+   "state": "v0125_mark_20261216_033556_153246",
+   "areas": [
+    {
+     "label": "Marksmanship",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:000dfe",
+      "09310:000e06"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-lead.png",
+   "state": "v0125_lead_20261216_033613_568615",
+   "areas": [
+    {
+     "label": "Leadership (Player Only)",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:0010c2",
+      "09310:0010dc"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-traithelp.png",
+   "state": "v0125_traithelp_20261216_033626_715971",
+   "areas": [
+    {
+     "label": "Primary Trait",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:0007c2",
+      "09310:0007cc"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-lion.png",
+   "state": "v0125_lion_20261216_033634_556763",
+   "areas": [
+    {
+     "label": "Wounded Lion Medal",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:001472",
+      "09310:001488"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-silver.png",
+   "state": "v0125_silver_20261216_033644_732821",
+   "areas": [
+    {
+     "label": "Silver Sword Assault Medal",
+     "rect": [
+      309,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:0014c0",
+      "09310:0014d6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "help-sword.png",
+   "state": "v0125_sword_20261216_033649_738374",
+   "areas": [
+    {
+     "label": "Sword of the Land of Fire",
+     "rect": [
+      9,
+      129,
+      315,
+      298
+     ],
+     "graphics": [],
+     "ids": [
+      "09310:0015f4",
+      "09310:00160a"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ami-traits.png",
+   "state": "v0126_traits_20261216_040057_812693",
+   "areas": [
+    {
+     "label": "Ami, three trait pairs",
+     "rect": [
+      118,
+      121,
+      232,
+      172
+     ],
+     "graphics": [],
+     "ids": [
+      "10186:00315e",
+      "10186:003168",
+      "10186:00360e",
+      "10186:003618",
+      "10186:00602f",
+      "10186:00603d"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "total-defeated.png",
+   "state": "v0126_medals_20261216_040052_708931",
+   "areas": [
+    {
+     "label": "Total Defeated and count",
+     "rect": [
+      376,
+      15,
+      264,
+      38
+     ],
+     "graphics": [
+      [
+       9323,
+       0,
+       "Total Defeated"
+      ]
+     ],
+     "ids": []
+    }
+   ]
+  },
+  {
+   "file": "ami-socks.png",
+   "state": "v0126_items_20261216_040047_167921",
+   "areas": [
+    {
+     "label": "Yokoyama’s Socks description",
+     "rect": [
+      46,
+      353,
+      550,
+      66
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:00e3f3"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ami-history.png",
+   "state": "v0126_history_20261216_040049_591210",
+   "areas": [
+    {
+     "label": "History Life Monthly description",
+     "rect": [
+      46,
+      353,
+      550,
+      66
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:002f5a"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "sora-nameplate.png",
+   "state": "v0127_brief_20261216_041814_313321",
+   "areas": [
+    {
+     "label": "Sora Kojima, speaker",
+     "rect": [
+      31,
+      272,
+      149,
+      35
+     ],
+     "graphics": [],
+     "ids": [
+      "11247:000a5e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "maho-nameplate.png",
+   "state": "v0127_suzuki_20261216_042032_231357",
+   "areas": [
+    {
+     "label": "Maho Suzuki, speaker",
+     "rect": [
+      31,
+      272,
+      149,
+      35
+     ],
+     "graphics": [],
+     "ids": [
+      "11247:0006fa"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ami-profile.png",
+   "state": "v0127_profile_20261216_042117_161529",
+   "areas": [
+    {
+     "label": "Ami Yokoyama, F, assault class, Centurion",
+     "rect": [
+      13,
+      12,
+      365,
+      88
+     ],
+     "graphics": [
+      [
+       9327,
+       0,
+       "Name"
+      ],
+      [
+       9327,
+       1,
+       "Age"
+      ],
+      [
+       9327,
+       2,
+       "Sex"
+      ],
+      [
+       9327,
+       3,
+       "Class"
+      ],
+      [
+       9327,
+       4,
+       "Grade"
+      ]
+     ],
+     "ids": [
+      "11247:0004e9",
+      "free:0bb2f8",
+      "free:0bb330"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "socks-title.png",
+   "state": "v0127_items_20261216_042123_512275",
+   "areas": [
+    {
+     "label": "Yokoyama’s Socks",
+     "rect": [
+      17,
+      131,
+      345,
+      36
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:00e3d8"
+     ]
+    },
+    {
+     "label": "Description",
+     "rect": [
+      46,
+      353,
+      550,
+      66
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:00e3f3"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "history-title.png",
+   "state": "v0127_history_20261216_042126_148833",
+   "areas": [
+    {
+     "label": "History Life Monthly",
+     "rect": [
+      17,
+      163,
+      345,
+      36
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:002f38"
+     ]
+    },
+    {
+     "label": "Description",
+     "rect": [
+      46,
+      353,
+      550,
+      66
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:002f5a"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "inventory-width-test.png",
+   "state": "v0127_longitem_20261216_042243_564298",
+   "areas": [
+    {
+     "label": "Test state, 306 px item label",
+     "rect": [
+      17,
+      131,
+      345,
+      36
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:015f4b"
+     ]
+    },
+    {
+     "label": "Test state, alternate class",
+     "rect": [
+      14,
+      58,
+      66,
+      42
+     ],
+     "graphics": [
+      [
+       9327,
+       3,
+       "Class"
+      ]
+     ],
+     "ids": [
+      "free:0bb310"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "inventory-wrap-test.png",
+   "state": "v0127_charm_20261216_042302_216907",
+   "areas": [
+    {
+     "label": "Test state, Exam Charm",
+     "rect": [
+      17,
+      163,
+      345,
+      36
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:000354"
+     ]
+    },
+    {
+     "label": "Test state, two lines",
+     "rect": [
+      46,
+      353,
+      550,
+      66
+     ],
+     "graphics": [],
+     "ids": [
+      "10199:000378"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "tour-objective.png",
+   "state": "v0128_objective_20261216_043358_076624",
+   "areas": [
+    {
+     "label": "Tour objective nameplate",
+     "rect": [
+      30,
+      272,
+      134,
+      35
+     ],
+     "graphics": [],
+     "ids": [
+      "09653:001067"
+     ]
+    },
+    {
+     "label": "Task and time limit",
+     "rect": [
+      32,
+      312,
+      576,
+      104
+     ],
+     "graphics": [],
+     "ids": [
+      "09654:000202",
+      "09654:000217",
+      "09654:00023c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "arisa-nameplate.png",
+   "state": "v0128_arisa2_20261216_043732_057062",
+   "areas": [
+    {
+     "label": "Arisa Watanabe, speaker",
+     "rect": [
+      30,
+      272,
+      178,
+      35
+     ],
+     "graphics": [],
+     "ids": [
+      "11247:0007b2"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "arisa-prompt.png",
+   "state": "v0128_arisa3_20261216_043739_662528",
+   "areas": [
+    {
+     "label": "First impression, short name in dialogue",
+     "rect": [
+      31,
+      319,
+      560,
+      59
+     ],
+     "graphics": [],
+     "ids": [
+      "10352:000304",
+      "11247:0007b2"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "arisa-menu.png",
+   "state": "v0128_impression_20261216_043745_169060",
+   "areas": [
+    {
+     "label": "First Impression title",
+     "rect": [
+      34,
+      12,
+      570,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10377:00877f",
+      "11247:0007b2"
+     ]
+    },
+    {
+     "label": "Answer prompt",
+     "rect": [
+      35,
+      350,
+      555,
+      38
+     ],
+     "graphics": [],
+     "ids": [
+      "10377:0087a1",
+      "11247:0007b2"
+     ]
+    },
+    {
+     "label": "First choice",
+     "rect": [
+      62,
+      88,
+      262,
+      39
+     ],
+     "graphics": [],
+     "ids": [
+      "10377:0087e5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "assignment-insert.png",
+   "state": "v0129_assignment_20261216_044915_824054",
+   "areas": [
+    {
+     "label": "Yokoyama in assignment intro",
+     "rect": [
+      45,
+      150,
+      532,
+      146
+     ],
+     "graphics": [],
+     "ids": [
+      "09654:000091",
+      "09654:00009d",
+      "09654:0000c3",
+      "09654:0000ec"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reaction-hesitate.png",
+   "state": "v0129_hesitate_20261216_044935_962009",
+   "areas": [
+    {
+     "label": "Test state, full 46-character response",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10020:0058a6",
+      "10020:0058cd"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reaction-look.png",
+   "state": "v0129_look_20261216_044943_457223",
+   "areas": [
+    {
+     "label": "Test state, two long short names supplied",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10020:007882"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reaction-courage.png",
+   "state": "v0129_seed_20261216_045023_950109",
+   "areas": [
+    {
+     "label": "Test state, Takeuchi refusal before break",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10074:005844",
+      "10074:005867"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "reaction-thanks.png",
+   "state": "v0129_seed2_20261216_045034_720165",
+   "areas": [
+    {
+     "label": "Test state, Takeuchi refusal after break",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10074:005890",
+      "10074:0058b1"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "officer-role.png",
+   "state": "v0130_officer_20261216_050552_112048",
+   "areas": [
+    {
+     "label": "Superior Officer",
+     "rect": [
+      30,
+      272,
+      200,
+      36
+     ],
+     "graphics": [],
+     "ids": [
+      "09653:0009e1"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "response-heroic.png",
+   "state": "v0130_hero_20261216_050643_989906",
+   "areas": [
+    {
+     "label": "Test state, accepting a reprimand",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10093:001845",
+      "10093:001854"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "response-secret.png",
+   "state": "v0130_secret_20261216_050655_205746",
+   "areas": [
+    {
+     "label": "Test state, rejecting a reprimand",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10093:00395d",
+      "10093:003980",
+      "10093:0039a3"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "response-worry.png",
+   "state": "v0130_sample3_20261216_050735_942074",
+   "areas": [
+    {
+     "label": "Test state, shared worry",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10104:001de4",
+      "10104:001df5",
+      "10104:001e18"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "response-growing.png",
+   "state": "v0130_sample4_20261216_050745_172720",
+   "areas": [
+    {
+     "label": "Test state, long closing line",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10104:00176b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "outing-mission.png",
+   "state": "v0131_mission_20261216_052959_251597",
+   "areas": [
+    {
+     "label": "Test state, bowling invitation",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10146:002140",
+      "10146:00215f",
+      "10146:00218e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "outing-genre.png",
+   "state": "v0131_genre_20261216_053007_718266",
+   "areas": [
+    {
+     "label": "Test state, supplied English genre",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10143:00005b",
+      "10180:08367b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "outing-numbers.png",
+   "state": "v0131_numbers_20261216_053049_891755",
+   "areas": [
+    {
+     "label": "Test state, numbered players",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10143:006913"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "outing-dare.png",
+   "state": "v0131_dare_20261216_053058_723190",
+   "areas": [
+    {
+     "label": "Test state, proposed dare",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10143:00ecb5",
+      "10143:00ecce"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "outing-names.png",
+   "state": "v0131_names_20261216_053109_334865",
+   "areas": [
+    {
+     "label": "Test state, two substituted names",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10143:01d72d",
+      "10143:01d742"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "excursion-garden.png",
+   "state": "v0132_scipio_20261216_055038_787426",
+   "areas": [
+    {
+     "label": "Test state, destination from the pair selector",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10052:001256",
+      "10052:00126e",
+      "10180:0b3383"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "excursion-shiritori.png",
+   "state": "v0132_saito_20261216_055050_022280",
+   "areas": [
+    {
+     "label": "Test state, fish shiritori",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10052:004e69",
+      "10052:004e82"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "excursion-strikes.png",
+   "state": "v0132_strike_20261216_055134_962346",
+   "areas": [
+    {
+     "label": "Test state, group bowling joke",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10124:002104",
+      "10124:00211b",
+      "10124:002134"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "excursion-dolphins.png",
+   "state": "v0132_porpoise_20261216_055145_195064",
+   "areas": [
+    {
+     "label": "Test state, aquarium pun",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10052:0045e6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "date-partner-missed.png",
+   "state": "v0133_late_20261216_061350_330618",
+   "areas": [
+    {
+     "label": "Test state, the partner did not come",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10047:000099"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "date-player-missed.png",
+   "state": "v0133_missed_20261216_061401_534035",
+   "areas": [
+    {
+     "label": "Test state, the player stood everyone up",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10048:00004b",
+      "10180:0b1e96"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "date-destination.png",
+   "state": "v0133_choice_20261216_061412_878571",
+   "areas": [
+    {
+     "label": "Test state, repeated destination from program 125",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10047:001712",
+      "10047:001723",
+      "10047:00172f",
+      "10180:0af594"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "date-zoo.png",
+   "state": "v0133_zoo_20261216_061454_586365",
+   "areas": [
+    {
+     "label": "Test state, widest date line",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10047:015f16",
+      "10047:015f3d"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "date-portrait.png",
+   "state": "v0133_portrait_20261216_061505_786819",
+   "areas": [
+    {
+     "label": "Test state, supplied name in a compliment",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10047:01024c",
+      "10047:01026b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "date-diary.png",
+   "state": "v0133_diary_20261216_061551_031109",
+   "areas": [
+    {
+     "label": "Test state, quoted diary entry",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10047:028294",
+      "10047:0282ab"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "date-diary-reveal.png",
+   "state": "v0133_reply_20261216_061603_216852",
+   "areas": [
+    {
+     "label": "Test state, diary punchline",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10047:0282c9",
+      "10047:0282f2",
+      "10047:028315"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "social-topic-repair.png",
+   "state": "v0134_topic_20261216_063559_037074",
+   "areas": [
+    {
+     "label": "Test state, repaired topic and the longest label",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10049:000c2e",
+      "10049:000c45",
+      "10180:02fe1d"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "social-gaze.png",
+   "state": "v0134_gaze_20261216_063610_303304",
+   "areas": [
+    {
+     "label": "Test state, two supplied surnames in CS043",
+     "rect": [
+      44,
+      320,
+      536,
+      32
+     ],
+     "graphics": [],
+     "ids": [
+      "10050:003cfa"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "social-percent.png",
+   "state": "v0134_percent_20261216_063621_479363",
+   "areas": [
+    {
+     "label": "Test state, original full-width percent sign",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10049:00abae",
+      "10049:00abc1"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "vote-schedule.png",
+   "state": "v0134_meeting_20261216_063703_553694",
+   "areas": [
+    {
+     "label": "Test state, date with compiled weekday",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10051:001e5e",
+      "10051:001e98",
+      "10180:04b307"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "vote-cancelled.png",
+   "state": "v0134_cancelled_20261216_063714_819699",
+   "areas": [
+    {
+     "label": "Test state, cancellation despite a majority",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10051:0046c3",
+      "10051:0046e8"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "breakup-end.png",
+   "state": "v0134_over_20261216_063756_936001",
+   "areas": [
+    {
+     "label": "Test state, partner considers it over",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10107:009d2c",
+      "10107:009d3a",
+      "10107:009d54"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "breakup-still-together.png",
+   "state": "v0134_together_20261216_063808_204896",
+   "areas": [
+    {
+     "label": "Test state, partner considers it ongoing",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10107:009d6b",
+      "10107:009d79",
+      "10107:009d95"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "confession-rooftop.png",
+   "state": "v0135_rooftop_20261216_065433_893929",
+   "areas": [
+    {
+     "label": "Test state, player leads the way to the roof",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10077:008be0",
+      "10077:008bfe",
+      "10180:02c06c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "confession-gym.png",
+   "state": "v0135_gym_20261216_065445_680833",
+   "areas": [
+    {
+     "label": "Test state, player led behind the gym",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10077:008c37",
+      "10077:008c55",
+      "10180:02c0d6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "confession-wakamiya.png",
+   "state": "v0135_wakamiya_20261216_065529_425417",
+   "areas": [
+    {
+     "label": "Test state, Wakamiya introduces himself",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10077:003028",
+      "10077:003039",
+      "10077:003056"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "confession-eris.png",
+   "state": "v0135_eris_20261216_065540_779048",
+   "areas": [
+    {
+     "label": "Test state, Eris with a supplied surname",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10077:002bba",
+      "10077:002bd6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "courtship-scipio.png",
+   "state": "v0135_scipio_20261216_065625_245810",
+   "areas": [
+    {
+     "label": "Test state, Scipio and narration",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10063:000649",
+      "10063:000658",
+      "10063:000681"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "courtship-penguin.png",
+   "state": "v0135_penguin_20261216_065636_648807",
+   "areas": [
+    {
+     "label": "Test state, penguin and narration",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10063:0006af",
+      "10063:0006ba",
+      "10063:0006e3"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-cheer.png",
+   "state": "v0136_cheer_20261216_071127_049956",
+   "areas": [
+    {
+     "label": "Test state, Scipio asks for encouragement",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10098:000fce",
+      "10098:000fd9"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-friend.png",
+   "state": "v0136_nice_20261216_071138_433520",
+   "areas": [
+    {
+     "label": "Test state, Scipio asks for kindness",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10113:0010fa",
+      "10113:001105"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-training.png",
+   "state": "v0136_priority_20261216_071150_248467",
+   "areas": [
+    {
+     "label": "Test state, training priority from program 3",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10112:000c9a",
+      "10112:000ca6",
+      "10180:00e3ee"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-introduction.png",
+   "state": "v0136_opening_20261216_071232_929072",
+   "areas": [
+    {
+     "label": "Test state, repaired target marker",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10114:000e80",
+      "10114:000e9d",
+      "10114:000ebe"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-closer.png",
+   "state": "v0136_closer_20261216_071244_150143",
+   "areas": [
+    {
+     "label": "Test state, corrected third person slot",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10114:002060",
+      "10114:002074",
+      "10114:00208d"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-supplies.png",
+   "state": "v0136_errand_20261216_071328_759043",
+   "areas": [
+    {
+     "label": "Test state, repaired category and medical supplies",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10076:0015df",
+      "10076:0015f2",
+      "10076:00160b",
+      "10180:043d6f"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-borrow.png",
+   "state": "v0136_borrow_20261216_071339_959967",
+   "areas": [
+    {
+     "label": "Test state, player borrows",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10108:002ee3",
+      "10108:002ef1"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "request-lend.png",
+   "state": "v0136_lend_20261216_071351_170895",
+   "areas": [
+    {
+     "label": "Test state, player lends",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10108:002f1d",
+      "10108:002f29"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "partner-study.png",
+   "state": "v0137_study_20261216_073056_250445",
+   "areas": [
+    {
+     "label": "Test state, studying together",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10090:001f61",
+      "10090:001f84"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "partner-lessons.png",
+   "state": "v0137_lessons_20261216_073107_450959",
+   "areas": [
+    {
+     "label": "Test state, second page of the study reply",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10090:001fa5",
+      "10090:001fc6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "partner-level.png",
+   "state": "v0137_levelup_20261216_073149_138983",
+   "areas": [
+    {
+     "label": "Test state, English skill label from program 7",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10123:003a15",
+      "10180:014e7b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "partner-levels.png",
+   "state": "v0137_levels_20261216_073200_405990",
+   "areas": [
+    {
+     "label": "Test state, skill level arrow",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10123:003a37"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "partner-teacher.png",
+   "state": "v0137_teacher_20261216_073211_682219",
+   "areas": [
+    {
+     "label": "Test state, teacher and skill substitution",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10123:003a9e",
+      "10123:003ac5",
+      "10180:014e7b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "repayment-due.png",
+   "state": "v0137_deadline_20261216_073255_885445",
+   "areas": [
+    {
+     "label": "Test state, lender requests repayment",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10109:001614",
+      "10109:00162a",
+      "10109:001647"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "repayment-thanks.png",
+   "state": "v0137_saint_20261216_073307_185662",
+   "areas": [
+    {
+     "label": "Test state, borrower thanks lender",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10109:001d22"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "repayment-receipt.png",
+   "state": "v0137_receipt_20261216_073318_434138",
+   "areas": [
+    {
+     "label": "Test state, repayment receipt",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10109:002e66"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gift-offer.png",
+   "state": "v0138_present_20261216_074326_788392",
+   "areas": [
+    {
+     "label": "Test state, restored gift marker",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10115:000dba",
+      "10115:000dc5",
+      "10115:000dd6",
+      "10199:015f4b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gift-transfer.png",
+   "state": "v0138_transfer_20261216_074338_520511",
+   "areas": [
+    {
+     "label": "Test state, item request receipt with both names",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10118:002e17",
+      "10118:002e25",
+      "10199:015f4b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "trade-offer.png",
+   "state": "v0138_terms_20261216_074422_573397",
+   "areas": [
+    {
+     "label": "Test state, the two widest inventory labels",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10116:001293",
+      "10199:015f4b",
+      "10199:0137e5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "trade-reply.png",
+   "state": "v0138_deal_20261216_074433_972162",
+   "areas": [
+    {
+     "label": "Test state, Kojima finishes proposing the trade",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10116:0012b2",
+      "10116:0012c7"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "trade-meow.png",
+   "state": "v0138_meow_20261216_074517_105545",
+   "areas": [
+    {
+     "label": "Test state, Scipio calls for attention",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10116:0019ec"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "trade-scipio.png",
+   "state": "v0138_cattrade_20261216_074528_306064",
+   "areas": [
+    {
+     "label": "Test state, Scipio offers a trade",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10116:001a01",
+      "10116:001a1e",
+      "10199:015f4b",
+      "10199:0137e5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "apology-sarcasm.png",
+   "state": "v0139_sarcasm_20261216_075722_054192",
+   "areas": [
+    {
+     "label": "Test state, Kinjo gives a sarcastic apology",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10117:000e78",
+      "10117:000e95"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "apology-statement.png",
+   "state": "v0139_regret_20261216_075733_420629",
+   "areas": [
+    {
+     "label": "Test state, formal statement of regret",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10117:001164",
+      "10117:001185",
+      "10117:001198"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "work-praise.png",
+   "state": "v0139_praise_20261216_075841_546899",
+   "areas": [
+    {
+     "label": "Test state, praise for work",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10119:00109e",
+      "10119:0010c7",
+      "10119:0010f0"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "work-reaction.png",
+   "state": "v0139_repair_20261216_075957_698304",
+   "areas": [
+    {
+     "label": "Test state, maintenance reaction with supplied name",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10122:0000a5"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "school-walk.png",
+   "state": "v0139_walk_20261216_080047_599558",
+   "areas": [
+    {
+     "label": "Test state, Setoguchi invites a friend to walk",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10120:0008d5",
+      "10120:0008e6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "school-kitchen.png",
+   "state": "v0139_kitchen_20261216_080058_901910",
+   "areas": [
+    {
+     "label": "Test state, visitor in the kitchen",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10121:0043c6"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "school-lunch.png",
+   "state": "v0139_lunch_20261216_080110_109728",
+   "areas": [
+    {
+     "label": "Test state, receipt with alias read from disc",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10121:00106b",
+      "10121:00107b",
+      "10199:008279"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "challenge-hero.png",
+   "state": "v0140_hero_20261216_081149_142934",
+   "areas": [
+    {
+     "label": "Test state, Yuki issues a challenge",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10096:0018ec",
+      "10096:00190b",
+      "10096:001930"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "challenge-refusal.png",
+   "state": "v0140_refusal_20261216_081200_726540",
+   "areas": [
+    {
+     "label": "Test state, Shibamura refuses to fight",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10096:00612a"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "challenge-stake.png",
+   "state": "v0140_stake_20261216_081240_097610",
+   "areas": [
+    {
+     "label": "Test state, supplied name and requested item",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10097:00102a"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "challenge-counter.png",
+   "state": "v0140_counter_20261216_081251_912502",
+   "areas": [
+    {
+     "label": "Test state, request for an opposing stake",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10097:002c0d",
+      "10097:002c25",
+      "10097:002c3e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "challenge-prize.png",
+   "state": "v0140_prize_20261216_081330_920774",
+   "areas": [
+    {
+     "label": "Test state, winner, loser and prize",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10097:0073c2",
+      "10097:0073d7"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "challenge-rating.png",
+   "state": "v0140_rating_20261216_081342_341766",
+   "areas": [
+    {
+     "label": "Test state, opinion change with two supplied names",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10097:00744a"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "challenge-breakup.png",
+   "state": "v0140_split_20261216_081355_284147",
+   "areas": [
+    {
+     "label": "Test state, separate breakup text with no direct call",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10097:0074ad",
+      "10097:0074d2"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "work-reprimand.png",
+   "state": "v0141_slack_20261216_082528_298846",
+   "areas": [
+    {
+     "label": "Test state, reprimand for cutting corners",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10095:0001e1",
+      "10095:000200"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "work-encouragement.png",
+   "state": "v0141_lie_20261216_082539_668988",
+   "areas": [
+    {
+     "label": "Test state, Shibamura on hard work",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10099:000357",
+      "10099:000372"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "check-in-animal.png",
+   "state": "v0141_ask_20261216_082618_999722",
+   "areas": [
+    {
+     "label": "Test state, animal asks about health",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10100:0003ec"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "check-in-tired.png",
+   "state": "v0141_tired_20261216_082630_367878",
+   "areas": [
+    {
+     "label": "Test state, low Stamina or Energy reply",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10100:001425"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "check-in-crush.png",
+   "state": "v0141_crush_20261216_082641_645343",
+   "areas": [
+    {
+     "label": "Test state, crush on the listener",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10101:001d0c",
+      "10101:001d24",
+      "10101:001d3c",
+      "10180:042492"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "check-in-favorite.png",
+   "state": "v0141_favorite_20261216_082720_830871",
+   "areas": [
+    {
+     "label": "Test state, widest item preference",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10102:001bcb",
+      "10102:001be0",
+      "10180:04277e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "check-in-opinion.png",
+   "state": "v0141_opinion_20261216_082732_215663",
+   "areas": [
+    {
+     "label": "Test state, closest friendship rating",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10103:001cfe",
+      "10103:001d19",
+      "10180:041b7e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "rumor-single.png",
+   "state": "v0142_single_20261216_084131_353043",
+   "areas": [
+    {
+     "label": "Test state, wordplay about being single",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10069:0017d8",
+      "10069:0017f8",
+      "10069:00181c"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "rumor-crush.png",
+   "state": "v0142_secret_20261216_084142_787369",
+   "areas": [
+    {
+     "label": "Test state, two names and second-person reply",
+     "rect": [
+      44,
+      320,
+      536,
+      60
+     ],
+     "graphics": [],
+     "ids": [
+      "10070:0003e0",
+      "10180:02ecc1"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "rumor-long-item.png",
+   "state": "v0142_item_20261216_084221_718771",
+   "areas": [
+    {
+     "label": "Test state, animal and widest supplied item label",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10071:000355",
+      "10071:00036a",
+      "10199:015f4b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "rumor-socks.png",
+   "state": "v0142_socks_20261216_084232_984310",
+   "areas": [
+    {
+     "label": "Test state, corrected item slot with generic label from disc",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10071:000c65",
+      "10071:000c79",
+      "10071:000c8f",
+      "10180:02faee"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "animal-talk.png",
+   "state": "v0142_animal_20261216_084311_877572",
+   "areas": [
+    {
+     "label": "Test state, Murata hears an animal speak",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10073:00042d",
+      "10073:000448",
+      "10073:00046b"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "unit-help.png",
+   "state": "v0142_help_20261216_084323_147273",
+   "areas": [
+    {
+     "label": "Test state, group agrees to help",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10074:001ea2"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "medal-reaction.png",
+   "state": "v0142_medal_20261216_084401_811618",
+   "areas": [
+    {
+     "label": "Test state, comment on receiving a medal",
+     "rect": [
+      44,
+      320,
+      536,
+      85
+     ],
+     "graphics": [],
+     "ids": [
+      "10075:0013ca",
+      "10075:0013ed",
+      "10075:00140e"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "medal-advance.png",
+   "state": "v0142_advance_20261216_084413_078421",
+   "areas": [
+    {
+     "label": "Test state, follow-up after the original wait",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10075:001423"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "medal-salute.png",
+   "state": "v0142_salute_20261216_084424_323752",
+   "areas": [
+    {
+     "label": "Test state, salute and thanks",
+     "rect": [
+      44,
+      320,
+      536,
+      34
+     ],
+     "graphics": [],
+     "ids": [
+      "10075:001a69"
+     ]
+    }
+   ]
+  }
+ ]
+}

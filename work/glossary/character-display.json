@@ -1,0 +1,1454 @@
+{
+ "usage": "Display only. Resolve by charaId and field. Never replace the underlying CHR keys.",
+ "characters": [
+  {
+   "charaId": 0,
+   "fields": {
+    "name": {
+     "source": "09358:000059",
+     "en": "Sara Ishida"
+    },
+    "familyName": {
+     "source": "09358:000071",
+     "en": "Ishida"
+    },
+    "firstName": {
+     "source": "09358:000082",
+     "en": "Sara"
+    },
+    "shortName": {
+     "source": "09358:000093",
+     "en": "Ishida"
+    }
+   }
+  },
+  {
+   "charaId": 1,
+   "fields": {
+    "name": {
+     "source": "09358:0007e6",
+     "en": "Ami Yokoyama"
+    },
+    "familyName": {
+     "source": "09358:0007fe",
+     "en": "Yokoyama"
+    },
+    "firstName": {
+     "source": "09358:00080f",
+     "en": "Ami"
+    },
+    "shortName": {
+     "source": "09358:000820",
+     "en": "Yokoyama"
+    }
+   }
+  },
+  {
+   "charaId": 2,
+   "fields": {
+    "name": {
+     "source": "09358:000eaf",
+     "en": "Ko Kojima"
+    },
+    "familyName": {
+     "source": "09358:000ec5",
+     "en": "Kojima"
+    },
+    "firstName": {
+     "source": "09358:000ed6",
+     "en": "Ko"
+    },
+    "shortName": {
+     "source": "09358:000ee5",
+     "en": "Ko"
+    }
+   }
+  },
+  {
+   "charaId": 3,
+   "fields": {
+    "name": {
+     "source": "09358:001605",
+     "en": "Saika Murata"
+    },
+    "familyName": {
+     "source": "09358:00161d",
+     "en": "Murata"
+    },
+    "firstName": {
+     "source": "09358:00162e",
+     "en": "Saika"
+    },
+    "shortName": {
+     "source": "09358:00163f",
+     "en": "Murata"
+    }
+   }
+  },
+  {
+   "charaId": 4,
+   "fields": {
+    "name": {
+     "source": "09358:001cdb",
+     "en": "Yuto Takeuchi"
+    },
+    "familyName": {
+     "source": "09358:001cf3",
+     "en": "Takeuchi"
+    },
+    "firstName": {
+     "source": "09358:001d04",
+     "en": "Yuto"
+    },
+    "shortName": {
+     "source": "09358:001d15",
+     "en": "Takeuchi"
+    }
+   }
+  },
+  {
+   "charaId": 5,
+   "fields": {
+    "name": {
+     "source": "09358:0023ff",
+     "en": "Ryoma Taniguchi"
+    },
+    "familyName": {
+     "source": "09358:002417",
+     "en": "Taniguchi"
+    },
+    "firstName": {
+     "source": "09358:002428",
+     "en": "Ryoma"
+    },
+    "shortName": {
+     "source": "09358:002439",
+     "en": "Taniguchi"
+    }
+   }
+  },
+  {
+   "charaId": 6,
+   "fields": {
+    "name": {
+     "source": "09358:002abb",
+     "en": "Maho Suzuki"
+    },
+    "familyName": {
+     "source": "09358:002ad3",
+     "en": "Suzuki"
+    },
+    "firstName": {
+     "source": "09358:002ae4",
+     "en": "Maho"
+    },
+    "shortName": {
+     "source": "09358:002af5",
+     "en": "Maho"
+    }
+   }
+  },
+  {
+   "charaId": 7,
+   "fields": {
+    "name": {
+     "source": "09358:0031f3",
+     "en": "Naoya Sato"
+    },
+    "familyName": {
+     "source": "09358:00320b",
+     "en": "Sato"
+    },
+    "firstName": {
+     "source": "09358:00321c",
+     "en": "Naoya"
+    },
+    "shortName": {
+     "source": "09358:00322d",
+     "en": "Sato"
+    }
+   }
+  },
+  {
+   "charaId": 8,
+   "fields": {
+    "name": {
+     "source": "09358:00386c",
+     "en": "Arisa Watanabe"
+    },
+    "familyName": {
+     "source": "09358:003886",
+     "en": "Watanabe"
+    },
+    "firstName": {
+     "source": "09358:003897",
+     "en": "Arisa"
+    },
+    "shortName": {
+     "source": "09358:0038aa",
+     "en": "Watanabe"
+    }
+   }
+  },
+  {
+   "charaId": 9,
+   "fields": {
+    "name": {
+     "source": "09358:003f70",
+     "en": "Michiya Noguchi"
+    },
+    "familyName": {
+     "source": "09358:003f88",
+     "en": "Noguchi"
+    },
+    "firstName": {
+     "source": "09358:003f99",
+     "en": "Michiya"
+    },
+    "shortName": {
+     "source": "09358:003faa",
+     "en": "Noguchi"
+    }
+   }
+  },
+  {
+   "charaId": 10,
+   "fields": {
+    "name": {
+     "source": "09358:0046ac",
+     "en": "Hazuki Yamaguchi"
+    },
+    "familyName": {
+     "source": "09358:0046c4",
+     "en": "Yamaguchi"
+    },
+    "firstName": {
+     "source": "09358:0046d5",
+     "en": "Hazuki"
+    },
+    "shortName": {
+     "source": "09358:0046e6",
+     "en": "Yamaguchi"
+    }
+   }
+  },
+  {
+   "charaId": 11,
+   "fields": {
+    "name": {
+     "source": "09358:004d3b",
+     "en": "Nakatoshi Iwasaki"
+    },
+    "familyName": {
+     "source": "09358:004d53",
+     "en": "Iwasaki"
+    },
+    "firstName": {
+     "source": "09358:004d64",
+     "en": "Nakatoshi"
+    },
+    "shortName": {
+     "source": "09358:004d75",
+     "en": "Iwasaki"
+    }
+   }
+  },
+  {
+   "charaId": 12,
+   "fields": {
+    "name": {
+     "source": "09358:00537b",
+     "en": "Momoka Kudo"
+    },
+    "familyName": {
+     "source": "09358:005393",
+     "en": "Kudo"
+    },
+    "firstName": {
+     "source": "09358:0053a4",
+     "en": "Momoka"
+    },
+    "shortName": {
+     "source": "09358:0053b5",
+     "en": "Kudo"
+    }
+   }
+  },
+  {
+   "charaId": 13,
+   "fields": {
+    "name": {
+     "source": "09358:005a24",
+     "en": "Noel Sugawara"
+    },
+    "familyName": {
+     "source": "09358:005a3e",
+     "en": "Sugawara"
+    },
+    "firstName": {
+     "source": "09358:005a4f",
+     "en": "Noel"
+    },
+    "shortName": {
+     "source": "09358:005a62",
+     "en": "Sugawara"
+    }
+   }
+  },
+  {
+   "charaId": 14,
+   "fields": {
+    "name": {
+     "source": "09358:006113",
+     "en": "Haruka Yoshida"
+    },
+    "familyName": {
+     "source": "09358:006129",
+     "en": "Yoshida"
+    },
+    "firstName": {
+     "source": "09358:00613a",
+     "en": "Haruka"
+    },
+    "shortName": {
+     "source": "09358:006149",
+     "en": "Yoshida"
+    }
+   }
+  },
+  {
+   "charaId": 15,
+   "fields": {
+    "name": {
+     "source": "09358:0068b2",
+     "en": "Torao Ueda"
+    },
+    "familyName": {
+     "source": "09358:0068ca",
+     "en": "Ueda"
+    },
+    "firstName": {
+     "source": "09358:0068db",
+     "en": "Torao"
+    },
+    "shortName": {
+     "source": "09358:0068ec",
+     "en": "Ueda"
+    }
+   }
+  },
+  {
+   "charaId": 16,
+   "fields": {
+    "name": {
+     "source": "09358:007000",
+     "en": "Sora Kojima"
+    },
+    "familyName": {
+     "source": "09358:007016",
+     "en": "Kojima"
+    },
+    "firstName": {
+     "source": "09358:007027",
+     "en": "Sora"
+    },
+    "shortName": {
+     "source": "09358:007036",
+     "en": "Sora"
+    }
+   }
+  },
+  {
+   "charaId": 17,
+   "fields": {
+    "name": {
+     "source": "09358:007aa3",
+     "en": "Hard-Boiled Penguin"
+    },
+    "familyName": {
+     "source": "09358:007ac7",
+     "en": "Hard-Boiled"
+    },
+    "firstName": {
+     "source": "09358:007ae2",
+     "en": "Penguin"
+    },
+    "shortName": {
+     "source": "09358:007af7",
+     "en": "Penguin"
+    }
+   }
+  },
+  {
+   "charaId": 18,
+   "fields": {
+    "name": {
+     "source": "09358:00848b",
+     "en": "Takayuki Setoguchi"
+    },
+    "familyName": {
+     "source": "09358:0084a5",
+     "en": "Setoguchi"
+    },
+    "firstName": {
+     "source": "09358:0084b8",
+     "en": "Takayuki"
+    },
+    "shortName": {
+     "source": "09358:0084c9",
+     "en": "Setoguchi"
+    }
+   }
+  },
+  {
+   "charaId": 19,
+   "fields": {
+    "name": {
+     "source": "09358:008c36",
+     "en": "Mio Mibuya"
+    },
+    "familyName": {
+     "source": "09358:008c50",
+     "en": "Mibuya"
+    },
+    "firstName": {
+     "source": "09358:008c63",
+     "en": "Mio"
+    },
+    "shortName": {
+     "source": "09358:008c74",
+     "en": "Mibuya"
+    }
+   }
+  },
+  {
+   "charaId": 20,
+   "fields": {
+    "name": {
+     "source": "09358:0093ac",
+     "en": "Nozomi Higashihara"
+    },
+    "familyName": {
+     "source": "09358:0093c4",
+     "en": "Higashihara"
+    },
+    "firstName": {
+     "source": "09358:0093d5",
+     "en": "Nozomi"
+    },
+    "shortName": {
+     "source": "09358:0093e6",
+     "en": "Higashihara"
+    }
+   }
+  },
+  {
+   "charaId": 21,
+   "fields": {
+    "name": {
+     "source": "09358:009c2b",
+     "en": "Atsushi the Blue"
+    },
+    "familyName": {
+     "source": "09358:009c41",
+     "en": "Blue"
+    },
+    "firstName": {
+     "source": "09358:009c50",
+     "en": "Atsushi"
+    },
+    "shortName": {
+     "source": "09358:009c61",
+     "en": "Atsushi"
+    }
+   }
+  },
+  {
+   "charaId": 22,
+   "fields": {
+    "name": {
+     "source": "09359:00005a",
+     "en": "Kenji Gen"
+    },
+    "familyName": {
+     "source": "09359:000070",
+     "en": "Gen"
+    },
+    "firstName": {
+     "source": "09359:00007f",
+     "en": "Kenji"
+    },
+    "shortName": {
+     "source": "09359:000090",
+     "en": "Gen"
+    }
+   }
+  },
+  {
+   "charaId": 23,
+   "fields": {
+    "name": {
+     "source": "09359:000972",
+     "en": "Miki Kinjo"
+    },
+    "familyName": {
+     "source": "09359:00098a",
+     "en": "Kinjo"
+    },
+    "firstName": {
+     "source": "09359:00099b",
+     "en": "Miki"
+    },
+    "shortName": {
+     "source": "09359:0009ac",
+     "en": "Kinjo"
+    }
+   }
+  },
+  {
+   "charaId": 24,
+   "fields": {
+    "name": {
+     "source": "09359:0012d3",
+     "en": "Shion Ryuzoji"
+    },
+    "familyName": {
+     "source": "09359:0012ed",
+     "en": "Ryuzoji"
+    },
+    "firstName": {
+     "source": "09359:001300",
+     "en": "Shion"
+    },
+    "shortName": {
+     "source": "09359:001311",
+     "en": "Ryuzoji"
+    }
+   }
+  },
+  {
+   "charaId": 25,
+   "fields": {
+    "name": {
+     "source": "09359:001c43",
+     "en": "Scipio Numa Publicola"
+    },
+    "familyName": {
+     "source": "09359:001c6b",
+     "en": "Scipio"
+    },
+    "firstName": {
+     "source": "09359:001c80",
+     "en": "Scipio"
+    },
+    "shortName": {
+     "source": "09359:001c95",
+     "en": "Scipio"
+    }
+   }
+  },
+  {
+   "charaId": 26,
+   "fields": {
+    "name": {
+     "source": "09359:0026b4",
+     "en": "Kuka Hashira"
+    },
+    "familyName": {
+     "source": "09359:0026ca",
+     "en": "Hashira"
+    },
+    "firstName": {
+     "source": "09359:0026d9",
+     "en": "Kuka"
+    },
+    "shortName": {
+     "source": "09359:0026ea",
+     "en": "Hashira"
+    }
+   }
+  },
+  {
+   "charaId": 27,
+   "fields": {
+    "name": {
+     "source": "09359:003094",
+     "en": "Masatoshi Fukazawa"
+    },
+    "familyName": {
+     "source": "09359:0030ac",
+     "en": "Fukazawa"
+    },
+    "firstName": {
+     "source": "09359:0030bd",
+     "en": "Masatoshi"
+    },
+    "shortName": {
+     "source": "09359:0030ce",
+     "en": "Fukazawa"
+    }
+   }
+  },
+  {
+   "charaId": 28,
+   "fields": {
+    "name": {
+     "source": "09359:0039ad",
+     "en": "Masaaki Kokubu"
+    },
+    "familyName": {
+     "source": "09359:0039c5",
+     "en": "Kokubu"
+    },
+    "firstName": {
+     "source": "09359:0039d6",
+     "en": "Masaaki"
+    },
+    "shortName": {
+     "source": "09359:0039e7",
+     "en": "Kokubu"
+    }
+   }
+  },
+  {
+   "charaId": 29,
+   "fields": {
+    "name": {
+     "source": "09359:0042a6",
+     "en": "Ken Sakunai"
+    },
+    "familyName": {
+     "source": "09359:0042bc",
+     "en": "Sakunai"
+    },
+    "firstName": {
+     "source": "09359:0042cd",
+     "en": "Ken"
+    },
+    "shortName": {
+     "source": "09359:0042dc",
+     "en": "Sakunai"
+    }
+   }
+  },
+  {
+   "charaId": 30,
+   "fields": {
+    "name": {
+     "source": "09359:004bae",
+     "en": "Yukiko Araki"
+    },
+    "familyName": {
+     "source": "09359:004bc6",
+     "en": "Araki"
+    },
+    "firstName": {
+     "source": "09359:004bd7",
+     "en": "Yukiko"
+    },
+    "shortName": {
+     "source": "09359:004be8",
+     "en": "Araki"
+    }
+   }
+  },
+  {
+   "charaId": 31,
+   "fields": {
+    "name": {
+     "source": "09359:00555e",
+     "en": "Natsuko Saito"
+    },
+    "familyName": {
+     "source": "09359:005578",
+     "en": "Saito"
+    },
+    "firstName": {
+     "source": "09359:005589",
+     "en": "Natsuko"
+    },
+    "shortName": {
+     "source": "09359:00559c",
+     "en": "Saito"
+    }
+   }
+  },
+  {
+   "charaId": 32,
+   "fields": {
+    "name": {
+     "source": "09359:005eb8",
+     "en": "Eiri Shibamura"
+    },
+    "familyName": {
+     "source": "09359:005ed0",
+     "en": "Shibamura"
+    },
+    "firstName": {
+     "source": "09359:005ee1",
+     "en": "Eiri"
+    },
+    "shortName": {
+     "source": "09359:005ef2",
+     "en": "Eiri"
+    }
+   }
+  },
+  {
+   "charaId": 33,
+   "fields": {
+    "name": {
+     "source": "09359:00683a",
+     "en": "Hoan Estel Vara"
+    },
+    "familyName": {
+     "source": "09359:00685c",
+     "en": "Hoan"
+    },
+    "firstName": {
+     "source": "09359:00686b",
+     "en": "Vara"
+    },
+    "shortName": {
+     "source": "09359:00687e",
+     "en": "Hoan"
+    }
+   }
+  },
+  {
+   "charaId": 34,
+   "fields": {
+    "name": {
+     "source": "09359:00711c",
+     "en": "Yuki Makihara"
+    },
+    "familyName": {
+     "source": "09359:007132",
+     "en": "Makihara"
+    },
+    "firstName": {
+     "source": "09359:007143",
+     "en": "Yuki"
+    },
+    "shortName": {
+     "source": "09359:007152",
+     "en": "Yuki"
+    }
+   }
+  },
+  {
+   "charaId": 35,
+   "fields": {
+    "name": {
+     "source": "09359:007a86",
+     "en": "Hikaru Makihara"
+    },
+    "familyName": {
+     "source": "09359:007a9e",
+     "en": "Makihara"
+    },
+    "firstName": {
+     "source": "09359:007aaf",
+     "en": "Hikaru"
+    },
+    "shortName": {
+     "source": "09359:007ac0",
+     "en": "Hikaru"
+    }
+   }
+  },
+  {
+   "charaId": 36,
+   "fields": {
+    "name": {
+     "source": "09359:0083df",
+     "en": "Kaen Yuki"
+    },
+    "familyName": {
+     "source": "09359:0083f7",
+     "en": "Yuki"
+    },
+    "firstName": {
+     "source": "09359:008408",
+     "en": "Kaen"
+    },
+    "shortName": {
+     "source": "09359:008419",
+     "en": "Yuki"
+    }
+   }
+  },
+  {
+   "charaId": 37,
+   "fields": {
+    "name": {
+     "source": "09359:008cca",
+     "en": "Nami Komi"
+    },
+    "familyName": {
+     "source": "09359:008ce2",
+     "en": "Komi"
+    },
+    "firstName": {
+     "source": "09359:008cf3",
+     "en": "Nami"
+    },
+    "shortName": {
+     "source": "09359:008d04",
+     "en": "Komi"
+    }
+   }
+  },
+  {
+   "charaId": 38,
+   "fields": {
+    "name": {
+     "source": "09359:0095dd",
+     "en": "Count"
+    },
+    "familyName": {
+     "source": "09359:0095ef",
+     "en": "Count"
+    },
+    "firstName": {
+     "source": "09359:009600",
+     "en": "Count"
+    },
+    "shortName": {
+     "source": "09359:009611",
+     "en": "Count"
+    }
+   }
+  },
+  {
+   "charaId": 39,
+   "fields": {
+    "name": {
+     "source": "09359:009f18",
+     "en": "Toji Kazama"
+    },
+    "familyName": {
+     "source": "09359:009f30",
+     "en": "Kazama"
+    },
+    "firstName": {
+     "source": "09359:009f41",
+     "en": "Toji"
+    },
+    "shortName": {
+     "source": "09359:009f52",
+     "en": "Kazama"
+    }
+   }
+  },
+  {
+   "charaId": 40,
+   "fields": {
+    "name": {
+     "source": "09359:00a7ea",
+     "en": "Tadataka Zengyo"
+    },
+    "familyName": {
+     "source": "09359:00a802",
+     "en": "Zengyo"
+    },
+    "firstName": {
+     "source": "09359:00a813",
+     "en": "Tadataka"
+    },
+    "shortName": {
+     "source": "09359:00a824",
+     "en": "Zengyo"
+    }
+   }
+  },
+  {
+   "charaId": 41,
+   "fields": {
+    "name": {
+     "source": "09359:00b0dd",
+     "en": "Moe Ishizu"
+    },
+    "familyName": {
+     "source": "09359:00b0f3",
+     "en": "Ishizu"
+    },
+    "firstName": {
+     "source": "09359:00b104",
+     "en": "Moe"
+    },
+    "shortName": {
+     "source": "09359:00b113",
+     "en": "Ishizu"
+    }
+   }
+  },
+  {
+   "charaId": 42,
+   "fields": {
+    "name": {
+     "source": "09359:00b96a",
+     "en": "Yohei Takigawa"
+    },
+    "familyName": {
+     "source": "09359:00b982",
+     "en": "Takigawa"
+    },
+    "firstName": {
+     "source": "09359:00b993",
+     "en": "Yohei"
+    },
+    "shortName": {
+     "source": "09359:00b9a4",
+     "en": "Takigawa"
+    }
+   }
+  },
+  {
+   "charaId": 43,
+   "fields": {
+    "name": {
+     "source": "09359:00c249",
+     "en": "Mai Shibamura"
+    },
+    "familyName": {
+     "source": "09359:00c25f",
+     "en": "Shibamura"
+    },
+    "firstName": {
+     "source": "09359:00c270",
+     "en": "Mai"
+    },
+    "shortName": {
+     "source": "09359:00c27f",
+     "en": "Mai"
+    }
+   }
+  },
+  {
+   "charaId": 44,
+   "fields": {
+    "name": {
+     "source": "09360:00005a",
+     "en": "Seiji Sakuma"
+    },
+    "familyName": {
+     "source": "09360:000074",
+     "en": "Sakuma"
+    },
+    "firstName": {
+     "source": "09360:000087",
+     "en": "Seiji"
+    },
+    "shortName": {
+     "source": "09360:000098",
+     "en": "Sakuma"
+    }
+   }
+  },
+  {
+   "charaId": 45,
+   "fields": {
+    "name": {
+     "source": "09360:000583",
+     "en": "Junichi Tajima"
+    },
+    "familyName": {
+     "source": "09360:00059b",
+     "en": "Tajima"
+    },
+    "firstName": {
+     "source": "09360:0005ac",
+     "en": "Junichi"
+    },
+    "shortName": {
+     "source": "09360:0005bd",
+     "en": "Tajima"
+    }
+   }
+  },
+  {
+   "charaId": 46,
+   "fields": {
+    "name": {
+     "source": "09360:000a9d",
+     "en": "Mizuho Kurano"
+    },
+    "familyName": {
+     "source": "09360:000ab7",
+     "en": "Kurano"
+    },
+    "firstName": {
+     "source": "09360:000ac8",
+     "en": "Mizuho"
+    },
+    "shortName": {
+     "source": "09360:000adb",
+     "en": "Kurano"
+    }
+   }
+  },
+  {
+   "charaId": 47,
+   "fields": {
+    "name": {
+     "source": "09360:000fb2",
+     "en": "Hirokazu Takeda"
+    },
+    "familyName": {
+     "source": "09360:000fca",
+     "en": "Takeda"
+    },
+    "firstName": {
+     "source": "09360:000fdb",
+     "en": "Hirokazu"
+    },
+    "shortName": {
+     "source": "09360:000fec",
+     "en": "Takeda"
+    }
+   }
+  },
+  {
+   "charaId": 48,
+   "fields": {
+    "name": {
+     "source": "09360:0014d6",
+     "en": "Tomomi Tsujino"
+    },
+    "familyName": {
+     "source": "09360:0014ee",
+     "en": "Tsujino"
+    },
+    "firstName": {
+     "source": "09360:0014ff",
+     "en": "Tomomi"
+    },
+    "shortName": {
+     "source": "09360:001510",
+     "en": "Tsujino"
+    }
+   }
+  },
+  {
+   "charaId": 49,
+   "fields": {
+    "name": {
+     "source": "09360:001a04",
+     "en": "Toshiro Suzuki"
+    },
+    "familyName": {
+     "source": "09360:001a1c",
+     "en": "Suzuki"
+    },
+    "firstName": {
+     "source": "09360:001a2d",
+     "en": "Toshiro"
+    },
+    "shortName": {
+     "source": "09360:001a3e",
+     "en": "Toshiro"
+    }
+   }
+  },
+  {
+   "charaId": 50,
+   "fields": {
+    "name": {
+     "source": "09360:001f3d",
+     "en": "Kentaro Matsuo"
+    },
+    "familyName": {
+     "source": "09360:001f57",
+     "en": "Matsuo"
+    },
+    "firstName": {
+     "source": "09360:001f68",
+     "en": "Kentaro"
+    },
+    "shortName": {
+     "source": "09360:001f7b",
+     "en": "Matsuo"
+    }
+   }
+  },
+  {
+   "charaId": 51,
+   "fields": {
+    "name": {
+     "source": "09360:002469",
+     "en": "Yukari Tagami"
+    },
+    "familyName": {
+     "source": "09360:002483",
+     "en": "Tagami"
+    },
+    "firstName": {
+     "source": "09360:002494",
+     "en": "Yukari"
+    },
+    "shortName": {
+     "source": "09360:0024a7",
+     "en": "Tagami"
+    }
+   }
+  },
+  {
+   "charaId": 52,
+   "fields": {
+    "name": {
+     "source": "09360:002987",
+     "en": "Azusa Hikomuro"
+    },
+    "familyName": {
+     "source": "09360:0029a3",
+     "en": "Hikomuro"
+    },
+    "firstName": {
+     "source": "09360:0029b6",
+     "en": "Azusa"
+    },
+    "shortName": {
+     "source": "09360:0029c9",
+     "en": "Hikomuro"
+    }
+   }
+  },
+  {
+   "charaId": 53,
+   "fields": {
+    "name": {
+     "source": "09360:002eb1",
+     "en": "Masayoshi Ono"
+    },
+    "familyName": {
+     "source": "09360:002ec9",
+     "en": "Ono"
+    },
+    "firstName": {
+     "source": "09360:002eda",
+     "en": "Masayoshi"
+    },
+    "shortName": {
+     "source": "09360:002eeb",
+     "en": "Ono"
+    }
+   }
+  },
+  {
+   "charaId": 54,
+   "fields": {
+    "name": {
+     "source": "09360:0033dd",
+     "en": "Satomi Kozeki"
+    },
+    "familyName": {
+     "source": "09360:0033f5",
+     "en": "Kozeki"
+    },
+    "firstName": {
+     "source": "09360:003406",
+     "en": "Satomi"
+    },
+    "shortName": {
+     "source": "09360:003417",
+     "en": "Kozeki"
+    }
+   }
+  },
+  {
+   "charaId": 55,
+   "fields": {
+    "name": {
+     "source": "09360:003906",
+     "en": "Hiroshi Ishizuka"
+    },
+    "familyName": {
+     "source": "09360:00391c",
+     "en": "Ishizuka"
+    },
+    "firstName": {
+     "source": "09360:00392d",
+     "en": "Hiroshi"
+    },
+    "shortName": {
+     "source": "09360:00393c",
+     "en": "Ishizuka"
+    }
+   }
+  },
+  {
+   "charaId": 56,
+   "fields": {
+    "name": {
+     "source": "09360:003e42",
+     "en": "Eris Yamamoto"
+    },
+    "familyName": {
+     "source": "09360:003e5c",
+     "en": "Yamamoto"
+    },
+    "firstName": {
+     "source": "09360:003e6d",
+     "en": "Eris"
+    },
+    "shortName": {
+     "source": "09360:003e80",
+     "en": "Yamamoto"
+    }
+   }
+  },
+  {
+   "charaId": 57,
+   "fields": {
+    "name": {
+     "source": "09360:004351",
+     "en": "Koji Otsuka"
+    },
+    "familyName": {
+     "source": "09360:004369",
+     "en": "Otsuka"
+    },
+    "firstName": {
+     "source": "09360:00437a",
+     "en": "Koji"
+    },
+    "shortName": {
+     "source": "09360:00438b",
+     "en": "Otsuka"
+    }
+   }
+  },
+  {
+   "charaId": 58,
+   "fields": {
+    "name": {
+     "source": "09360:00486e",
+     "en": "Chie Nakayama"
+    },
+    "familyName": {
+     "source": "09360:004886",
+     "en": "Nakayama"
+    },
+    "firstName": {
+     "source": "09360:004897",
+     "en": "Chie"
+    },
+    "shortName": {
+     "source": "09360:0048a8",
+     "en": "Nakayama"
+    }
+   }
+  },
+  {
+   "charaId": 59,
+   "fields": {
+    "name": {
+     "source": "09360:004db2",
+     "en": "Serie Shinoyama"
+    },
+    "familyName": {
+     "source": "09360:004dcc",
+     "en": "Shinoyama"
+    },
+    "firstName": {
+     "source": "09360:004ddd",
+     "en": "Serie"
+    },
+    "shortName": {
+     "source": "09360:004df0",
+     "en": "Shinoyama"
+    }
+   }
+  },
+  {
+   "charaId": 60,
+   "fields": {
+    "name": {
+     "source": "09360:0052e8",
+     "en": "Eitaro Nagano"
+    },
+    "familyName": {
+     "source": "09360:005302",
+     "en": "Nagano"
+    },
+    "firstName": {
+     "source": "09360:005313",
+     "en": "Eitaro"
+    },
+    "shortName": {
+     "source": "09360:005326",
+     "en": "Nagano"
+    }
+   }
+  },
+  {
+   "charaId": 61,
+   "fields": {
+    "name": {
+     "source": "09360:00580d",
+     "en": "Takeharu Shima"
+    },
+    "familyName": {
+     "source": "09360:005823",
+     "en": "Shima"
+    },
+    "firstName": {
+     "source": "09360:005832",
+     "en": "Takeharu"
+    },
+    "shortName": {
+     "source": "09360:005843",
+     "en": "Shima"
+    }
+   }
+  },
+  {
+   "charaId": 62,
+   "fields": {
+    "name": {
+     "source": "09360:005d37",
+     "en": "Shimashima"
+    },
+    "familyName": {
+     "source": "09360:005d4d",
+     "en": "Shimashima"
+    },
+    "firstName": {
+     "source": "09360:005d62",
+     "en": "Shimashima"
+    },
+    "shortName": {
+     "source": "09360:005d77",
+     "en": "Shimashima"
+    }
+   }
+  },
+  {
+   "charaId": 63,
+   "fields": {
+    "name": {
+     "source": "09360:006240",
+     "en": "Ayako Miyako"
+    },
+    "familyName": {
+     "source": "09360:006256",
+     "en": "Miyako"
+    },
+    "firstName": {
+     "source": "09360:006265",
+     "en": "Ayako"
+    },
+    "shortName": {
+     "source": "09360:006276",
+     "en": "Miyako"
+    }
+   }
+  },
+  {
+   "charaId": 64,
+   "fields": {
+    "name": {
+     "source": "09360:006785",
+     "en": "Taihei Osako"
+    },
+    "familyName": {
+     "source": "09360:00679d",
+     "en": "Osako"
+    },
+    "firstName": {
+     "source": "09360:0067ae",
+     "en": "Taihei"
+    },
+    "shortName": {
+     "source": "09360:0067bf",
+     "en": "Osako"
+    }
+   }
+  },
+  {
+   "charaId": 65,
+   "fields": {
+    "name": {
+     "source": "09360:006c77",
+     "en": "Yasumitsu Wakamiya"
+    },
+    "familyName": {
+     "source": "09360:006c8f",
+     "en": "Wakamiya"
+    },
+    "firstName": {
+     "source": "09360:006ca0",
+     "en": "Yasumitsu"
+    },
+    "shortName": {
+     "source": "09360:006cb1",
+     "en": "Wakamiya"
+    }
+   }
+  },
+  {
+   "charaId": 66,
+   "fields": {
+    "name": {
+     "source": "09360:0071f7",
+     "en": "Motoko Hara"
+    },
+    "familyName": {
+     "source": "09360:00720d",
+     "en": "Hara"
+    },
+    "firstName": {
+     "source": "09360:00721c",
+     "en": "Motoko"
+    },
+    "shortName": {
+     "source": "09360:00722d",
+     "en": "Hara"
+    }
+   }
+  },
+  {
+   "charaId": 67,
+   "fields": {
+    "name": {
+     "source": "09360:00771c",
+     "en": "Seika Mori"
+    },
+    "familyName": {
+     "source": "09360:007732",
+     "en": "Mori"
+    },
+    "firstName": {
+     "source": "09360:007741",
+     "en": "Seika"
+    },
+    "shortName": {
+     "source": "09360:007752",
+     "en": "Mori"
+    }
+   }
+  },
+  {
+   "charaId": 68,
+   "fields": {
+    "name": {
+     "source": "09360:007c50",
+     "en": "Daisuke Akane"
+    },
+    "familyName": {
+     "source": "09360:007c66",
+     "en": "Akane"
+    },
+    "firstName": {
+     "source": "09360:007c75",
+     "en": "Daisuke"
+    },
+    "shortName": {
+     "source": "09360:007c86",
+     "en": "Akane"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "status": ["Target down","Arrived","Rescued","Breach","Time left","Base","Escaped","Killed","Impact","Recon out","Guards lost","Ally breach","Ally hit","Treat critical","Wait","Refill"],
+ "orders": ["Push","Retreat"],
+ "fault": ["Fault"],
+ "upper": ["Goblin","Hitoban","Basilisk","Owlbear","S. Slime","V. Bat","G. Toad","Tarantella","E. Fox"],
+ "single": ["Hecaton"],
+ "left": ["Vouivre","Scylla","Gorgon","Behemoth","A. Baena","Minotaur","Chimera","SW Zombie"],
+ "right": ["G. Demon","L. Demon","Wight","Kobold","Skeleton","Goblin L.","Nightmare","Penta 5"]
+}

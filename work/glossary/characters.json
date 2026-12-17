@@ -1,0 +1,319 @@
+{
+  "convention": "Given name first. Long vowels use plain ASCII. Short is the UI form, not necessarily a nickname. Null means no verified nickname. Roles describe the opening or profile, not a fixed assignment in every playthrough. Gender follows the game's character table.",
+  "characters": [
+    {
+      "jp": "石田咲良",
+      "en": "Sara Ishida",
+      "short": "Ishida",
+      "nickname": null,
+      "gender": "female",
+      "role": "Trial company commander",
+      "voice": "Brilliant, vain, confident",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "横山亜美",
+      "en": "Ami Yokoyama",
+      "short": "Yokoyama",
+      "nickname": null,
+      "gender": "female",
+      "role": "Vanguard",
+      "voice": "Reliable, hotheaded and old-fashioned",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "小島航",
+      "en": "Ko Kojima",
+      "short": "Ko",
+      "nickname": null,
+      "gender": "male",
+      "role": "Student soldier, Sora's younger brother",
+      "voice": "Aloof, driven by justice",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "村田彩華",
+      "en": "Saika Murata",
+      "short": "Murata",
+      "nickname": null,
+      "gender": "female",
+      "role": "Tutorial platoon leader",
+      "voice": "Considerate, weary, unassuming",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "竹内優斗",
+      "en": "Yuto Takeuchi",
+      "short": "Takeuchi",
+      "nickname": null,
+      "gender": "male",
+      "role": "Pilot",
+      "voice": "Good-natured and gullible",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "谷口竜馬",
+      "en": "Ryoma Taniguchi",
+      "short": "Taniguchi",
+      "nickname": null,
+      "gender": "male",
+      "role": "Student soldier, new to Platoon 3211",
+      "voice": "Formal and by the book",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "鈴木真央",
+      "en": "Maho Suzuki",
+      "short": "Maho",
+      "nickname": "Suzuki Fantasia",
+      "gender": "female",
+      "role": "Student soldier",
+      "voice": "Enigmatic",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "佐藤尚也",
+      "en": "Naoya Sato",
+      "short": "Sato",
+      "nickname": null,
+      "gender": "male",
+      "role": "Maho's self-appointed protector",
+      "voice": "Devoted, resolute",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "渡部愛梨沙",
+      "en": "Arisa Watanabe",
+      "short": "Watanabe",
+      "nickname": null,
+      "gender": "female",
+      "role": "Student soldier, new to Platoon 3211",
+      "voice": "Blunt, energetic",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "野口直也",
+      "en": "Michiya Noguchi",
+      "short": "Noguchi",
+      "nickname": "Sock Atlantis",
+      "gender": "male",
+      "role": "Student soldier",
+      "voice": "Matter-of-fact on the war. Switches to theatrical declarations as Sock Atlantis.",
+      "sources": [
+        "10671_GT_NOGU_016.TXT",
+        "https://w.atwiki.jp/gpo_white/pages/95.html",
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "山口葉月",
+      "en": "Hazuki Yamaguchi",
+      "short": "Yamaguchi",
+      "nickname": null,
+      "gender": "female",
+      "role": "Student soldier",
+      "voice": "Caring, forgetful, fast talker",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "岩崎仲俊",
+      "en": "Nakatoshi Iwasaki",
+      "short": "Iwasaki",
+      "nickname": null,
+      "gender": "male",
+      "role": "Student soldier and writer",
+      "voice": "Eloquent freeloader",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "工藤百華",
+      "en": "Momoka Kudo",
+      "short": "Kudo",
+      "nickname": null,
+      "gender": "female",
+      "role": "Student soldier, new to Platoon 3211",
+      "voice": "Alluring and mysterious",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "菅原乃恵留",
+      "en": "Noel Sugawara",
+      "short": "Sugawara",
+      "nickname": null,
+      "gender": "female",
+      "role": "Student soldier, new to Platoon 3211",
+      "voice": "Talented, high achiever",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "吉田遥",
+      "en": "Haruka Yoshida",
+      "short": "Yoshida",
+      "nickname": null,
+      "gender": "female",
+      "role": "Student soldier",
+      "voice": "Intuitive gamer, uneasy around boys",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "上田虎雄",
+      "en": "Torao Ueda",
+      "short": "Ueda",
+      "nickname": null,
+      "gender": "male",
+      "role": "Student soldier",
+      "voice": "Timid, talks to himself",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "小島空",
+      "en": "Sora Kojima",
+      "short": "Sora",
+      "nickname": null,
+      "gender": "male",
+      "role": "Homeroom teacher, Ko's older brother",
+      "voice": "Informal and eccentric",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "ハードボイルドペンギン",
+      "en": "Hard-Boiled Penguin",
+      "short": "Penguin",
+      "nickname": "Penguin",
+      "gender": "male",
+      "role": "Penguin adviser",
+      "voice": "World-weary, enigmatic",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html"
+      ]
+    },
+    {
+      "jp": "瀬戸口隆之",
+      "en": "Takayuki Setoguchi",
+      "short": "Setoguchi",
+      "nickname": null,
+      "gender": "male",
+      "role": "Kyushu transfer",
+      "voice": "Flippant",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://www.alfasystem.net/game/gp/character_syoukai.html",
+        "https://w.atwiki.jp/gpo_white/pages/110.html"
+      ]
+    },
+    {
+      "jp": "壬生屋未央",
+      "en": "Mio Mibuya",
+      "short": "Mibuya",
+      "nickname": null,
+      "gender": "female",
+      "role": "Kyushu transfer",
+      "voice": "Strict, disciplined",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://www.alfasystem.net/game/gp/character_syoukai.html",
+        "https://w.atwiki.jp/gpo_white/pages/110.html"
+      ]
+    },
+    {
+      "jp": "東原希望",
+      "en": "Nozomi Higashihara",
+      "short": "Higashihara",
+      "nickname": null,
+      "gender": "female",
+      "role": "Kyushu transfer",
+      "voice": "Small, gifted at synchronization. Tone unconfirmed",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://www.alfasystem.net/game/gp/character_syoukai.html",
+        "https://w.atwiki.jp/gpo_white/pages/110.html"
+      ]
+    },
+    {
+      "jp": "青の厚志",
+      "en": "Atsushi the Blue",
+      "short": "Atsushi",
+      "nickname": "Atsushi the Blue",
+      "gender": "male",
+      "role": "Kyushu veteran",
+      "voice": "Pivotal in Kyushu. Tone unconfirmed",
+      "sources": [
+        "09358_CHR000.DBX",
+        "11247_TITLEMESS.AQA",
+        "https://www.alfasystem.net/game/gp/character_syoukai.html",
+        "https://w.atwiki.jp/gpo_white/pages/110.html"
+      ]
+    }
+  ]
+}

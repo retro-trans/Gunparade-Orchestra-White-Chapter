@@ -1,0 +1,17 @@
+{
+  "speakerRoles": {
+    "小神族": "Little God"
+  },
+  "terms": {
+    "妖怪タライ落とし": "Washtub Demon",
+    "タライ": "washtub",
+    "動物神": "animal god",
+    "番長": "schoolyard boss"
+  },
+  "destinations": {
+    "09421": "Inside Hangar",
+    "09423": "School Store",
+    "09425": "Behind Gym",
+    "09427": "Classroom"
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "10064:000045": "Choose where to fly on the Broom.",
+ "10064:00007c": "<It's closed now. You can't travel there.>",
+ "10064:0000b9": "<Closed for now as the war worsens.>",
+ "10064:0000f6": "<Closed on Sundays.>",
+ "10065:000047": "Choose a target.",
+ "10065:00007e": "<You cast a charm with %371A.>",
+ "10065:0000ba": "<%371B to %371C - %371D>",
+ "10065:0000e0": "<increased.>",
+ "10065:000107": "<%371C's Charm increased.>",
+ "10065:00013b": "<It had no effect...>",
+ "10066:000045": "Choose a target.",
+ "10066:00007c": "<You cast a curse with %372A.>",
+ "10066:0000b4": "<%372B's %372C decreased.>",
+ "10066:0000e9": "<The curse rebounded on %372B...>",
+ "10067:000043": "<You make a bouquet with %373A.>"
+}

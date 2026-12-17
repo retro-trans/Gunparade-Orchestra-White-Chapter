@@ -1,0 +1,12 @@
+{
+ "set_meals": "Set Meals",
+ "rice_bowls": "Rice Bowls",
+ "noodles": "Noodles",
+ "tray_return": "Tray Return",
+ "short": {
+  "set_meals": "SETS",
+  "rice_bowls": "BOWLS",
+  "noodles": "NOODLES",
+  "tray_return": "RETURN"
+ }
+}

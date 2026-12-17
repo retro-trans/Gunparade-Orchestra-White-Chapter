@@ -1,0 +1,4016 @@
+{
+ "source": "10199_ITEMDATA.AQA",
+ "note": "English display labels only. Preserve original item keys. Review flags identify unresolved wording or readings.",
+ "items": [
+  {
+   "item": "i000",
+   "id": "10199:000038",
+   "jp": "熱血飲料ファイト",
+   "en": "Fight Energy Drink",
+   "width24": 182,
+   "review": false
+  },
+  {
+   "item": "i001",
+   "id": "10199:0000f4",
+   "jp": "機動飲料ムーブ",
+   "en": "Move Sports Drink",
+   "width24": 176,
+   "review": false
+  },
+  {
+   "item": "i002",
+   "id": "10199:0001b1",
+   "jp": "雑巾",
+   "en": "Cleaning Rag",
+   "width24": 124,
+   "review": false
+  },
+  {
+   "item": "i003",
+   "id": "10199:00027f",
+   "jp": "牛乳を吸った雑巾",
+   "en": "Milk-Soaked Rag",
+   "width24": 156,
+   "review": false
+  },
+  {
+   "item": "i004",
+   "id": "10199:000354",
+   "jp": "合格祈願のお守り",
+   "en": "Exam Charm",
+   "width24": 110,
+   "review": false
+  },
+  {
+   "item": "i005",
+   "id": "10199:000437",
+   "jp": "安産のお守り",
+   "en": "Safe Delivery Charm",
+   "width24": 192,
+   "review": false
+  },
+  {
+   "item": "i006",
+   "id": "10199:00051c",
+   "jp": "ショートケーキ",
+   "en": "Shortcake",
+   "width24": 102,
+   "review": false
+  },
+  {
+   "item": "i007",
+   "id": "10199:000601",
+   "jp": "裏やきそばパン",
+   "en": "Secret Yakisoba Bun",
+   "width24": 204,
+   "review": false
+  },
+  {
+   "item": "i008",
+   "id": "10199:0006ff",
+   "jp": "スイカ",
+   "en": "Watermelon",
+   "width24": 106,
+   "review": false
+  },
+  {
+   "item": "i009",
+   "id": "10199:0007dd",
+   "jp": "シュークリーム",
+   "en": "Cream Puff",
+   "width24": 106,
+   "review": false
+  },
+  {
+   "item": "i010",
+   "id": "10199:0008c3",
+   "jp": "やきそばパン",
+   "en": "Yakisoba Bun",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i011",
+   "id": "10199:0009b3",
+   "jp": "おにぎり",
+   "en": "Rice Ball",
+   "width24": 80,
+   "review": false
+  },
+  {
+   "item": "i012",
+   "id": "10199:000a9f",
+   "jp": "カレーパン",
+   "en": "Curry Bun",
+   "width24": 94,
+   "review": false
+  },
+  {
+   "item": "i013",
+   "id": "10199:000b8d",
+   "jp": "20倍カレーパン",
+   "en": "20x Spicy Curry Bun",
+   "width24": 196,
+   "review": false
+  },
+  {
+   "item": "i014",
+   "id": "10199:000c7f",
+   "jp": "アイスクリーム",
+   "en": "Ice Cream",
+   "width24": 90,
+   "review": false
+  },
+  {
+   "item": "i015",
+   "id": "10199:000d65",
+   "jp": "チョコレート",
+   "en": "Chocolate",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i016",
+   "id": "10199:000e49",
+   "jp": "ハヤシヨーグルト",
+   "en": "Hayashi Yogurt",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i017",
+   "id": "10199:000f25",
+   "jp": "カップ麺",
+   "en": "Cup Noodles",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i018",
+   "id": "10199:001005",
+   "jp": "ツナ缶",
+   "en": "Canned Tuna",
+   "width24": 126,
+   "review": false
+  },
+  {
+   "item": "i019",
+   "id": "10199:0010ef",
+   "jp": "ポテトチップ",
+   "en": "Potato Chips",
+   "width24": 128,
+   "review": false
+  },
+  {
+   "item": "i020",
+   "id": "10199:0011d3",
+   "jp": "ハンバーガー",
+   "en": "Hamburger",
+   "width24": 100,
+   "review": false
+  },
+  {
+   "item": "i021",
+   "id": "10199:0012c3",
+   "jp": "スポーツドリンク",
+   "en": "Sports Drink",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i022",
+   "id": "10199:0013b0",
+   "jp": "コーヒー",
+   "en": "Coffee",
+   "width24": 68,
+   "review": false
+  },
+  {
+   "item": "i023",
+   "id": "10199:001477",
+   "jp": "高級キャンディ",
+   "en": "Premium Candy",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i024",
+   "id": "10199:001559",
+   "jp": "牛乳",
+   "en": "Milk",
+   "width24": 34,
+   "review": false
+  },
+  {
+   "item": "i025",
+   "id": "10199:001618",
+   "jp": "コーラ",
+   "en": "Cola",
+   "width24": 40,
+   "review": false
+  },
+  {
+   "item": "i026",
+   "id": "10199:0016da",
+   "jp": "紅茶",
+   "en": "Black Tea",
+   "width24": 94,
+   "review": false
+  },
+  {
+   "item": "i027",
+   "id": "10199:001799",
+   "jp": "特製ドリンク",
+   "en": "Special Drink",
+   "width24": 126,
+   "review": false
+  },
+  {
+   "item": "i028",
+   "id": "10199:001880",
+   "jp": "ホットドッグ",
+   "en": "Hot Dog",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i029",
+   "id": "10199:001966",
+   "jp": "クッキーの素",
+   "en": "Cookie Mix",
+   "width24": 102,
+   "review": false
+  },
+  {
+   "item": "i030",
+   "id": "10199:001a41",
+   "jp": "地獄クッキー",
+   "en": "Cookies from Hell",
+   "width24": 164,
+   "review": false
+  },
+  {
+   "item": "i031",
+   "id": "10199:001b1f",
+   "jp": "特製クッキー",
+   "en": "Special Cookies",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i032",
+   "id": "10199:001c0a",
+   "jp": "リトルチョコ",
+   "en": "Little Chocolate",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i033",
+   "id": "10199:001d00",
+   "jp": "ハートチョコ",
+   "en": "Heart Chocolate",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i034",
+   "id": "10199:001dfa",
+   "jp": "特製チョコ",
+   "en": "Special Chocolate",
+   "width24": 174,
+   "review": false
+  },
+  {
+   "item": "i035",
+   "id": "10199:001ef5",
+   "jp": "いびつなチョコ",
+   "en": "Lopsided Chocolate",
+   "width24": 194,
+   "review": false
+  },
+  {
+   "item": "i036",
+   "id": "10199:001fd3",
+   "jp": "湯煎ブロックチョコ",
+   "en": "Melting Chocolate",
+   "width24": 172,
+   "review": false
+  },
+  {
+   "item": "i037",
+   "id": "10199:00207d",
+   "jp": "スポーツ新聞",
+   "en": "Sports Paper",
+   "width24": 128,
+   "review": false
+  },
+  {
+   "item": "i038",
+   "id": "10199:00213f",
+   "jp": "月刊裏の美食会",
+   "en": "Secret Gourmet Monthly",
+   "width24": 230,
+   "review": false,
+   "reviewNote": "Retains the secret dining theme and monthly schedule. The description confirms the foodie audience."
+  },
+  {
+   "item": "i039",
+   "id": "10199:002204",
+   "jp": "週刊ラリアット",
+   "en": "Weekly Lariat",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i040",
+   "id": "10199:0022c3",
+   "jp": "月刊お笑いマンガ大将",
+   "en": "Monthly Gag Manga King",
+   "width24": 230,
+   "review": false,
+   "reviewNote": "Gag manga matches the genre in the description. King retains the boastful title."
+  },
+  {
+   "item": "i041",
+   "id": "10199:00238f",
+   "jp": "もみじまんじゅう",
+   "en": "Maple Leaf Cakes",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i042",
+   "id": "10199:00249d",
+   "jp": "本当になかった怖い話",
+   "en": "Horror That Never Happened",
+   "width24": 276,
+   "review": false
+  },
+  {
+   "item": "i043",
+   "id": "10199:002568",
+   "jp": "週刊マガデー",
+   "en": "Weekly Magaday",
+   "width24": 154,
+   "review": false,
+   "reviewNote": "Preserve the invented weekly title. Magaday echoes Magazine and Sunday, a plausible blend rather than a confirmed attribution."
+  },
+  {
+   "item": "i044",
+   "id": "10199:002640",
+   "jp": "週刊トレンディー",
+   "en": "Weekly Trendy",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i045",
+   "id": "10199:00272b",
+   "jp": "週刊セクシー",
+   "en": "Weekly Sexy",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i046",
+   "id": "10199:0027e8",
+   "jp": "季刊鉄野郎",
+   "en": "Rail Guys Quarterly",
+   "width24": 184,
+   "review": false
+  },
+  {
+   "item": "i047",
+   "id": "10199:0028af",
+   "jp": "戦術教本",
+   "en": "Tactics Manual",
+   "width24": 146,
+   "review": false
+  },
+  {
+   "item": "i048",
+   "id": "10199:002970",
+   "jp": "月刊少女はらとむね",
+   "en": "Belly & Bust Girls' Monthly",
+   "width24": 248,
+   "review": false,
+   "reviewNote": "Keeps the paired body terms and the girls' magazine format."
+  },
+  {
+   "item": "i049",
+   "id": "10199:002a3c",
+   "jp": "ガンパレ攻略本",
+   "en": "Gunparade Strategy Guide",
+   "width24": 258,
+   "review": false
+  },
+  {
+   "item": "i050",
+   "id": "10199:002b0e",
+   "jp": "月刊パリパリマシーン",
+   "en": "Monthly Pari Pari Machine",
+   "width24": 246,
+   "review": false,
+   "reviewNote": "Keep Pari Pari in the fictional motorcycle title. The P sounds distinguish it from the real magazine Bari Bari Machine."
+  },
+  {
+   "item": "i051",
+   "id": "10199:002be1",
+   "jp": "峠のＧ",
+   "en": "G of the Mountain Pass",
+   "width24": 228,
+   "review": false,
+   "reviewNote": "Retain the mountain pass and the letter G. The racing manga description supports the setting. No specific parody is assumed."
+  },
+  {
+   "item": "i052",
+   "id": "10199:002cae",
+   "jp": "ヤブ医者によろぴく",
+   "en": "Say Hi to Dr. Quack",
+   "width24": 186,
+   "review": false,
+   "reviewNote": "Dr. Quack preserves the medical joke and Say Hi keeps the informal greeting."
+  },
+  {
+   "item": "i053",
+   "id": "10199:002d7d",
+   "jp": "暗闇のチェス",
+   "en": "Chess in the Dark",
+   "width24": 174,
+   "review": false
+  },
+  {
+   "item": "i054",
+   "id": "10199:002e52",
+   "jp": "彼氏彼女と他人の事情",
+   "en": "His, Hers & Everyone Else's",
+   "width24": 266,
+   "review": false,
+   "reviewNote": "Keeps the three possessives and implied romantic affairs from the teen romance description."
+  },
+  {
+   "item": "i055",
+   "id": "10199:002f38",
+   "jp": "月刊歴史ライフ",
+   "en": "History Life Monthly",
+   "width24": 198,
+   "review": false
+  },
+  {
+   "item": "i056",
+   "id": "10199:00300d",
+   "jp": "季刊ミリタリー",
+   "en": "Military Quarterly",
+   "width24": 166,
+   "review": false
+  },
+  {
+   "item": "i057",
+   "id": "10199:0030fe",
+   "jp": "週刊MONDAY",
+   "en": "Weekly MONDAY",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i058",
+   "id": "10199:0031bf",
+   "jp": "月刊ワールドTODAY",
+   "en": "World TODAY Monthly",
+   "width24": 194,
+   "review": false
+  },
+  {
+   "item": "i059",
+   "id": "10199:003293",
+   "jp": "月刊ホビーランド",
+   "en": "Hobby Land Monthly",
+   "width24": 194,
+   "review": false
+  },
+  {
+   "item": "i060",
+   "id": "10199:003370",
+   "jp": "体操服",
+   "en": "Gym Clothes",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i061",
+   "id": "10199:00342c",
+   "jp": "水着",
+   "en": "Swimsuit",
+   "width24": 82,
+   "review": false
+  },
+  {
+   "item": "i062",
+   "id": "10199:0034ee",
+   "jp": "教科書",
+   "en": "Textbook",
+   "width24": 94,
+   "review": false
+  },
+  {
+   "item": "i063",
+   "id": "10199:0035b6",
+   "jp": "ノート",
+   "en": "Notebook",
+   "width24": 94,
+   "review": false
+  },
+  {
+   "item": "i064",
+   "id": "10199:003695",
+   "jp": "シャーペン",
+   "en": "Mechanical Pencil",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i065",
+   "id": "10199:003773",
+   "jp": "日記帳",
+   "en": "Diary",
+   "width24": 50,
+   "review": false
+  },
+  {
+   "item": "i066",
+   "id": "10199:00382f",
+   "jp": "靴下",
+   "en": "Socks",
+   "width24": 60,
+   "review": false
+  },
+  {
+   "item": "i067",
+   "id": "10199:003906",
+   "jp": "風景写真",
+   "en": "Landscape Photo",
+   "width24": 172,
+   "review": false
+  },
+  {
+   "item": "i068",
+   "id": "10199:0039c1",
+   "jp": "ぼやけた写真",
+   "en": "Blurry Photo",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i069",
+   "id": "10199:003a93",
+   "jp": "リコーダー",
+   "en": "Recorder",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i070",
+   "id": "10199:003b3c",
+   "jp": "眼鏡",
+   "en": "Glasses",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i071",
+   "id": "10199:003c05",
+   "jp": "可愛いレターセット",
+   "en": "Cute Stationery Set",
+   "width24": 198,
+   "review": false
+  },
+  {
+   "item": "i072",
+   "id": "10199:003cc9",
+   "jp": "ラブレター",
+   "en": "Love Letter",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i073",
+   "id": "10199:003d94",
+   "jp": "遺書",
+   "en": "Farewell Note",
+   "width24": 128,
+   "review": false
+  },
+  {
+   "item": "i074",
+   "id": "10199:003e5c",
+   "jp": "ちょっとＨなビデオ",
+   "en": "Racy Video",
+   "width24": 108,
+   "review": false
+  },
+  {
+   "item": "i075",
+   "id": "10199:003f49",
+   "jp": "お笑いビデオ",
+   "en": "Comedy Video",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i076",
+   "id": "10199:004039",
+   "jp": "怪しいビデオ",
+   "en": "Suspicious Video",
+   "width24": 168,
+   "review": false
+  },
+  {
+   "item": "i077",
+   "id": "10199:00411c",
+   "jp": "すごい絵",
+   "en": "Great Painting",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i078",
+   "id": "10199:0041dd",
+   "jp": "下手な絵",
+   "en": "Bad Painting",
+   "width24": 124,
+   "review": false
+  },
+  {
+   "item": "i079",
+   "id": "10199:00429f",
+   "jp": "ハリセン",
+   "en": "Paper Fan",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i080",
+   "id": "10199:00436d",
+   "jp": "特大ハリセン",
+   "en": "Giant Paper Fan",
+   "width24": 156,
+   "review": false
+  },
+  {
+   "item": "i081",
+   "id": "10199:004440",
+   "jp": "髪が伸びる人形",
+   "en": "Hair-Growing Doll",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i082",
+   "id": "10199:004507",
+   "jp": "ぬいぐるみ",
+   "en": "Stuffed Toy",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i083",
+   "id": "10199:0045d8",
+   "jp": "ウサギさんの人形",
+   "en": "Bunny Doll",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i084",
+   "id": "10199:0046ad",
+   "jp": "みんなと撮った写真",
+   "en": "Group Photo",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i085",
+   "id": "10199:004791",
+   "jp": "心霊写真",
+   "en": "Ghost Photo",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i086",
+   "id": "10199:004851",
+   "jp": "家族の写真",
+   "en": "Family Photo",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i087",
+   "id": "10199:00491c",
+   "jp": "想いでの写真",
+   "en": "Keepsake Photo",
+   "width24": 160,
+   "review": false
+  },
+  {
+   "item": "i088",
+   "id": "10199:0049e9",
+   "jp": "安っぽい指輪",
+   "en": "Cheap Ring",
+   "width24": 108,
+   "review": false
+  },
+  {
+   "item": "i089",
+   "id": "10199:004abd",
+   "jp": "呪いの指輪",
+   "en": "Cursed Ring",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i090",
+   "id": "10199:004baa",
+   "jp": "イヤリング",
+   "en": "Clip-On Earrings",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i091",
+   "id": "10199:004c75",
+   "jp": "紫水晶",
+   "en": "Amethyst",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i092",
+   "id": "10199:004d43",
+   "jp": "禍禍しい宝石",
+   "en": "Sinister Gem",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i093",
+   "id": "10199:004e19",
+   "jp": "洗濯洗剤",
+   "en": "Laundry Detergent",
+   "width24": 186,
+   "review": false
+  },
+  {
+   "item": "i094",
+   "id": "10199:004edf",
+   "jp": "紙飛行機",
+   "en": "Paper Plane",
+   "width24": 114,
+   "review": false
+  },
+  {
+   "item": "i095",
+   "id": "10199:004fa5",
+   "jp": "コロン",
+   "en": "Cologne",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i096",
+   "id": "10199:005079",
+   "jp": "鉄アレイ",
+   "en": "Dumbbell",
+   "width24": 80,
+   "review": false
+  },
+  {
+   "item": "i097",
+   "id": "10199:005159",
+   "jp": "金の延べ棒",
+   "en": "Gold Bar",
+   "width24": 78,
+   "review": false
+  },
+  {
+   "item": "i098",
+   "id": "10199:005218",
+   "jp": "聖銃のレプリカ",
+   "en": "Holy Gun Replica",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i099",
+   "id": "10199:0052e0",
+   "jp": "大昔の壊れた拳銃",
+   "en": "Broken Antique Pistol",
+   "width24": 212,
+   "review": false
+  },
+  {
+   "item": "i100",
+   "id": "10199:0053b9",
+   "jp": "デジタルカメラ",
+   "en": "Digital Camera",
+   "width24": 136,
+   "review": false
+  },
+  {
+   "item": "i101",
+   "id": "10199:005475",
+   "jp": "草笛",
+   "en": "Grass Whistle",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i102",
+   "id": "10199:00552f",
+   "jp": "サングラス",
+   "en": "Sunglasses",
+   "width24": 112,
+   "review": false
+  },
+  {
+   "item": "i103",
+   "id": "10199:005600",
+   "jp": "アイシャドウチップ",
+   "en": "Eyeshadow Applicator",
+   "width24": 214,
+   "review": false
+  },
+  {
+   "item": "i104",
+   "id": "10199:0056e2",
+   "jp": "アイドルの色紙",
+   "en": "Idol's Autograph",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i105",
+   "id": "10199:0057af",
+   "jp": "工具箱",
+   "en": "Toolbox",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i106",
+   "id": "10199:00588b",
+   "jp": "傘",
+   "en": "Umbrella",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i107",
+   "id": "10199:005933",
+   "jp": "油絵セット",
+   "en": "Oil Painting Kit",
+   "width24": 144,
+   "review": false
+  },
+  {
+   "item": "i108",
+   "id": "10199:005a01",
+   "jp": "目薬",
+   "en": "Eye Drops",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i109",
+   "id": "10199:005ad1",
+   "jp": "カードゲーム",
+   "en": "Card Game",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i110",
+   "id": "10199:005b9f",
+   "jp": "アイドルのトランプ",
+   "en": "Idol Playing Cards",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i111",
+   "id": "10199:005c7f",
+   "jp": "ポケットティッシュ",
+   "en": "Pocket Tissues",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i112",
+   "id": "10199:005d3d",
+   "jp": "自爆装置",
+   "en": "Self-Destruct Device",
+   "width24": 206,
+   "review": false
+  },
+  {
+   "item": "i113",
+   "id": "10199:005dfc",
+   "jp": "救急箱",
+   "en": "First Aid Kit",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i114",
+   "id": "10199:005ec5",
+   "jp": "ふりふりエプロン",
+   "en": "Frilly Apron",
+   "width24": 108,
+   "review": false
+  },
+  {
+   "item": "i115",
+   "id": "10199:005fb3",
+   "jp": "ウサ耳キャップ",
+   "en": "Bunny Ear Hat",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i116",
+   "id": "10199:0060b4",
+   "jp": "ドクロのピアス",
+   "en": "Skull Earrings",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i117",
+   "id": "10199:0061bb",
+   "jp": "とげ付きブレスレット",
+   "en": "Spiked Bracelet",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i118",
+   "id": "10199:0062db",
+   "jp": "赤い日記帳",
+   "en": "Red Diary",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i119",
+   "id": "10199:0063bf",
+   "jp": "臭い香水",
+   "en": "Stinky Perfume",
+   "width24": 148,
+   "review": false
+  },
+  {
+   "item": "i120",
+   "id": "10199:00647d",
+   "jp": "トカゲの尻尾",
+   "en": "Lizard Tail",
+   "width24": 102,
+   "review": false
+  },
+  {
+   "item": "i121",
+   "id": "10199:00654e",
+   "jp": "ムカデの黒焼き",
+   "en": "Charred Centipede",
+   "width24": 182,
+   "review": false
+  },
+  {
+   "item": "i122",
+   "id": "10199:006621",
+   "jp": "カエルの目玉",
+   "en": "Frog Eye",
+   "width24": 86,
+   "review": false
+  },
+  {
+   "item": "i123",
+   "id": "10199:0066f2",
+   "jp": "昆虫の羽根",
+   "en": "Insect Wings",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i124",
+   "id": "10199:0067c0",
+   "jp": "マリモ入りの水",
+   "en": "Moss Ball in Water",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i125",
+   "id": "10199:0068be",
+   "jp": "星の砂",
+   "en": "Star Sand",
+   "width24": 96,
+   "review": false
+  },
+  {
+   "item": "i126",
+   "id": "10199:0069b0",
+   "jp": "グァバジュース",
+   "en": "Guava Juice",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i127",
+   "id": "10199:006a8c",
+   "jp": "広島菜",
+   "en": "Hiroshima Greens",
+   "width24": 166,
+   "review": false
+  },
+  {
+   "item": "i128",
+   "id": "10199:006b6d",
+   "jp": "きびだんご",
+   "en": "Millet Dumplings",
+   "width24": 148,
+   "review": false
+  },
+  {
+   "item": "i129",
+   "id": "10199:006c89",
+   "jp": "帆立の貝柱",
+   "en": "Scallops",
+   "width24": 80,
+   "review": false
+  },
+  {
+   "item": "i130",
+   "id": "10199:006d69",
+   "jp": "くさや",
+   "en": "Kusaya",
+   "width24": 72,
+   "review": false
+  },
+  {
+   "item": "i131",
+   "id": "10199:006e3a",
+   "jp": "リンゴ",
+   "en": "Apple",
+   "width24": 52,
+   "review": false
+  },
+  {
+   "item": "i132",
+   "id": "10199:006f12",
+   "jp": "ペナント",
+   "en": "Pennant",
+   "width24": 82,
+   "review": false
+  },
+  {
+   "item": "i133",
+   "id": "10199:006fd0",
+   "jp": "高級マグロ",
+   "en": "Premium Tuna",
+   "width24": 128,
+   "review": false
+  },
+  {
+   "item": "i134",
+   "id": "10199:007089",
+   "jp": "テレポートパス",
+   "en": "Teleport Pass",
+   "width24": 136,
+   "review": false
+  },
+  {
+   "item": "i135",
+   "id": "10199:007182",
+   "jp": "テレパスセル",
+   "en": "Telepathy Cell",
+   "width24": 136,
+   "review": false
+  },
+  {
+   "item": "i136",
+   "id": "10199:007279",
+   "jp": "ネットワークセル",
+   "en": "Network Cell",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i137",
+   "id": "10199:007376",
+   "jp": "自動情報収集セル",
+   "en": "Auto Intel Cell",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i138",
+   "id": "10199:007493",
+   "jp": "ウィルスセル",
+   "en": "Virus Cell",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i139",
+   "id": "10199:0075b1",
+   "jp": "電子妖精",
+   "en": "Digital Fairy",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i140",
+   "id": "10199:0076c0",
+   "jp": "ゲームセル",
+   "en": "Game Cell",
+   "width24": 86,
+   "review": false
+  },
+  {
+   "item": "i141",
+   "id": "10199:007799",
+   "jp": "カロリー計算セル",
+   "en": "Calorie Counter Cell",
+   "width24": 188,
+   "review": false
+  },
+  {
+   "item": "i142",
+   "id": "10199:007876",
+   "jp": "表計算セル",
+   "en": "Spreadsheet Cell",
+   "width24": 164,
+   "review": false
+  },
+  {
+   "item": "i143",
+   "id": "10199:00794d",
+   "jp": "バーチャルペット",
+   "en": "Virtual Pet",
+   "width24": 104,
+   "review": false
+  },
+  {
+   "item": "i144",
+   "id": "10199:007a1f",
+   "jp": "ブレイン・ハレルヤ",
+   "en": "Brain Hallelujah",
+   "width24": 148,
+   "review": false
+  },
+  {
+   "item": "i145",
+   "id": "10199:007aef",
+   "jp": "特製弁当",
+   "en": "Special Lunch",
+   "width24": 136,
+   "review": false
+  },
+  {
+   "item": "i146",
+   "id": "10199:007bdb",
+   "jp": "豪華な弁当",
+   "en": "Deluxe Lunch",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i147",
+   "id": "10199:007cdd",
+   "jp": "お弁当",
+   "en": "Box Lunch",
+   "width24": 102,
+   "review": false
+  },
+  {
+   "item": "i148",
+   "id": "10199:007dc7",
+   "jp": "質素な弁当",
+   "en": "Simple Lunch",
+   "width24": 124,
+   "review": false
+  },
+  {
+   "item": "i149",
+   "id": "10199:007ebd",
+   "jp": "サンドイッチ",
+   "en": "Sandwich",
+   "width24": 90,
+   "review": false
+  },
+  {
+   "item": "i150",
+   "id": "10199:007fb9",
+   "jp": "おそろしい弁当",
+   "en": "Terrifying Lunch",
+   "width24": 164,
+   "review": false
+  },
+  {
+   "item": "i151",
+   "id": "10199:0080a1",
+   "jp": "危険な弁当",
+   "en": "Dangerous Lunch",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i152",
+   "id": "10199:008181",
+   "jp": "くさった弁当",
+   "en": "Rotten Lunch",
+   "width24": 134,
+   "review": false
+  },
+  {
+   "item": "i153",
+   "id": "10199:008279",
+   "jp": "弁当らしきもの",
+   "en": "Something Like Lunch",
+   "width24": 214,
+   "review": false
+  },
+  {
+   "item": "i154",
+   "id": "10199:008375",
+   "jp": "危険なサンドイッチ",
+   "en": "Dangerous Sandwich",
+   "width24": 200,
+   "review": false
+  },
+  {
+   "item": "i155",
+   "id": "10199:008465",
+   "jp": "バスケットボール",
+   "en": "Basketball",
+   "width24": 102,
+   "review": false
+  },
+  {
+   "item": "i156",
+   "id": "10199:008534",
+   "jp": "グローブ",
+   "en": "Baseball Glove",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i157",
+   "id": "10199:008612",
+   "jp": "サッカーボール",
+   "en": "Soccer Ball",
+   "width24": 106,
+   "review": false
+  },
+  {
+   "item": "i158",
+   "id": "10199:0086dd",
+   "jp": "柔道着",
+   "en": "Judo Uniform",
+   "width24": 126,
+   "review": false
+  },
+  {
+   "item": "i159",
+   "id": "10199:0087a6",
+   "jp": "まわし",
+   "en": "Sumo Belt",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i160",
+   "id": "10199:008870",
+   "jp": "テニスラケット",
+   "en": "Tennis Racket",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i161",
+   "id": "10199:00895b",
+   "jp": "ゴルフクラブ",
+   "en": "Golf Club",
+   "width24": 84,
+   "review": false
+  },
+  {
+   "item": "i162",
+   "id": "10199:008a44",
+   "jp": "将棋の駒",
+   "en": "Shogi Piece",
+   "width24": 114,
+   "review": false
+  },
+  {
+   "item": "i163",
+   "id": "10199:008b04",
+   "jp": "サックス",
+   "en": "Saxophone",
+   "width24": 108,
+   "review": false
+  },
+  {
+   "item": "i164",
+   "id": "10199:008bec",
+   "jp": "ランニングシューズ",
+   "en": "Running Shoes",
+   "width24": 144,
+   "review": false
+  },
+  {
+   "item": "i165",
+   "id": "10199:008cbf",
+   "jp": "カーボン竹刀",
+   "en": "Carbon Shinai",
+   "width24": 134,
+   "review": false
+  },
+  {
+   "item": "i166",
+   "id": "10199:008da3",
+   "jp": "プロテイン",
+   "en": "Protein Powder",
+   "width24": 146,
+   "review": false
+  },
+  {
+   "item": "i167",
+   "id": "10199:008e86",
+   "jp": "サプリメントドロップ",
+   "en": "Supplement Drops",
+   "width24": 172,
+   "review": false
+  },
+  {
+   "item": "i168",
+   "id": "10199:008f76",
+   "jp": "豚足",
+   "en": "Pig's Feet",
+   "width24": 100,
+   "review": false
+  },
+  {
+   "item": "i169",
+   "id": "10199:009043",
+   "jp": "ヤセールドリンク",
+   "en": "Slim-Down Drink",
+   "width24": 146,
+   "review": false,
+   "reviewNote": "Slim-Down preserves the playful slimming claim. The use message still warns about overdoing it."
+  },
+  {
+   "item": "i170",
+   "id": "10199:009129",
+   "jp": "とがったサングラス",
+   "en": "Pointed Shades",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i171",
+   "id": "10199:0091f7",
+   "jp": "伊達メガネ",
+   "en": "Fashion Glasses",
+   "width24": 160,
+   "review": false
+  },
+  {
+   "item": "i172",
+   "id": "10199:0092b8",
+   "jp": "ショートウィッグ",
+   "en": "Short Wig",
+   "width24": 90,
+   "review": false
+  },
+  {
+   "item": "i173",
+   "id": "10199:009396",
+   "jp": "ロングウィッグ",
+   "en": "Long Wig",
+   "width24": 84,
+   "review": false
+  },
+  {
+   "item": "i174",
+   "id": "10199:009472",
+   "jp": "ハゲヅラ",
+   "en": "Bald Cap",
+   "width24": 82,
+   "review": false
+  },
+  {
+   "item": "i175",
+   "id": "10199:00954a",
+   "jp": "ポニーテールウィッグ",
+   "en": "Ponytail Wig",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i176",
+   "id": "10199:009634",
+   "jp": "コスプレウィッグ",
+   "en": "Cosplay Wig",
+   "width24": 112,
+   "review": false
+  },
+  {
+   "item": "i177",
+   "id": "10199:00970e",
+   "jp": "エクステンション",
+   "en": "Hair Extensions",
+   "width24": 156,
+   "review": false
+  },
+  {
+   "item": "i178",
+   "id": "10199:0097d7",
+   "jp": "縦ロールエクステンション",
+   "en": "Ringlet Extensions",
+   "width24": 186,
+   "review": false
+  },
+  {
+   "item": "i179",
+   "id": "10199:0098bc",
+   "jp": "ピアス",
+   "en": "Stud Earrings",
+   "width24": 134,
+   "review": false
+  },
+  {
+   "item": "i180",
+   "id": "10199:00998c",
+   "jp": "金のピアス",
+   "en": "Gold Earrings",
+   "width24": 128,
+   "review": false
+  },
+  {
+   "item": "i181",
+   "id": "10199:009a60",
+   "jp": "銀のピアス",
+   "en": "Silver Earrings",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i182",
+   "id": "10199:009b33",
+   "jp": "シークレット靴",
+   "en": "Elevator Shoes",
+   "width24": 148,
+   "review": false
+  },
+  {
+   "item": "i183",
+   "id": "10199:009c08",
+   "jp": "マッスルＴシャツ",
+   "en": "Muscle T-Shirt",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i184",
+   "id": "10199:009cd6",
+   "jp": "大相撲Ｔシャツ",
+   "en": "Sumo T-Shirt",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i185",
+   "id": "10199:009db4",
+   "jp": "猫餌マグロ味",
+   "en": "Tuna Cat Food",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i186",
+   "id": "10199:009e82",
+   "jp": "犬餌ビーフ味",
+   "en": "Beef Dog Food",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i187",
+   "id": "10199:009f50",
+   "jp": "雑穀",
+   "en": "Mixed Grains",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i188",
+   "id": "10199:00a015",
+   "jp": "骨",
+   "en": "Bone",
+   "width24": 48,
+   "review": false
+  },
+  {
+   "item": "i189",
+   "id": "10199:00a0d9",
+   "jp": "生肉",
+   "en": "Raw Meat",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i190",
+   "id": "10199:00a1a0",
+   "jp": "シマアジ",
+   "en": "Striped Jack",
+   "width24": 126,
+   "review": false
+  },
+  {
+   "item": "i191",
+   "id": "10199:00a26b",
+   "jp": "動物用治療薬",
+   "en": "Animal Medicine",
+   "width24": 148,
+   "review": false
+  },
+  {
+   "item": "i192",
+   "id": "10199:00a332",
+   "jp": "動物用テーピング",
+   "en": "Animal Tape",
+   "width24": 112,
+   "review": false
+  },
+  {
+   "item": "i193",
+   "id": "10199:00a3fe",
+   "jp": "動物用強心剤",
+   "en": "Animal Heart Stimulant",
+   "width24": 214,
+   "review": false
+  },
+  {
+   "item": "i194",
+   "id": "10199:00a4c7",
+   "jp": "動物用局部麻酔",
+   "en": "Animal Local Anesthetic",
+   "width24": 232,
+   "review": false
+  },
+  {
+   "item": "i195",
+   "id": "10199:00a592",
+   "jp": "動物用ブラシ",
+   "en": "Animal Brush",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i196",
+   "id": "10199:00a65a",
+   "jp": "ホウキ",
+   "en": "Broom",
+   "width24": 56,
+   "review": false
+  },
+  {
+   "item": "i197",
+   "id": "10199:00a736",
+   "jp": "四葉のクローバー",
+   "en": "Four-Leaf Clover",
+   "width24": 164,
+   "review": false
+  },
+  {
+   "item": "i198",
+   "id": "10199:00a814",
+   "jp": "タロットカード",
+   "en": "Tarot Cards",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i199",
+   "id": "10199:00a8f0",
+   "jp": "トランプ",
+   "en": "Playing Cards",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i200",
+   "id": "10199:00a9c5",
+   "jp": "銀のコイン",
+   "en": "Silver Coin",
+   "width24": 102,
+   "review": false
+  },
+  {
+   "item": "i201",
+   "id": "10199:00aa9c",
+   "jp": "黄色の種",
+   "en": "Yellow Seed",
+   "width24": 110,
+   "review": false
+  },
+  {
+   "item": "i202",
+   "id": "10199:00ab81",
+   "jp": "白い種",
+   "en": "White Seed",
+   "width24": 106,
+   "review": false
+  },
+  {
+   "item": "i203",
+   "id": "10199:00ac64",
+   "jp": "赤い種",
+   "en": "Red Seed",
+   "width24": 90,
+   "review": false
+  },
+  {
+   "item": "i204",
+   "id": "10199:00ad47",
+   "jp": "紫の種",
+   "en": "Purple Seed",
+   "width24": 114,
+   "review": false
+  },
+  {
+   "item": "i205",
+   "id": "10199:00ae2a",
+   "jp": "黒の種",
+   "en": "Black Seed",
+   "width24": 106,
+   "review": false
+  },
+  {
+   "item": "i206",
+   "id": "10199:00af0b",
+   "jp": "ひまわりの花束",
+   "en": "Sunflower Bouquet",
+   "width24": 182,
+   "review": false
+  },
+  {
+   "item": "i207",
+   "id": "10199:00afce",
+   "jp": "カサブランカの花束",
+   "en": "Casa Blanca Lily Bouquet",
+   "width24": 246,
+   "review": false
+  },
+  {
+   "item": "i208",
+   "id": "10199:00b093",
+   "jp": "赤いバラの花束",
+   "en": "Red Rose Bouquet",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i209",
+   "id": "10199:00b168",
+   "jp": "紫のバラの花束",
+   "en": "Purple Rose Bouquet",
+   "width24": 202,
+   "review": false
+  },
+  {
+   "item": "i210",
+   "id": "10199:00b22f",
+   "jp": "食虫花",
+   "en": "Carnivorous Flower",
+   "width24": 184,
+   "review": false
+  },
+  {
+   "item": "i211",
+   "id": "10199:00b2dc",
+   "jp": "枯れた花束",
+   "en": "Wilted Bouquet",
+   "width24": 144,
+   "review": false
+  },
+  {
+   "item": "i212",
+   "id": "10199:00b38a",
+   "jp": "ボーリングチケット",
+   "en": "Bowling Ticket",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i213",
+   "id": "10199:00b46a",
+   "jp": "プールチケット",
+   "en": "Pool Ticket",
+   "width24": 110,
+   "review": false
+  },
+  {
+   "item": "i214",
+   "id": "10199:00b545",
+   "jp": "水族館チケット",
+   "en": "Aquarium Ticket",
+   "width24": 156,
+   "review": false
+  },
+  {
+   "item": "i215",
+   "id": "10199:00b61c",
+   "jp": "映画チケット",
+   "en": "Movie Ticket",
+   "width24": 124,
+   "review": false
+  },
+  {
+   "item": "i216",
+   "id": "10199:00b6ef",
+   "jp": "博物館チケット",
+   "en": "Museum Ticket",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i217",
+   "id": "10199:00b7c6",
+   "jp": "美術館チケット",
+   "en": "Art Museum Ticket",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i218",
+   "id": "10199:00b89d",
+   "jp": "遊園地チケット",
+   "en": "Amusement Park Ticket",
+   "width24": 226,
+   "review": false
+  },
+  {
+   "item": "i219",
+   "id": "10199:00b974",
+   "jp": "動物園チケット",
+   "en": "Zoo Ticket",
+   "width24": 106,
+   "review": false
+  },
+  {
+   "item": "i220",
+   "id": "10199:00ba4b",
+   "jp": "植物園チケット",
+   "en": "Botanical Garden Ticket",
+   "width24": 236,
+   "review": false
+  },
+  {
+   "item": "i221",
+   "id": "10199:00bb23",
+   "jp": "砂糖",
+   "en": "Sugar",
+   "width24": 56,
+   "review": false
+  },
+  {
+   "item": "i222",
+   "id": "10199:00bbd4",
+   "jp": "小麦粉",
+   "en": "Flour",
+   "width24": 48,
+   "review": false
+  },
+  {
+   "item": "i223",
+   "id": "10199:00bc81",
+   "jp": "生クリーム",
+   "en": "Fresh Cream",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i224",
+   "id": "10199:00bd32",
+   "jp": "ジャガイモ６０ｋｇ",
+   "en": "Potatoes (60 kg)",
+   "width24": 168,
+   "review": false
+  },
+  {
+   "item": "i225",
+   "id": "10199:00bdf4",
+   "jp": "リンゴ１００ｋｇ",
+   "en": "Apples (100 kg)",
+   "width24": 148,
+   "review": false
+  },
+  {
+   "item": "i226",
+   "id": "10199:00beb4",
+   "jp": "米俵",
+   "en": "Bale of Rice",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i227",
+   "id": "10199:00bf67",
+   "jp": "扇風機",
+   "en": "Electric Fan",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i228",
+   "id": "10199:00c02e",
+   "jp": "発電機",
+   "en": "Generator",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i229",
+   "id": "10199:00c0e1",
+   "jp": "石油ストーブ",
+   "en": "Kerosene Heater",
+   "width24": 164,
+   "review": false
+  },
+  {
+   "item": "i230",
+   "id": "10199:00c1a2",
+   "jp": "灯油１０リットル",
+   "en": "Kerosene (10 L)",
+   "width24": 152,
+   "review": false
+  },
+  {
+   "item": "i231",
+   "id": "10199:00c249",
+   "jp": "うちわ",
+   "en": "Hand Fan",
+   "width24": 90,
+   "review": false
+  },
+  {
+   "item": "i232",
+   "id": "10199:00c2fd",
+   "jp": "携帯用カイロ",
+   "en": "Pocket Warmer",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i233",
+   "id": "10199:00c3a9",
+   "jp": "ビキニパンツ",
+   "en": "Bikini Briefs",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i234",
+   "id": "10199:00c485",
+   "jp": "てるてる坊主",
+   "en": "Weather Doll",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i235",
+   "id": "10199:00c583",
+   "jp": "迷刀鬼しばき",
+   "en": "Ogre Whacker",
+   "width24": 130,
+   "review": false,
+   "reviewNote": "Keep the comic name. The description at 10199:00c5a6 supplies the serious contrast, identifying a cursed spirit blade."
+  },
+  {
+   "item": "i236",
+   "id": "10199:00c657",
+   "jp": "髪飾り",
+   "en": "Hair Ornament",
+   "width24": 134,
+   "review": false
+  },
+  {
+   "item": "i237",
+   "id": "10199:00c736",
+   "jp": "御札",
+   "en": "Talisman",
+   "width24": 82,
+   "review": false
+  },
+  {
+   "item": "i238",
+   "id": "10199:00c81c",
+   "jp": "マドロスキャップ",
+   "en": "Sailor Cap",
+   "width24": 96,
+   "review": false
+  },
+  {
+   "item": "i239",
+   "id": "10199:00c920",
+   "jp": "浴衣",
+   "en": "Yukata",
+   "width24": 70,
+   "review": false
+  },
+  {
+   "item": "i240",
+   "id": "10199:00c9ff",
+   "jp": "きわどい水着",
+   "en": "Daring Swimsuit",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i241",
+   "id": "10199:00cad5",
+   "jp": "麦わら帽子",
+   "en": "Straw Hat",
+   "width24": 94,
+   "review": false
+  },
+  {
+   "item": "i242",
+   "id": "10199:00cba9",
+   "jp": "チャイナドレス",
+   "en": "Chinese Dress",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i243",
+   "id": "10199:00cca0",
+   "jp": "民族衣装",
+   "en": "Traditional Outfit",
+   "width24": 172,
+   "review": false
+  },
+  {
+   "item": "i244",
+   "id": "10199:00cd8c",
+   "jp": "三角帽子",
+   "en": "Pointed Hat",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i245",
+   "id": "10199:00ce87",
+   "jp": "スカーフ",
+   "en": "Scarf",
+   "width24": 54,
+   "review": false
+  },
+  {
+   "item": "i246",
+   "id": "10199:00cf45",
+   "jp": "リボン",
+   "en": "Ribbon",
+   "width24": 66,
+   "review": false
+  },
+  {
+   "item": "i247",
+   "id": "10199:00d01b",
+   "jp": "ライダーグローブ",
+   "en": "Riding Gloves",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i248",
+   "id": "10199:00d11f",
+   "jp": "白衣",
+   "en": "Lab Coat",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i249",
+   "id": "10199:00d1e2",
+   "jp": "カクテルドレス",
+   "en": "Cocktail Dress",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i250",
+   "id": "10199:00d2e0",
+   "jp": "イカスネクタイ",
+   "en": "Snazzy Tie",
+   "width24": 108,
+   "review": false
+  },
+  {
+   "item": "i251",
+   "id": "10199:00d3d9",
+   "jp": "エアミニマム",
+   "en": "Air Minimum",
+   "width24": 104,
+   "review": false
+  },
+  {
+   "item": "i252",
+   "id": "10199:00d4b1",
+   "jp": "金ぴかマイク",
+   "en": "Gold Mic",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i253",
+   "id": "10199:00d5a4",
+   "jp": "壊れた眼鏡",
+   "en": "Broken Glasses",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i254",
+   "id": "10199:00d66c",
+   "jp": "強化人工筋肉",
+   "en": "Enhanced Artificial Muscle",
+   "width24": 258,
+   "review": false
+  },
+  {
+   "item": "i255",
+   "id": "10199:00d743",
+   "jp": "改良アビオニクス",
+   "en": "Improved Avionics",
+   "width24": 174,
+   "review": false
+  },
+  {
+   "item": "i256",
+   "id": "10199:00d819",
+   "jp": "強化人工血液",
+   "en": "Enhanced Artificial Blood",
+   "width24": 246,
+   "review": false
+  },
+  {
+   "item": "i257",
+   "id": "10199:00d8f0",
+   "jp": "強化装甲板",
+   "en": "Reinforced Armor Plate",
+   "width24": 222,
+   "review": false
+  },
+  {
+   "item": "i258",
+   "id": "10199:00d9c5",
+   "jp": "人工筋肉抑制剤",
+   "en": "Artificial Muscle Inhibitor",
+   "width24": 244,
+   "review": false
+  },
+  {
+   "item": "i259",
+   "id": "10199:00da9f",
+   "jp": "高そうなジュエリー",
+   "en": "Pricey Jewelry",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i260",
+   "id": "10199:00db84",
+   "jp": "ゴールドリング",
+   "en": "Gold Ring",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i261",
+   "id": "10199:00dc4e",
+   "jp": "シルバーリング",
+   "en": "Silver Ring",
+   "width24": 102,
+   "review": false
+  },
+  {
+   "item": "i262",
+   "id": "10199:00dd18",
+   "jp": "ゴールドブレス",
+   "en": "Gold Bracelet",
+   "width24": 128,
+   "review": false
+  },
+  {
+   "item": "i263",
+   "id": "10199:00dde2",
+   "jp": "シルバーブレス",
+   "en": "Silver Bracelet",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i264",
+   "id": "10199:00deab",
+   "jp": "ドクロネックレス",
+   "en": "Skull Necklace",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i265",
+   "id": "10199:00dfb6",
+   "jp": "ライダーヘルメット",
+   "en": "Rider Helmet",
+   "width24": 118,
+   "review": false
+  },
+  {
+   "item": "i266",
+   "id": "10199:00e08b",
+   "jp": "殿様ヅラ",
+   "en": "Lord's Wig",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i267",
+   "id": "10199:00e14d",
+   "jp": "姫様ヅラ",
+   "en": "Princess Wig",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i268",
+   "id": "10199:00e216",
+   "jp": "ハードボイルドライター",
+   "en": "Hard-Boiled Lighter",
+   "width24": 188,
+   "review": false
+  },
+  {
+   "item": "i269",
+   "id": "10199:00e312",
+   "jp": "石田の靴下",
+   "en": "Ishida's Socks",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i270",
+   "id": "10199:00e3d8",
+   "jp": "横山の靴下",
+   "en": "Yokoyama's Socks",
+   "width24": 180,
+   "review": false
+  },
+  {
+   "item": "i271",
+   "id": "10199:00e49e",
+   "jp": "小島航の靴下",
+   "en": "Ko Kojima's Socks",
+   "width24": 176,
+   "review": false
+  },
+  {
+   "item": "i272",
+   "id": "10199:00e568",
+   "jp": "村田の靴下",
+   "en": "Murata's Socks",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i273",
+   "id": "10199:00e62e",
+   "jp": "竹内の靴下",
+   "en": "Takeuchi's Socks",
+   "width24": 174,
+   "review": false
+  },
+  {
+   "item": "i274",
+   "id": "10199:00e6f4",
+   "jp": "谷口の靴下",
+   "en": "Taniguchi's Socks",
+   "width24": 180,
+   "review": false
+  },
+  {
+   "item": "i275",
+   "id": "10199:00e7ba",
+   "jp": "鈴木の靴下",
+   "en": "Suzuki's Socks",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i276",
+   "id": "10199:00e880",
+   "jp": "佐藤の靴下",
+   "en": "Sato's Socks",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i277",
+   "id": "10199:00e946",
+   "jp": "渡部の靴下",
+   "en": "Watanabe's Socks",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i278",
+   "id": "10199:00ea0c",
+   "jp": "野口の靴下",
+   "en": "Noguchi's Socks",
+   "width24": 162,
+   "review": false
+  },
+  {
+   "item": "i279",
+   "id": "10199:00ead2",
+   "jp": "山口の靴下",
+   "en": "Yamaguchi's Socks",
+   "width24": 186,
+   "review": false
+  },
+  {
+   "item": "i280",
+   "id": "10199:00eb98",
+   "jp": "岩崎の靴下",
+   "en": "Iwasaki's Socks",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i281",
+   "id": "10199:00ec5e",
+   "jp": "工藤の靴下",
+   "en": "Kudo's Socks",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i282",
+   "id": "10199:00ed24",
+   "jp": "菅原の靴下",
+   "en": "Sugawara's Socks",
+   "width24": 176,
+   "review": false
+  },
+  {
+   "item": "i283",
+   "id": "10199:00edea",
+   "jp": "吉田の靴下",
+   "en": "Yoshida's Socks",
+   "width24": 162,
+   "review": false
+  },
+  {
+   "item": "i284",
+   "id": "10199:00eeb0",
+   "jp": "上田の靴下",
+   "en": "Ueda's Socks",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i285",
+   "id": "10199:00ef76",
+   "jp": "小島空の靴下",
+   "en": "Sora Kojima's Socks",
+   "width24": 196,
+   "review": false
+  },
+  {
+   "item": "i286",
+   "id": "10199:00f040",
+   "jp": "ペンギンの靴下",
+   "en": "Penguin's Socks",
+   "width24": 162,
+   "review": false
+  },
+  {
+   "item": "i287",
+   "id": "10199:00f136",
+   "jp": "瀬戸口の靴下",
+   "en": "Setoguchi's Socks",
+   "width24": 184,
+   "review": false
+  },
+  {
+   "item": "i288",
+   "id": "10199:00f200",
+   "jp": "壬生屋の靴下",
+   "en": "Mibuya's Socks",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i289",
+   "id": "10199:00f2ca",
+   "jp": "希望の靴下",
+   "en": "Nozomi's Socks",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i290",
+   "id": "10199:00f391",
+   "jp": "厚志の靴下",
+   "en": "Atsushi's Socks",
+   "width24": 160,
+   "review": false
+  },
+  {
+   "item": "i291",
+   "id": "10199:00f458",
+   "jp": "ラジエーター",
+   "en": "Radiator",
+   "width24": 84,
+   "review": false
+  },
+  {
+   "item": "i292",
+   "id": "10199:00f52f",
+   "jp": "排気管",
+   "en": "Exhaust Pipe",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i293",
+   "id": "10199:00f600",
+   "jp": "放熱制御装置",
+   "en": "Heat Regulator",
+   "width24": 146,
+   "review": false
+  },
+  {
+   "item": "i294",
+   "id": "10199:00f6d7",
+   "jp": "冷却水",
+   "en": "Coolant",
+   "width24": 74,
+   "review": false
+  },
+  {
+   "item": "i295",
+   "id": "10199:00f79a",
+   "jp": "トウモロコシ50kg",
+   "en": "Corn (50 kg)",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i296",
+   "id": "10199:00f85a",
+   "jp": "大工道具セット",
+   "en": "Carpenter's Tools",
+   "width24": 174,
+   "review": false
+  },
+  {
+   "item": "i297",
+   "id": "10199:00f933",
+   "jp": "木材",
+   "en": "Lumber",
+   "width24": 68,
+   "review": false
+  },
+  {
+   "item": "i298",
+   "id": "10199:00fa00",
+   "jp": "コンピュータ基盤",
+   "en": "Circuit Board",
+   "width24": 128,
+   "review": false
+  },
+  {
+   "item": "i299",
+   "id": "10199:00fadb",
+   "jp": "潤滑油",
+   "en": "Lubricating Oil",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i300",
+   "id": "10199:00fbb2",
+   "jp": "クッキー",
+   "en": "Cookies",
+   "width24": 78,
+   "review": false
+  },
+  {
+   "item": "i301",
+   "id": "10199:00fc99",
+   "jp": "普通の絵",
+   "en": "Ordinary Painting",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i302",
+   "id": "10199:00fd4d",
+   "jp": "幼いころの写真",
+   "en": "Childhood Photo",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i303",
+   "id": "10199:00fe18",
+   "jp": "おもちゃの指輪",
+   "en": "Toy Ring",
+   "width24": 84,
+   "review": false
+  },
+  {
+   "item": "i304",
+   "id": "10199:00fee3",
+   "jp": "昔書いた作文",
+   "en": "Old Essay",
+   "width24": 94,
+   "review": false
+  },
+  {
+   "item": "i305",
+   "id": "10199:00ffac",
+   "jp": "探偵手帳",
+   "en": "Detective Notebook",
+   "width24": 198,
+   "review": false
+  },
+  {
+   "item": "i306",
+   "id": "10199:0100ce",
+   "jp": "アーリィＦＯＸ１型",
+   "en": "Early FOX 1",
+   "width24": 104,
+   "review": false
+  },
+  {
+   "item": "i307",
+   "id": "10199:010184",
+   "jp": "アーリィＦＯＸ１型改",
+   "en": "Early FOX 1 Custom",
+   "width24": 180,
+   "review": false
+  },
+  {
+   "item": "i308",
+   "id": "10199:01023c",
+   "jp": "アーリィＦＯＸ１型乙",
+   "en": "Early FOX 1B",
+   "width24": 116,
+   "review": false
+  },
+  {
+   "item": "i309",
+   "id": "10199:010304",
+   "jp": "アーリィＦＯＸ２型",
+   "en": "Early FOX 2",
+   "width24": 108,
+   "review": false
+  },
+  {
+   "item": "i310",
+   "id": "10199:0103d2",
+   "jp": "アーリィＦＯＸ３型",
+   "en": "Early FOX 3",
+   "width24": 108,
+   "review": false
+  },
+  {
+   "item": "i311",
+   "id": "10199:01049c",
+   "jp": "テンダーＦＯＸ",
+   "en": "Tender FOX",
+   "width24": 110,
+   "review": false
+  },
+  {
+   "item": "i312",
+   "id": "10199:010558",
+   "jp": "ＦＯＸキッド",
+   "en": "FOX Kid",
+   "width24": 72,
+   "review": false
+  },
+  {
+   "item": "i313",
+   "id": "10199:0105fe",
+   "jp": "ハウリングＦＯＸ",
+   "en": "Howling FOX",
+   "width24": 112,
+   "review": false
+  },
+  {
+   "item": "i314",
+   "id": "10199:0106b8",
+   "jp": "ホワイトスノー１型甲",
+   "en": "White Snow 1A",
+   "width24": 132,
+   "review": false
+  },
+  {
+   "item": "i315",
+   "id": "10199:010774",
+   "jp": "ホワイトスノー２型",
+   "en": "White Snow 2",
+   "width24": 124,
+   "review": false
+  },
+  {
+   "item": "i316",
+   "id": "10199:010832",
+   "jp": "ホワイトスノー２型甲",
+   "en": "White Snow 2A",
+   "width24": 136,
+   "review": false
+  },
+  {
+   "item": "i317",
+   "id": "10199:0108fb",
+   "jp": "ホワイトスノー２型乙",
+   "en": "White Snow 2B",
+   "width24": 136,
+   "review": false
+  },
+  {
+   "item": "i318",
+   "id": "10199:0109d0",
+   "jp": "ホワイトスノー２型丙",
+   "en": "White Snow 2C",
+   "width24": 136,
+   "review": false
+  },
+  {
+   "item": "i319",
+   "id": "10199:010a9f",
+   "jp": "シンデレラ",
+   "en": "Cinderella",
+   "width24": 94,
+   "review": false
+  },
+  {
+   "item": "i320",
+   "id": "10199:010b4a",
+   "jp": "ベイビーバード",
+   "en": "Baby Bird",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i321",
+   "id": "10199:010c07",
+   "jp": "烈火",
+   "en": "Rekka",
+   "width24": 60,
+   "review": false
+  },
+  {
+   "item": "i322",
+   "id": "10199:010cb7",
+   "jp": "沖縄S型",
+   "en": "Okinawa S",
+   "width24": 96,
+   "review": false
+  },
+  {
+   "item": "i323",
+   "id": "10199:010d65",
+   "jp": "沖縄",
+   "en": "Okinawa",
+   "width24": 78,
+   "review": false
+  },
+  {
+   "item": "i324",
+   "id": "10199:010e0c",
+   "jp": "国後",
+   "en": "Kunashiri",
+   "width24": 92,
+   "review": false,
+   "reviewNote": "Island name paired with Okinawa in the marine series. Editorial reading. See docs/review.md.",
+   "battleRows": [
+    "01592:0001e9",
+    "01611:000225"
+   ]
+  },
+  {
+   "item": "i325",
+   "id": "10199:010ec7",
+   "jp": "彼方Ｓ型",
+   "en": "Kanata S",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i326",
+   "id": "10199:010f78",
+   "jp": "彼方Ａ型",
+   "en": "Kanata A",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i327",
+   "id": "10199:011025",
+   "jp": "彼方Ｂ型",
+   "en": "Kanata B",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i328",
+   "id": "10199:0110c6",
+   "jp": "彼方Ｓ型＋",
+   "en": "Kanata S+",
+   "width24": 100,
+   "review": false
+  },
+  {
+   "item": "i329",
+   "id": "10199:01118f",
+   "jp": "彼方Ａ型＋",
+   "en": "Kanata A+",
+   "width24": 100,
+   "review": false
+  },
+  {
+   "item": "i330",
+   "id": "10199:01124e",
+   "jp": "彼方Ｂ型＋",
+   "en": "Kanata B+",
+   "width24": 100,
+   "review": false
+  },
+  {
+   "item": "i331",
+   "id": "10199:0112ff",
+   "jp": "静寂",
+   "en": "Seijaku",
+   "width24": 74,
+   "review": false,
+   "reviewNote": "Standard reading for silence, consistent with the stealth description. Editorial reading. See docs/review.md.",
+   "battleRows": [
+    "01592:000273",
+    "01611:0002bb"
+   ]
+  },
+  {
+   "item": "i332",
+   "id": "10199:0113b2",
+   "jp": "至心",
+   "en": "Shishin",
+   "width24": 72,
+   "review": false,
+   "reviewNote": "Standard dictionary reading for wholehearted sincerity, following the naming pattern of Rekka. Editorial reading. See docs/review.md.",
+   "battleRows": [
+    "01592:000282",
+    "01611:0002ca"
+   ]
+  },
+  {
+   "item": "i333",
+   "id": "10199:011465",
+   "jp": "６１式戦車改",
+   "en": "Type 61 Tank Custom",
+   "width24": 204,
+   "review": false
+  },
+  {
+   "item": "i334",
+   "id": "10199:01151a",
+   "jp": "７４式戦車改",
+   "en": "Type 74 Tank Custom",
+   "width24": 208,
+   "review": false
+  },
+  {
+   "item": "i335",
+   "id": "10199:0115cf",
+   "jp": "９２式歩兵戦闘車",
+   "en": "Type 92 IFV",
+   "width24": 112,
+   "review": false
+  },
+  {
+   "item": "i336",
+   "id": "10199:011682",
+   "jp": "９３式騎兵戦闘車",
+   "en": "Type 93 Cavalry Vehicle",
+   "width24": 232,
+   "review": false
+  },
+  {
+   "item": "i337",
+   "id": "10199:011735",
+   "jp": "９０式砲戦車　野戦砲",
+   "en": "Type 90 Field Gun Tank",
+   "width24": 226,
+   "review": false
+  },
+  {
+   "item": "i338",
+   "id": "10199:0117f0",
+   "jp": "９９式水陸両用車",
+   "en": "Type 99 Amphibian",
+   "width24": 180,
+   "review": false
+  },
+  {
+   "item": "i339",
+   "id": "10199:011895",
+   "jp": "９５式対空戦闘車",
+   "en": "Type 95 AA Vehicle",
+   "width24": 184,
+   "review": false
+  },
+  {
+   "item": "i340",
+   "id": "10199:011946",
+   "jp": "９５式対空戦闘車改Ⅰ",
+   "en": "Type 95 AA Custom I",
+   "width24": 194,
+   "review": false
+  },
+  {
+   "item": "i341",
+   "id": "10199:011a03",
+   "jp": "９５式対空戦闘車改Ⅱ",
+   "en": "Type 95 AA Custom II",
+   "width24": 198,
+   "review": false
+  },
+  {
+   "item": "i342",
+   "id": "10199:011ac4",
+   "jp": "９５式対空戦闘車改Ⅲ",
+   "en": "Type 95 AA Custom III",
+   "width24": 202,
+   "review": false
+  },
+  {
+   "item": "i343",
+   "id": "10199:011b89",
+   "jp": "８０式輸送車４輪",
+   "en": "Type 80 Transport 4W",
+   "width24": 212,
+   "review": false
+  },
+  {
+   "item": "i344",
+   "id": "10199:011c2a",
+   "jp": "８０式輸送車６輪",
+   "en": "Type 80 Transport 6W",
+   "width24": 212,
+   "review": false
+  },
+  {
+   "item": "i345",
+   "id": "10199:011cdd",
+   "jp": "８０式輸送車８輪",
+   "en": "Type 80 Transport 8W",
+   "width24": 212,
+   "review": false
+  },
+  {
+   "item": "i346",
+   "id": "10199:011d90",
+   "jp": "８０式輸送車１０輪",
+   "en": "Type 80 Transport 10W",
+   "width24": 220,
+   "review": false
+  },
+  {
+   "item": "i347",
+   "id": "10199:011e45",
+   "jp": "９５式高機動車",
+   "en": "Type 95 HMV",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i348",
+   "id": "10199:011ef2",
+   "jp": "９５式高機動車　水陸",
+   "en": "Type 95 HMV Amphibious",
+   "width24": 234,
+   "review": false
+  },
+  {
+   "item": "i349",
+   "id": "10199:011fb3",
+   "jp": "９５式高機動車　掃射",
+   "en": "Type 95 HMV Strafe",
+   "width24": 190,
+   "review": false
+  },
+  {
+   "item": "i350",
+   "id": "10199:012074",
+   "jp": "９７式対空自走砲",
+   "en": "Type 97 Mobile AA Gun",
+   "width24": 214,
+   "review": false
+  },
+  {
+   "item": "i351",
+   "id": "10199:012139",
+   "jp": "８２式機動迫撃砲",
+   "en": "Type 82 Mobile Mortar",
+   "width24": 210,
+   "review": false
+  },
+  {
+   "item": "i352",
+   "id": "10199:0121ee",
+   "jp": "７５式自走榴弾砲",
+   "en": "Type 75 Mobile Howitzer",
+   "width24": 232,
+   "review": false
+  },
+  {
+   "item": "i353",
+   "id": "10199:0122a5",
+   "jp": "９０式多連装ロケット",
+   "en": "Type 90 Rocket Battery",
+   "width24": 236,
+   "review": false
+  },
+  {
+   "item": "i354",
+   "id": "10199:012374",
+   "jp": "零式栄光号　軽装甲",
+   "en": "Type 0 Eiko Light",
+   "width24": 172,
+   "review": false,
+   "reviewNote": "Light armor",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E6%A0%84%E5%85%89%E5%8F%B7",
+   "battleRows": [
+    "01592:000519",
+    "01611:0005bb"
+   ]
+  },
+  {
+   "item": "i355",
+   "id": "10199:012430",
+   "jp": "零式栄光号　重装甲",
+   "en": "Type 0 Eiko Heavy",
+   "width24": 180,
+   "review": false,
+   "reviewNote": "Heavy armor. Keep the short form in the inventory. Both battle tables explicitly specify East.",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E6%A0%84%E5%85%89%E5%8F%B7",
+   "battleRows": [
+    "01592:000536",
+    "01611:0005dc"
+   ],
+   "battleLabels": [
+    "Type 0 Eiko Heavy East",
+    "Type 0 Eiko Heavy East"
+   ]
+  },
+  {
+   "item": "i356",
+   "id": "10199:0124f6",
+   "jp": "零式栄光号　重装甲西",
+   "en": "Type 0 Eiko Heavy West",
+   "width24": 232,
+   "review": false,
+   "reviewNote": "Western heavy armor. The long form in BSTR9 spells out the abbreviated West suffix.",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E6%A0%84%E5%85%89%E5%8F%B7",
+   "battleRows": [
+    "01592:000555",
+    "01611:000603"
+   ]
+  },
+  {
+   "item": "i357",
+   "id": "10199:0125b8",
+   "jp": "零式栄光号　砲戦仕様",
+   "en": "Type 0 Eiko Artillery",
+   "width24": 196,
+   "review": false,
+   "reviewNote": "Artillery variant",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E6%A0%84%E5%85%89%E5%8F%B7",
+   "battleRows": [
+    "01592:000574",
+    "01611:00062a"
+   ]
+  },
+  {
+   "item": "i358",
+   "id": "10199:012686",
+   "jp": "零式栄光号　標準装甲",
+   "en": "Type 0 Eiko Standard",
+   "width24": 210,
+   "review": false,
+   "reviewNote": "Standard armor",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E6%A0%84%E5%85%89%E5%8F%B7",
+   "battleRows": [
+    "01592:000593",
+    "01611:000649"
+   ]
+  },
+  {
+   "item": "i359",
+   "id": "10199:012750",
+   "jp": "零式栄光号　電子戦型",
+   "en": "Type 0 Eiko EW",
+   "width24": 144,
+   "review": false,
+   "reviewNote": "Electronic warfare. Only BSTR9 explicitly specifies a two-seat version.",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E6%A0%84%E5%85%89%E5%8F%B7",
+   "battleRows": [
+    "01592:0005b2",
+    "01611:00066c"
+   ],
+   "battleLabels": [
+    "Type 0 Eiko EW",
+    "Type 0 Eiko Twin EW"
+   ]
+  },
+  {
+   "item": "i360",
+   "id": "10199:012822",
+   "jp": "零式栄光号　対空型",
+   "en": "Type 0 Eiko AA",
+   "width24": 144,
+   "review": false,
+   "reviewNote": "Anti-aircraft. Only BSTR9 explicitly specifies a two-seat version.",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E6%A0%84%E5%85%89%E5%8F%B7",
+   "battleRows": [
+    "01592:0005d1",
+    "01611:000693"
+   ],
+   "battleLabels": [
+    "Type 0 Eiko AA",
+    "Type 0 Eiko Twin AA"
+   ]
+  },
+  {
+   "item": "i361",
+   "id": "10199:0128ef",
+   "jp": "零式光焔号",
+   "en": "Type 0 Koen",
+   "width24": 120,
+   "review": false,
+   "reviewNote": "Base name without a variant suffix",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E5%85%89%E7%84%94%E5%8F%B7",
+   "battleRows": [
+    "01592:0005ee",
+    "01611:0006b8"
+   ]
+  },
+  {
+   "item": "i362",
+   "id": "10199:0129a3",
+   "jp": "対馬",
+   "en": "Tsushima",
+   "width24": 90,
+   "review": false
+  },
+  {
+   "item": "i363",
+   "id": "10199:012a62",
+   "jp": "９７式鐘馗",
+   "en": "Type 97 Shoki",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i364",
+   "id": "10199:012b25",
+   "jp": "やまかぜ",
+   "en": "Yamakaze",
+   "width24": 96,
+   "review": false
+  },
+  {
+   "item": "i365",
+   "id": "10199:012bcf",
+   "jp": "うみかぜ　ジャベリン",
+   "en": "Umikaze Javelin",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i366",
+   "id": "10199:012c97",
+   "jp": "うみかぜ　対空誘導弾",
+   "en": "Umikaze AA Missile",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i367",
+   "id": "10199:012d61",
+   "jp": "９５式月光",
+   "en": "Type 95 Gekko",
+   "width24": 144,
+   "review": false
+  },
+  {
+   "item": "i368",
+   "id": "10199:012e0e",
+   "jp": "９９式疾風",
+   "en": "Type 99 Hayate",
+   "width24": 154,
+   "review": false
+  },
+  {
+   "item": "i369",
+   "id": "10199:012ec7",
+   "jp": "はやかぜ",
+   "en": "Hayakaze",
+   "width24": 96,
+   "review": false
+  },
+  {
+   "item": "i370",
+   "id": "10199:012f73",
+   "jp": "おおかぜ",
+   "en": "Okaze",
+   "width24": 60,
+   "review": false,
+   "reviewNote": "The kana give the reading directly. Use plain O for long o as in characters.json. Compare Yamakaze and Hayakaze."
+  },
+  {
+   "item": "i371",
+   "id": "10199:01300a",
+   "jp": "９８式警戒車",
+   "en": "Type 98 Scout Car",
+   "width24": 180,
+   "review": false
+  },
+  {
+   "item": "i372",
+   "id": "10199:0130b3",
+   "jp": "９０式砲戦車　減口砲",
+   "en": "Type 90 Tapered Gun Tank",
+   "width24": 260,
+   "review": false
+  },
+  {
+   "item": "i373",
+   "id": "10199:013172",
+   "jp": "９９式水陸両用車迫撃",
+   "en": "Type 99 Mortar Amphibian",
+   "width24": 248,
+   "review": false
+  },
+  {
+   "item": "i374",
+   "id": "10199:013237",
+   "jp": "９９式水陸両用車増装",
+   "en": "Type 99 Armored Amphibian",
+   "width24": 262,
+   "review": false
+  },
+  {
+   "item": "i375",
+   "id": "10199:0132fa",
+   "jp": "零式光輝号",
+   "en": "Type 0 Koki",
+   "width24": 114,
+   "review": false,
+   "reviewNote": "Base name without a variant suffix",
+   "readingSource": "https://nazomoe.pun.jp/mw/index.php?title=%E5%85%89%E8%BC%9D%E5%8F%B7",
+   "battleRows": [
+    "01592:00091c",
+    "01611:000a9c"
+   ]
+  },
+  {
+   "item": "i376",
+   "id": "10199:0133ab",
+   "jp": "８０式装甲補給車６輪",
+   "en": "Type 80 Armored Supply 6W",
+   "width24": 260,
+   "review": false
+  },
+  {
+   "item": "i377",
+   "id": "10199:01344c",
+   "jp": "９９式雷電",
+   "en": "Type 99 Raiden",
+   "width24": 150,
+   "review": false
+  },
+  {
+   "item": "i378",
+   "id": "10199:0134fe",
+   "jp": "超硬度カトラス",
+   "en": "Ultra-Hard Cutlass",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i379",
+   "id": "10199:0135c3",
+   "jp": "塹壕ナイフ",
+   "en": "Trench Knife",
+   "width24": 126,
+   "review": false
+  },
+  {
+   "item": "i380",
+   "id": "10199:013674",
+   "jp": "ナイフ",
+   "en": "Knife",
+   "width24": 52,
+   "review": false
+  },
+  {
+   "item": "i381",
+   "id": "10199:013725",
+   "jp": "白兵用ナイフ",
+   "en": "Melee Knife",
+   "width24": 110,
+   "review": false
+  },
+  {
+   "item": "i382",
+   "id": "10199:0137e5",
+   "jp": "零式超硬度小剣",
+   "en": "Type 0 Ultra-Hard Shortsword",
+   "width24": 286,
+   "review": false
+  },
+  {
+   "item": "i383",
+   "id": "10199:0138a7",
+   "jp": "微音銃",
+   "en": "Silent Gun",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i384",
+   "id": "10199:013953",
+   "jp": "経式機関拳銃",
+   "en": "Kei Machine Pistol",
+   "width24": 176,
+   "review": true,
+   "reviewNote": "Provisional reading or model designation"
+  },
+  {
+   "item": "i385",
+   "id": "10199:013a03",
+   "jp": "８８式軽機関銃",
+   "en": "Type 88 LMG",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i386",
+   "id": "10199:013abf",
+   "jp": "５４式機関砲改",
+   "en": "Type 54 Autocannon Custom",
+   "width24": 278,
+   "review": false
+  },
+  {
+   "item": "i387",
+   "id": "10199:013b7b",
+   "jp": "９２式自動砲",
+   "en": "Type 92 Automatic Gun",
+   "width24": 224,
+   "review": false
+  },
+  {
+   "item": "i388",
+   "id": "10199:013c3c",
+   "jp": "９９式騎兵銃",
+   "en": "Type 99 Carbine",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i389",
+   "id": "10199:013cf5",
+   "jp": "９９式騎兵砲",
+   "en": "Type 99 Cavalry Gun",
+   "width24": 198,
+   "review": false
+  },
+  {
+   "item": "i390",
+   "id": "10199:013db2",
+   "jp": "９９式擲弾銃",
+   "en": "Type 99 Grenade Launcher",
+   "width24": 262,
+   "review": false
+  },
+  {
+   "item": "i391",
+   "id": "10199:013e79",
+   "jp": "７０式軽機関銃",
+   "en": "Type 70 LMG",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i392",
+   "id": "10199:013f36",
+   "jp": "９９式軽機関銃",
+   "en": "Type 99 LMG",
+   "width24": 120,
+   "review": false
+  },
+  {
+   "item": "i393",
+   "id": "10199:014001",
+   "jp": "私物白式拳銃",
+   "en": "Personal Haku Pistol",
+   "width24": 200,
+   "review": true,
+   "reviewNote": "Provisional reading or model designation"
+  },
+  {
+   "item": "i394",
+   "id": "10199:0140b5",
+   "jp": "自動拳銃",
+   "en": "Automatic Pistol",
+   "width24": 160,
+   "review": false
+  },
+  {
+   "item": "i395",
+   "id": "10199:01415b",
+   "jp": "私物馬式拳銃",
+   "en": "Personal Ba Pistol",
+   "width24": 176,
+   "review": true,
+   "reviewNote": "Provisional reading or model designation"
+  },
+  {
+   "item": "i396",
+   "id": "10199:01420b",
+   "jp": "９９式狙撃銃",
+   "en": "Type 99 Sniper Rifle",
+   "width24": 196,
+   "review": false
+  },
+  {
+   "item": "i397",
+   "id": "10199:0142c4",
+   "jp": "９９式１号銃",
+   "en": "Type 99 No. 1 Rifle",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i398",
+   "id": "10199:014389",
+   "jp": "９７式突撃銃　騎兵用",
+   "en": "Type 97 Cavalry Rifle",
+   "width24": 206,
+   "review": false
+  },
+  {
+   "item": "i399",
+   "id": "10199:014452",
+   "jp": "９７式突撃銃　狙撃用",
+   "en": "Type 97 Sniper Rifle",
+   "width24": 196,
+   "review": false
+  },
+  {
+   "item": "i400",
+   "id": "10199:01451b",
+   "jp": "６９式突撃銃",
+   "en": "Type 69 Assault Rifle",
+   "width24": 208,
+   "review": false
+  },
+  {
+   "item": "i401",
+   "id": "10199:0145d8",
+   "jp": "９０式中迫撃砲",
+   "en": "Type 90 Medium Mortar",
+   "width24": 218,
+   "review": false
+  },
+  {
+   "item": "i402",
+   "id": "10199:014699",
+   "jp": "９９式騎兵槍",
+   "en": "Type 99 Cavalry Lance",
+   "width24": 222,
+   "review": false
+  },
+  {
+   "item": "i403",
+   "id": "10199:01475a",
+   "jp": "９９式熱線砲",
+   "en": "Type 99 Heat Ray",
+   "width24": 172,
+   "review": false
+  },
+  {
+   "item": "i404",
+   "id": "10199:01481b",
+   "jp": "９９式直接支援火砲",
+   "en": "Type 99 Support Gun",
+   "width24": 204,
+   "review": false
+  },
+  {
+   "item": "i405",
+   "id": "10199:0148e8",
+   "jp": "零式直接支援火砲",
+   "en": "Type 0 Support Gun",
+   "width24": 192,
+   "review": false
+  },
+  {
+   "item": "i406",
+   "id": "10199:0149b3",
+   "jp": "火炎放射器",
+   "en": "Flamethrower",
+   "width24": 126,
+   "review": false
+  },
+  {
+   "item": "i407",
+   "id": "10199:014a6e",
+   "jp": "零式減口径砲",
+   "en": "Type 0 Tapered Gun",
+   "width24": 194,
+   "review": false
+  },
+  {
+   "item": "i408",
+   "id": "10199:014b2b",
+   "jp": "Gキャノン",
+   "en": "G Cannon",
+   "width24": 90,
+   "review": false
+  },
+  {
+   "item": "i409",
+   "id": "10199:014be5",
+   "jp": "零式機関砲",
+   "en": "Type 0 Autocannon",
+   "width24": 190,
+   "review": false
+  },
+  {
+   "item": "i410",
+   "id": "10199:014c9a",
+   "jp": "Ｇグレネード",
+   "en": "G Grenade",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i411",
+   "id": "10199:014d5f",
+   "jp": "Ｇアサルト",
+   "en": "G Assault",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i412",
+   "id": "10199:014e20",
+   "jp": "ジャベリン２（２）",
+   "en": "Javelin 2 (2)",
+   "width24": 122,
+   "review": false
+  },
+  {
+   "item": "i413",
+   "id": "10199:014ee7",
+   "jp": "ミサイルポッド（２）",
+   "en": "Missile Pod (2)",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i414",
+   "id": "10199:014fb0",
+   "jp": "四連ミサイル（４）",
+   "en": "Quad Missile (4)",
+   "width24": 152,
+   "review": false
+  },
+  {
+   "item": "i415",
+   "id": "10199:015077",
+   "jp": "９２ｍｍロケット砲",
+   "en": "92 mm Rocket Cannon",
+   "width24": 208,
+   "review": false
+  },
+  {
+   "item": "i416",
+   "id": "10199:01513a",
+   "jp": "ガンポッド",
+   "en": "Gun Pod",
+   "width24": 78,
+   "review": false
+  },
+  {
+   "item": "i417",
+   "id": "10199:0151f6",
+   "jp": "ボディ・アーマー",
+   "en": "Body Armor",
+   "width24": 106,
+   "review": false
+  },
+  {
+   "item": "i418",
+   "id": "10199:0152bf",
+   "jp": "リテルゴルロケット",
+   "en": "Retergol Rocket",
+   "width24": 158,
+   "review": true,
+   "reviewNote": "Provisional reading or model designation"
+  },
+  {
+   "item": "i419",
+   "id": "10199:015391",
+   "jp": "零式展開式増加装甲",
+   "en": "Type 0 Deployable Armor",
+   "width24": 234,
+   "review": false
+  },
+  {
+   "item": "i420",
+   "id": "10199:015451",
+   "jp": "装甲エプロン",
+   "en": "Armor Apron",
+   "width24": 114,
+   "review": false
+  },
+  {
+   "item": "i421",
+   "id": "10199:01550a",
+   "jp": "５０Ｉ増槽",
+   "en": "50 L Drop Tank",
+   "width24": 146,
+   "review": true,
+   "reviewNote": "Provisional reading or model designation"
+  },
+  {
+   "item": "i422",
+   "id": "10199:0155b2",
+   "jp": "２５０Ｉ増槽",
+   "en": "250 L Drop Tank",
+   "width24": 158,
+   "review": true,
+   "reviewNote": "Provisional reading or model designation"
+  },
+  {
+   "item": "i423",
+   "id": "10199:01565c",
+   "jp": "手榴弾ホルダー",
+   "en": "Grenade Holder",
+   "width24": 146,
+   "review": false
+  },
+  {
+   "item": "i424",
+   "id": "10199:01570d",
+   "jp": "１１ｍｍ拳銃弾",
+   "en": "11 mm Pistol Ammo",
+   "width24": 162,
+   "review": false
+  },
+  {
+   "item": "i425",
+   "id": "10199:0157a9",
+   "jp": "１１ｍｍ徹甲拳銃弾（未使用）",
+   "en": "11 mm AP Pistol (Unused)",
+   "width24": 232,
+   "review": false
+  },
+  {
+   "item": "i426",
+   "id": "10199:015854",
+   "jp": "５．５６ｍｍ小銃弾",
+   "en": "5.56 mm Rifle Ammo",
+   "width24": 176,
+   "review": false
+  },
+  {
+   "item": "i427",
+   "id": "10199:0158f4",
+   "jp": "７．６２ｍｍ機関銃弾",
+   "en": "7.62 mm MG Ammo",
+   "width24": 156,
+   "review": false
+  },
+  {
+   "item": "i428",
+   "id": "10199:015999",
+   "jp": "１２．７mm機関銃弾",
+   "en": "12.7 mm MG Ammo",
+   "width24": 152,
+   "review": false
+  },
+  {
+   "item": "i429",
+   "id": "10199:015a3c",
+   "jp": "１２．７ｍｍ曳光弾（未使用）",
+   "en": "12.7 mm Tracer (Unused)",
+   "width24": 232,
+   "review": false
+  },
+  {
+   "item": "i430",
+   "id": "10199:015ae3",
+   "jp": "２０ｍｍ擲弾",
+   "en": "20 mm Grenade",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i431",
+   "id": "10199:015b7c",
+   "jp": "２０ｍｍ穿孔擲弾（未使用）",
+   "en": "20 mm AP Grenade (Unused)",
+   "width24": 264,
+   "review": false
+  },
+  {
+   "item": "i432",
+   "id": "10199:015c23",
+   "jp": "４０ｍｍ対空近接信管（未使用）",
+   "en": "40 mm AA Fuse (Unused)",
+   "width24": 232,
+   "review": false
+  },
+  {
+   "item": "i433",
+   "id": "10199:015cd2",
+   "jp": "４０ｍｍ榴弾",
+   "en": "40 mm HE",
+   "width24": 84,
+   "review": false
+  },
+  {
+   "item": "i434",
+   "id": "10199:015d6b",
+   "jp": "４０ｍｍ汎用榴弾",
+   "en": "40 mm GP HE",
+   "width24": 114,
+   "review": false
+  },
+  {
+   "item": "i435",
+   "id": "10199:015e0d",
+   "jp": "４０ｍｍ徹甲弾（未使用）",
+   "en": "40 mm AP (Unused)",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i436",
+   "id": "10199:015eb1",
+   "jp": "７７ｍｍ榴弾",
+   "en": "77 mm HE",
+   "width24": 84,
+   "review": false
+  },
+  {
+   "item": "i437",
+   "id": "10199:015f4b",
+   "jp": "７７ｍｍ曲射噴進弾（未使用）",
+   "en": "77 mm Indirect Rocket (Unused)",
+   "width24": 306,
+   "review": false
+  },
+  {
+   "item": "i438",
+   "id": "10199:015ff7",
+   "jp": "７７ｍｍ直照徹甲弾（未使用）",
+   "en": "77 mm Direct AP (Unused)",
+   "width24": 244,
+   "review": false
+  },
+  {
+   "item": "i439",
+   "id": "10199:0160a3",
+   "jp": "７７ｍｍ誘導弾（未使用）",
+   "en": "77 mm Missile (Unused)",
+   "width24": 218,
+   "review": false
+  },
+  {
+   "item": "i440",
+   "id": "10199:016147",
+   "jp": "２５ｍｍ自動砲弾",
+   "en": "25 mm Autocannon Ammo",
+   "width24": 232,
+   "review": false
+  },
+  {
+   "item": "i441",
+   "id": "10199:0161e8",
+   "jp": "８１ｍｍ迫撃砲弾",
+   "en": "81 mm Mortar Ammo",
+   "width24": 172,
+   "review": false
+  },
+  {
+   "item": "i442",
+   "id": "10199:01628a",
+   "jp": "８１ｍｍ対戦車迫撃弾（未使用）",
+   "en": "81 mm AT Mortar (Unused)",
+   "width24": 242,
+   "review": false
+  },
+  {
+   "item": "i443",
+   "id": "10199:01633a",
+   "jp": "８１ｍｍ煙幕迫撃砲弾",
+   "en": "81 mm Smoke Mortar",
+   "width24": 184,
+   "review": false
+  },
+  {
+   "item": "i444",
+   "id": "10199:0163e4",
+   "jp": "９０ｍｍ榴弾",
+   "en": "90 mm HE",
+   "width24": 84,
+   "review": false
+  },
+  {
+   "item": "i445",
+   "id": "10199:01647e",
+   "jp": "１０５ｍｍ榴弾",
+   "en": "105 mm HE",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i446",
+   "id": "10199:01651a",
+   "jp": "１２０ｍｍ榴弾",
+   "en": "120 mm HE",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i447",
+   "id": "10199:0165b6",
+   "jp": "１５５ｍｍ榴弾",
+   "en": "155 mm HE",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i448",
+   "id": "10199:016652",
+   "jp": "熱線砲用バッテリー",
+   "en": "Heat Ray Battery",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i449",
+   "id": "10199:016700",
+   "jp": "直接噴進弾",
+   "en": "Direct-Fire Rocket",
+   "width24": 182,
+   "review": false
+  },
+  {
+   "item": "i450",
+   "id": "10199:01679e",
+   "jp": "ジャベリン２",
+   "en": "Javelin 2",
+   "width24": 88,
+   "review": false
+  },
+  {
+   "item": "i451",
+   "id": "10199:016844",
+   "jp": "９９式手榴弾",
+   "en": "Type 99 Grenade",
+   "width24": 164,
+   "review": false
+  },
+  {
+   "item": "i452",
+   "id": "10199:0168df",
+   "jp": "９９式２型手榴弾",
+   "en": "Type 99 Mk. 2 Grenade",
+   "width24": 218,
+   "review": false
+  },
+  {
+   "item": "i453",
+   "id": "10199:01697f",
+   "jp": "９ｍｍ拳銃弾",
+   "en": "9 mm Pistol Ammo",
+   "width24": 158,
+   "review": false
+  },
+  {
+   "item": "i454",
+   "id": "10199:016a1a",
+   "jp": "５．５６ｍｍ機関銃弾（未使用）",
+   "en": "5.56 mm MG Ammo (Unused)",
+   "width24": 250,
+   "review": false
+  },
+  {
+   "item": "i455",
+   "id": "10199:016ac6",
+   "jp": "７．６２ｍｍ強装弾",
+   "en": "7.62 mm High-Power Ammo",
+   "width24": 238,
+   "review": false
+  },
+  {
+   "item": "i456",
+   "id": "10199:016b68",
+   "jp": "３０ｍｍ擲弾",
+   "en": "30 mm Grenade",
+   "width24": 140,
+   "review": false
+  },
+  {
+   "item": "i457",
+   "id": "10199:016bff",
+   "jp": "３０ｍｍ穿孔擲弾（未使用）",
+   "en": "30 mm AP Grenade (Unused)",
+   "width24": 264,
+   "review": false
+  },
+  {
+   "item": "i458",
+   "id": "10199:016ca7",
+   "jp": "１２０ｍｍ迫撃砲弾",
+   "en": "120 mm Mortar Ammo",
+   "width24": 184,
+   "review": false
+  },
+  {
+   "item": "i459",
+   "id": "10199:016d4b",
+   "jp": "２２７ｍｍロケット弾",
+   "en": "227 mm Rocket",
+   "width24": 142,
+   "review": false
+  },
+  {
+   "item": "i460",
+   "id": "10199:016df3",
+   "jp": "７０ｍｍロケット弾",
+   "en": "70 mm Rocket",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i461",
+   "id": "10199:016e98",
+   "jp": "９５式対空誘導弾",
+   "en": "Type 95 AA Missile",
+   "width24": 178,
+   "review": false
+  },
+  {
+   "item": "i462",
+   "id": "10199:016f3b",
+   "jp": "火炎放射用燃料・弱",
+   "en": "Weak Flame Fuel",
+   "width24": 152,
+   "review": false
+  },
+  {
+   "item": "i463",
+   "id": "10199:016ff6",
+   "jp": "火炎放射用燃料・強",
+   "en": "Strong Flame Fuel",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i464",
+   "id": "10199:0170ae",
+   "jp": "騎兵槍",
+   "en": "Cavalry Lance",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i465",
+   "id": "10199:017143",
+   "jp": "９２ｍｍロケット弾",
+   "en": "92 mm Rocket",
+   "width24": 130,
+   "review": false
+  },
+  {
+   "item": "i466",
+   "id": "10199:0171e9",
+   "jp": "４０ｍｍ汎用擲弾",
+   "en": "40 mm GP Grenade",
+   "width24": 170,
+   "review": false
+  },
+  {
+   "item": "i467",
+   "id": "10199:01728a",
+   "jp": "レーション",
+   "en": "Rations",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i468",
+   "id": "10199:01734c",
+   "jp": "お菓子",
+   "en": "Sweets",
+   "width24": 70,
+   "review": false
+  },
+  {
+   "item": "i469",
+   "id": "10199:017408",
+   "jp": "水",
+   "en": "Water",
+   "width24": 54,
+   "review": false
+  },
+  {
+   "item": "i470",
+   "id": "10199:0174c0",
+   "jp": "医療キット",
+   "en": "Medical Kit",
+   "width24": 104,
+   "review": false
+  },
+  {
+   "item": "i471",
+   "id": "10199:017586",
+   "jp": "寝袋",
+   "en": "Sleeping Bag",
+   "width24": 124,
+   "review": false
+  },
+  {
+   "item": "i472",
+   "id": "10199:01763e",
+   "jp": "軍用靴",
+   "en": "Military Boots",
+   "width24": 134,
+   "review": false
+  },
+  {
+   "item": "i473",
+   "id": "10199:017704",
+   "jp": "アタッシュケース",
+   "en": "Briefcase",
+   "width24": 96,
+   "review": false
+  },
+  {
+   "item": "i474",
+   "id": "10199:0177e9",
+   "jp": "小口径銃弾",
+   "en": "Small-Caliber Ammo",
+   "width24": 172,
+   "review": false
+  },
+  {
+   "item": "i475",
+   "id": "10199:017896",
+   "jp": "大口径銃弾",
+   "en": "Large-Caliber Ammo",
+   "width24": 184,
+   "review": false
+  },
+  {
+   "item": "i476",
+   "id": "10199:017944",
+   "jp": "砲弾",
+   "en": "Cannon Shells",
+   "width24": 134,
+   "review": false
+  },
+  {
+   "item": "i477",
+   "id": "10199:0179ee",
+   "jp": "ミサイル",
+   "en": "Missiles",
+   "width24": 76,
+   "review": false
+  },
+  {
+   "item": "i478",
+   "id": "10199:017a9d",
+   "jp": "熱線砲電源",
+   "en": "Heat Ray Power Supply",
+   "width24": 220,
+   "review": false
+  },
+  {
+   "item": "i479",
+   "id": "10199:017b46",
+   "jp": "火炎用燃料",
+   "en": "Flame Fuel",
+   "width24": 98,
+   "review": false
+  },
+  {
+   "item": "i480",
+   "id": "10199:017bfa",
+   "jp": "グレネード",
+   "en": "Grenades",
+   "width24": 92,
+   "review": false
+  },
+  {
+   "item": "i481",
+   "id": "10199:017cac",
+   "jp": "煙幕弾",
+   "en": "Smoke Rounds",
+   "width24": 138,
+   "review": false
+  },
+  {
+   "item": "i482",
+   "id": "10199:017d50",
+   "jp": "８８式空挺戦車",
+   "en": "Type 88 Airborne Tank",
+   "width24": 220,
+   "review": false
+  },
+  {
+   "item": "i483",
+   "id": "10199:017dfe",
+   "jp": "８９式隼",
+   "en": "Type 89 Hayabusa",
+   "width24": 180,
+   "review": false
+  },
+  {
+   "item": "i484",
+   "id": "10199:017ebc",
+   "jp": "筋肉強化材",
+   "en": "Muscle Booster",
+   "width24": 148,
+   "review": false
+  },
+  {
+   "item": "i485",
+   "id": "10199:017f96",
+   "jp": "特殊衝撃吸収材",
+   "en": "Special Shock Absorber",
+   "width24": 230,
+   "review": false
+  },
+  {
+   "item": "i486",
+   "id": "10199:018074",
+   "jp": "軽量筋肉伸縮材",
+   "en": "Light Elastic Muscle",
+   "width24": 196,
+   "review": false
+  },
+  {
+   "item": "i487",
+   "id": "10199:018154",
+   "jp": "強化プロテクター",
+   "en": "Reinforced Protector",
+   "width24": 210,
+   "review": false
+  },
+  {
+   "item": "i488",
+   "id": "10199:018232",
+   "jp": "平衡強化パーツ",
+   "en": "Balance Upgrade",
+   "width24": 162,
+   "review": false
+  }
+ ]
+}

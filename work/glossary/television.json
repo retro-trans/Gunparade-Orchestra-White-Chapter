@@ -1,0 +1,214 @@
+{
+  "source": "10137_CS130TXT.BIN. References use original byte offsets. Names follow the readings in the text where given.",
+  "shows": {
+    "シーパレードマーチ": "Sea Parade March",
+    "隋唐演義": "Romance of Sui and Tang",
+    "世界よけ文学全集": "World Yoke Literature",
+    "プリポチ": "Puri Pochi"
+  },
+  "seaParade": {
+    "characters": {
+      "善行忠孝": [
+        "Tadataka Zengyo",
+        "000ab2",
+        "Male. Courteous former tank commander. Major, visiting Admiral by custom. Kuresato calls him Chairman."
+      ],
+      "四羽炎": [
+        "Honoo Shiba",
+        "001059",
+        "Male. Captain. Impeccable manners, speaks of himself as 'this officer'."
+      ],
+      "北郷輝子": [
+        "Teruko Hokugo",
+        "00189d",
+        "Female. Student council president and commandant. Stern and willing to share the risks."
+      ],
+      "向野有紀": [
+        "Yuki Mukono",
+        "001ad1",
+        "Female. Adjutant and chief orderly, devoted to Teruko."
+      ],
+      "鴨居カンナ": [
+        "Kanna Kamoi",
+        "004d0f",
+        "Female. Earnest young orderly. Preserve Zengyo's mistaken impression until the reveal."
+      ],
+      "室井静": [
+        "Shizuka Muroi",
+        "003601",
+        "Female. White-haired, red-eyed twin. Confrontational."
+      ],
+      "室井円": [
+        "Madoka Muroi",
+        "003601",
+        "Female. Black-haired twin. Teases Kuresato, comforts Kanna."
+      ],
+      "暮里愛実": [
+        "Aimi Kuresato",
+        "0048e2",
+        "Male. Warrant. Mad Dog Ai, Koran's Wolf, Tango. Sardonic and protective."
+      ],
+      "高城試練": [
+        "Shiren Takashiro",
+        "00b7aa",
+        "Male. Eccentric chief of staff. Lieutenant Colonel. Dislikes formality."
+      ],
+      "ブータ": [
+        "Buta",
+        "00848c",
+        "Scipio's father. See https://www.alfasystem.net/game/gp/character_syoukai7.html"
+      ],
+      "速水": [
+        "Hayami",
+        "0091d0",
+        "See https://nogitsu.com/anime/gunparade-march/characters"
+      ]
+    },
+    "terms": {
+      "攻藍高校": "Koran High",
+      "船風": "Funakaze",
+      "ウーラガン": "Uragan",
+      "デッドエンド": "Dead End",
+      "ガンプ・オーマ": "Gamp Ouma",
+      "ゴージャス・タンゴ": "Gorgeous Tango",
+      "エキンドゥ": "Ekindu",
+      "マルドゥーク": "Marduk",
+      "列王のリング": "Ring of Kings",
+      "スケルトン": "Skeleton",
+      "ハンニバル": "Hannibal",
+      "味のれん": "Aji Noren"
+    },
+    "provisional": [
+      "Koran High",
+      "Funakaze",
+      "Uragan",
+      "Ekindu"
+    ]
+  },
+  "suiAndTang": {
+    "note": "Chinese names without kana are provisional Mandarin readings. Retain the story's alternate names and period shifts. No outside match for this cast was established.",
+    "characters": {
+      "昭侠達": [
+        "Zhao Xiada",
+        "01665b",
+        "Male. A Japanese scholar's son, conscientious and slow to take a hint. Uses the courtesy name Xiada. Later a knight."
+      ],
+      "有李居": [
+        "You Liju",
+        "0156cb",
+        "Called Ali per 0156f4. Presented as a boy at school. Loyal and quick to anger. Preserve the school perspective."
+      ],
+      "愛射": [
+        "Aisha",
+        "01a8bf",
+        "Female. Music student who reads the letters. Leave the connection with Ali implicit."
+      ],
+      "青堂慶": [
+        "Qing Tangqing",
+        "015a41",
+        "Older schoolmate. Harasses Ali."
+      ],
+      "劉庚": [
+        "Liu Geng",
+        "016d1e",
+        "Male. Military governor of Nanzhou. Playful mentor with a conscience. Also Liu Xian'er at 0169d9."
+      ],
+      "柳子竜": [
+        "Liu Zilong",
+        "016bb8",
+        "Officer and instructor. Exasperated by Huanying. Different surname from the governor in Chinese."
+      ],
+      "婦阿沙衣濡": [
+        "Fasaine",
+        "018ca1",
+        "Female. Harp player from the Western Regions. Gentle, discreet. Provisional spelling from kana."
+      ],
+      "墨呈": [
+        "Mo Cheng",
+        "019bfa",
+        "Male. Clever, bookish roommate. Courtesy name Huanying, hence Mo Huanying. Jokingly called the All-Seeing."
+      ],
+      "成功": [
+        "Cheng Gong",
+        "01b15f",
+        "Stern officer who witnesses Xiada's hunt. Distinguish from the ordinary word for success."
+      ]
+    },
+    "terms": {
+      "南州": "Nanzhou",
+      "初狩り": "first hunt",
+      "黒衣大食": "black-clad Abbasids"
+    },
+    "reference": "https://kotobank.jp/word/%E9%BB%92%E8%A1%A3%E5%A4%A7%E9%A3%9F-2128660"
+  },
+  "yoke": {
+    "characters": {
+      "チャールズ・エヴァンス・ヒューズ": [
+        "Charles Evans Hughes",
+        "01e8e8",
+        "Male. Big C, also Big C Evans. Sardonic cab driver, retired hero."
+      ],
+      "大北弓花": [
+        "Yumika Okita",
+        "01f7c5",
+        "Female. Young hero trying to help the android confess."
+      ],
+      "２号": [
+        "No. 2",
+        "01f960",
+        "Operator android. In love with Big C. Joins him for the final drive."
+      ],
+      "８号": [
+        "No. 8",
+        "02013a",
+        "Operator android. Chosen by lot for leave. Shares memories with No. 2. Called Eight."
+      ],
+      "海法典膳": [
+        "Tenzen Kaiho",
+        "01fe38",
+        "Yoke scholar and commander. Wry veteran. Reading provisional."
+      ],
+      "Ｄ教授": [
+        "Professor D",
+        "0209b4",
+        "Arthur's rival. Cool and dismissive."
+      ],
+      "アーサー・バルフォア": [
+        "Arthur Balfour",
+        "020bbf",
+        "Male. Aspiring big shot. Grandiose, thin-skinned, infatuated with No. 8."
+      ]
+    },
+    "terms": {
+      "スモーキー": "Smokey",
+      "ヌ・ヨーク": "Nu York",
+      "世界よけセンタービル": "World Yoke Center",
+      "世界破滅協会": "World Ruin Society",
+      "部下Ａ": "Henchman A",
+      "かれん２１型": "Karen Model 21"
+    }
+  },
+  "puriPochi": {
+    "characters": {
+      "ポチ": [
+        "Pochi",
+        "025a0a",
+        "Female. Dog princess. Impulsive and lonely. Little Pochi in narration."
+      ],
+      "アメルダ": [
+        "Amelda",
+        "025bb4",
+        "Tutor. Dry, formal, impatient to marry. Spelling provisional."
+      ],
+      "シロ": [
+        "Shiro",
+        "0262f5",
+        "Keen to see Pochi married. Chancellor implied."
+      ]
+    },
+    "terms": {
+      "にゃんにゃん共和国": "Meow Meow Republic",
+      "式典局": "Ceremonies Office"
+    }
+  }
+}

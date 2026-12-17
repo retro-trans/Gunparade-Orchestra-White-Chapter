@@ -1,0 +1,12 @@
+{
+ "days":["Mon","Tue","Wed","Thu","Fri","Sat"],
+ "periods":["Period 1","Period 2","Period 3","Period 4","Period 5"],
+ "breaks":["Break","Break","Break","Lunch"],
+ "classes":[
+  ["English","Japanese","Physics","Science","History","Music"],
+  ["Math","Tech","History","PE","Classics","PE/Health"],
+  ["Science","Politics","English","Politics","Physics","Japanese"],
+  ["Classics","Geography","IT","Geography","IT","English"],
+  ["Home Ec","Math","Art","History","Science",null]
+ ]
+}

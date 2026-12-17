@@ -1,0 +1,32 @@
+{
+ "status": "Installed in 0.1.67. Members 708 and 720 confirmed in PCSX2.",
+ "labels": "../translation/en/graphics/cafeteria-signs.en.json",
+ "coordinates": "Visible sign bounds in source pixels, x y width height",
+ "wide": {
+  "members": [708, 712],
+  "size": [1280, 448],
+  "glyphs": {
+   "set_meals": [656, 124, 19, 7],
+   "rice_bowls": [709, 124, 21, 7],
+   "noodles": [760, 124, 29, 7],
+   "tray_return": [949, 139, 26, 8]
+  },
+  "set_meals": [655, 122, 22, 13],
+  "rice_bowls": [708, 122, 23, 13],
+  "noodles": [758, 122, 33, 13],
+  "tray_return": [948, 137, 28, 13]
+ },
+ "close": {
+  "members": [720, 724],
+  "size": [640, 448],
+  "glyphs": {
+   "set_meals": [277, 0, 61, 17],
+   "rice_bowls": [434, 0, 61, 16],
+   "noodles": [594, 0, 46, 14]
+  },
+  "set_meals": [275, 0, 65, 24],
+  "rice_bowls": [432, 0, 65, 22],
+  "noodles": [592, 0, 48, 20]
+ },
+ "depth_members": [707, 718]
+}
