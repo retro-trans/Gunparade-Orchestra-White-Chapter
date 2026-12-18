@@ -42,7 +42,7 @@
  "ee:297390": "Rank A",
  "ee:2973a0": "Rank B",
  "ee:2973b0": "Rank C",
- "ee:2973c0": "Events cleared: %2d/22\nParticipants: %d/4    Loops: %d",
+ "ee:2973c0": "    Events cleared: %2d/22\nParticipants: %d/4    Loops: %d",
  "ee:297410": " Game Cleared ",
  "ee:297430": " Corrupt File ",
  "ee:297bf0": "Warning: Large file. Expanding temporarily (%d)\n",

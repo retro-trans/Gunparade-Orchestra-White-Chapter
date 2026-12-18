@@ -1,5 +1,9 @@
 # White Chapter changelog
 
+## 0.8.2 - Relationship scores, activity totals and menu fixes
+
+Fixed a v0.8.1 renderer exit that skipped string cleanup and corrupted relationship score positions and result totals. Added English names to both save list formatters, separated rank from event counts and translated the Home entry on Map List. Saved data and stat calculations are unchanged.
+
 ## 0.8.1 - English menu and name fixes
 
 Added render-time English labels for shop and equipment lists, Unit Setup names, character name substitutions and stat changes. Covers 489 items, 69 full character names, 132 distinct shorter forms and 80 stat labels. Retains the original lookup keys and includes an installed-code regression test. Includes full and v0.8.0 upgrade patches.

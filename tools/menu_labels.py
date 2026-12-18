@@ -133,3 +133,21 @@ def install(elf,rows):
     for a,b,data in [(0x212e60,0x212ec8,setup),(0x212ec8,0x212f14,loop)]:
         change(a,src[a-BIAS:b-BIAS],data.ljust(b-a,b'\0'))
     change(0x21310c,src[0x21310c-BIAS:0x213114-BIAS],jump(0x212ee8,False)+word(0))
+    # The normal loop exit originally skipped the first epilogue instruction
+    # because its own delay slot already loaded ra. All exits must now run
+    # the destructor and restore the caller's full 128-bit s7.
+    change(0x212fb8,word(0x10000055),word(0x10000054))
+    # Two save list formatters share %-20s. Resolve the source name just
+    # before formatting, leaving the memory card record untouched.
+    save=assemble("""
+    addu $15,$31,$zero
+    jal 0x37ae68
+    addu $8,$6,$zero
+    movn $6,$2,$2
+    j 0x134510
+    addu $31,$15,$zero
+    """)
+    assert len(save)<=32
+    change(0x212ea8,bytes(len(save)),save)
+    for pc in (0x2515f0,0x251c24):
+        change(pc,jump(0x134510),jump(0x212ea8))

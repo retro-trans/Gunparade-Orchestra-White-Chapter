@@ -126,5 +126,12 @@ def audit_free_events(rows,values,metrics):
     for i in words:
         assert f.ROOM_LO<=w(i)-f.BASE<f.ROOM_HI
     assert w(0xbbaf8)==f.BASE+0xbbae8 and f.string(src,0xbbae8)==b'std::exception'
-    print('Free events',len(records),'keys, 12 non-text addresses and three UI fragments')
-    return set(records)|{key(i) for i in words|{0xbbaf8}}
+    # Home is inserted into the display vector. Selection reads a separate
+    # table at 0x50e180 + 20 * index, independent of the displayed string.
+    home=key(0xc2940)
+    assert records[home]==dict(en='Home',kind='schedule',sites=['0xadb20'],pointers=[])
+    assert w(0xadb1c)==0xc116b70 and w(0xadb44)==0xc117948
+    assert [w(i) for i in range(0xadea8,0xadec4,4)]==[
+        0x51880,0x3c020051,0x651821,0x2442e180,0x31880,0x431021,0x8c450000]
+    print('Free events',len(records)-1,'keys, 12 non-text addresses and three UI fragments')
+    return (set(records)-{home})|{key(i) for i in words|{0xbbaf8}}

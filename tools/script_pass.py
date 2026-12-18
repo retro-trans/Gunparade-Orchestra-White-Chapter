@@ -2923,7 +2923,7 @@ def system_events(rows,events,notices,shipped,metrics):
             field = free_ui.fixed_slot(elf,p,b)
             scratch[p:p+len(field)]=field
             undo.append((p,field))
-    assert len(undo)==563 and len(labels)==393 and free_ui.NOTICES<=labels.keys()
+    assert len(undo)==563 and len(labels)==394 and free_ui.NOTICES<=labels.keys()
     assert not free_ui.ACTIVITIES.intersection(free_ui.refs(overlay,0xbbd78,0xc0211).values())
     suffixes={0xbc198,0xbc1e8,0xbeb10,0xbeb28}
     for p in free_ui.ACTIVITIES:
@@ -2941,7 +2941,7 @@ def system_events(rows,events,notices,shipped,metrics):
 
 
 def system_notices(rows,values,metrics):
-    assert len(values)==30
+    assert len(values)==31 and values['free:0c2940']=='Home'
     for file in ('SCPS_151.04','OVL_FREE.BIN'):
         original = (SRC/file).read_bytes()
         out = bytearray(original)
@@ -2957,7 +2957,7 @@ def system_notices(rows,values,metrics):
             assert max(measured(l,*metrics)[1] for l in t.split('▽'))<=526
             out[p:p+len(src)] = dst.ljust(len(src),b'\0')
             undo.append((p,src,dst))
-        assert len(undo)==15 and len(out)==len(original)
+        assert len(undo)==(16 if file=='OVL_FREE.BIN' else 15) and len(out)==len(original)
         for p,src,dst in undo:
             assert out[p:out.index(0,p)]==dst
             out[p:p+len(src)]=src

@@ -8,22 +8,22 @@ Join the [Retro Trans Discord](https://discord.gg/nZBZfTDfCP) for proofreading a
 
 ## Play it
 
-[Download v0.8.1](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.1), the English patch for the Japanese PS2 edition with fixes for item names, roster text and stat labels. It covers story scenes, character biographies, menus and battle interfaces. Some text and graphics still need review.
+[Download v0.8.2](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.2), the English patch for the Japanese PS2 edition with fixes for relationship scores, activity totals, save lists and the Home label. It covers story scenes, character biographies, menus and battle interfaces. Some text and graphics still need review.
 
 ### Apply
 
-In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog, choose **Automatic**, select your clean ISO or your v0.8.0 English ISO, choose **Latest** and patch to a new file. Verified with 0.5.28.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog, choose **Automatic**, select your clean ISO or your v0.8.1 English ISO, choose **Latest** and patch to a new file. Verified with 0.5.28.
 
-For a manual upgrade from v0.8.0, use [GPO-White-v0.8.0-to-v0.8.1.xdelta](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.1/GPO-White-v0.8.0-to-v0.8.1.xdelta). Check that the input SHA-256 is `fa0695b06f8d3695bde3d362b3dd7e4cd492cd014e2c12c95c96e1a39e26eb7a`.
+For a manual upgrade from v0.8.1, use [GPO-White-v0.8.1-to-v0.8.2.xdelta](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.2/GPO-White-v0.8.1-to-v0.8.2.xdelta). Check that the input SHA-256 is `1f6aeb69d5934f32104c284665d51d183702a7cc8eba67a778727f6583b475ed`.
 
 ```powershell
-xdelta3 -d -s White-Chapter-English.iso GPO-White-v0.8.0-to-v0.8.1.xdelta White-Chapter-v0.8.1.iso
+xdelta3 -d -s White-Chapter-English.iso GPO-White-v0.8.1-to-v0.8.2.xdelta White-Chapter-v0.8.2.iso
 ```
 
-For a clean installation, download [GPO-White-v0.8.1.xdelta](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.1/GPO-White-v0.8.1.xdelta) and run the following command with your unmodified Japanese disc image named `original.iso`.
+For a clean installation, download [GPO-White-v0.8.2.xdelta](https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.2/GPO-White-v0.8.2.xdelta) and run the following command with your unmodified Japanese disc image named `original.iso`.
 
 ```powershell
-xdelta3 -d -s original.iso GPO-White-v0.8.1.xdelta White-Chapter-English.iso
+xdelta3 -d -s original.iso GPO-White-v0.8.2.xdelta White-Chapter-English.iso
 ```
 
 Back up saves and cold boot the patched game. Save compatibility is unverified.
@@ -32,7 +32,7 @@ Back up saves and cold boot the patched game. Save compatibility is unverified.
 | --- | ---: | --- |
 | Japanese PS2 SCPS-15104 | 2,468,544,512 | `20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096` |
 
-The patched ISO has the same size. Its SHA-256 is `1f6aeb69d5934f32104c284665d51d183702a7cc8eba67a778727f6583b475ed`.
+The patched ISO has the same size. Its SHA-256 is `dc07813063cbbbf9dba6a88b76f72e78c10b85df250dfc0d3de0ba3f441f2dd8`.
 
 ## Check the translation
 
@@ -69,6 +69,6 @@ Please keep this fan project free. Players must supply their own copy of the gam
 
 ## Status
 
-The [0.8.1 build](CHANGELOG.md) applied 152,712 translation entries. Another 136 entries use display aliases so the game retains its original lookup keys. Entry counts include UI labels and repeated lines. They are not a measure of story completion.
+The [0.8.2 build](CHANGELOG.md) applied 152,713 translation entries. Another 136 entries use display aliases so the game retains its original lookup keys. Entry counts include UI labels and repeated lines. They are not a measure of story completion.
 
 The biography checks cover 644 English lines. Selected screens have been tested in PCSX2, including the revised letter spacing in the Initial Cast panel. Full playthrough testing and original PS2 hardware testing remain outstanding. A separate human proofreading total is unavailable.
