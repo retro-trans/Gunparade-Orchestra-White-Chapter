@@ -47,6 +47,10 @@ def main():
         cast_aliases.verify(ee, more)
         # The verified continuation branch replaces one word of the base lookup.
         base = bytearray(ee)
+        if tuple(map(int,VERSION.split('.'))) >= (0,8,1):
+            p=0x37ae68-EE_FILE_BIAS
+            assert base[p:p+8]==display_names.jump(0x39b8e4,False)+bytes(4)
+            base[p:p+8]=bytes.fromhex('3700093c70b02935')
         if tuple(map(int,VERSION.split('.'))) >= (0,1,57):
             import item_insert
             item_insert.apply(base,reverse=True)

@@ -1,5 +1,9 @@
 # White Chapter changelog
 
+## 0.8.1 - English menu and name fixes
+
+Added render-time English labels for shop and equipment lists, Unit Setup names, character name substitutions and stat changes. Covers 489 items, 69 full character names, 132 distinct shorter forms and 80 stat labels. Retains the original lookup keys and includes an installed-code regression test. Includes full and v0.8.0 upgrade patches.
+
 ## 0.8.0 — first English patch
 
 The full patch targets the original Japanese PS2 disc SCPS-15104. It includes story and biography text, menus, battle interfaces, translated graphics, proportional fonts and optical spacing in large text boxes. The release build omits the local controller debug hook. No earlier public patch or DLC is required.

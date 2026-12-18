@@ -5,7 +5,7 @@ from build import OUT,VERSION,EXE,MAIN,TR,SRC,DATA,archive,readat,unpack,load,sl
 import display_names as dn
 from check_inventory import read
 
-def exercise(block,items,names,*,extended=None,items_only=False):
+def exercise(block,items,names,*,extended=None,items_only=False,menu=None,insert_names=None):
     import keystone as ks
     import unicorn as uc
     from unicorn.mips_const import (UC_MIPS_REG_SP as SP,UC_MIPS_REG_RA as RA,
@@ -25,6 +25,7 @@ def exercise(block,items,names,*,extended=None,items_only=False):
         assert bytes(asm.asm(prefix,dn.CODE)[0])+header==dn.TITLE_PROGRAM
     cpu=uc.Uc(uc.UC_ARCH_MIPS,uc.UC_MODE_MIPS64+uc.UC_MODE_LITTLE_ENDIAN)
     cpu.mem_map(0,0x600000)
+    if menu:cpu.mem_write(0x39b8d0,menu)
     cpu.mem_write(dn.CODE,block)
     if extended:
         import cast_aliases as ca
@@ -35,7 +36,7 @@ def exercise(block,items,names,*,extended=None,items_only=False):
         for reg,val in zip((SP,RA,A0,A1,A2,A3),(stack,ret,0x31000,0x32000,0x33000,7)):
             wr(reg,val)
     def run(pc,end):
-        cpu.emu_start(pc,end,count=6000)
+        cpu.emu_start(pc,end,count=30000)
         assert rd(PC)==end,(hex(pc),hex(rd(PC)),hex(end))
     def cstring(a):
         return bytes(cpu.mem_read(a,48)).split(b'\0')[0]
@@ -94,7 +95,8 @@ def exercise(block,items,names,*,extended=None,items_only=False):
         run(dn.TEXT_CALLS[0x1d18e8][1],0x107860)
         assert (rd(A0),rd(A1),rd(A2),rd(T1),rd(RA),rd(SP))==(0x31000,0x32000,0x33000,123,ret,stack)
         expected=meals[jp].encode() if jp in meals else short[en].encode() if en in short else raw
-        assert cpu.mem_read(rd(A3),rd(T0)-rd(A3))==expected
+        if insert_names and jp in insert_names:expected=insert_names[jp].encode()
+        assert cpu.mem_read(rd(A3),rd(T0)-rd(A3))==expected,(jp,expected,bytes(cpu.mem_read(rd(A3),rd(T0)-rd(A3))))
         assert cstring(0x34000)==raw
         for sep in (b' - ',b' + ',b' -',b' '):
             start()
@@ -173,6 +175,14 @@ def main():
     # Verify the extensions before undoing their two call changes in a
     # temporary copy for the original adapter checks. Execute unmodified bytes.
     base=bytearray(elf)
+    menu=insert_names=None
+    if not args.preview and tuple(map(int,VERSION.split("."))) >= (0,8,1):
+        p=0x37ae68-ca.BIAS
+        assert base[p:p+8]==dn.jump(0x39b8e4,False)+bytes(4)
+        base[p:p+8]=bytes.fromhex("3700093c70b02935")
+        import menu_labels
+        insert_names=menu_labels.labels(rows)
+        menu=bytes(elf[0x39b8d0-ca.BIAS:0x39e500-ca.BIAS])
     if not args.preview:
         ca.verify(elf,extra)
         item_insert.apply(base,reverse=True)
@@ -192,7 +202,7 @@ def main():
         extended=bytes(elf[ca.TAIL-ca.BIAS:ca.LIMIT-ca.BIAS])
     block=bytes(elf[dn.CODE-dn.EE_FILE_BIAS:dn.LIMIT-dn.EE_FILE_BIAS])
     print(VERSION,'first and last item',items[0],items[-1])
-    if args.cpu:exercise(block,items,names,extended=extended)
+    if args.cpu:exercise(block,items,names,extended=extended,menu=menu,insert_names=insert_names)
     if args.state:
         with zipfile.ZipFile(args.state) as z:ram=z.read('eeMemory.bin')
         assert ram[dn.CODE:dn.LIMIT]==block

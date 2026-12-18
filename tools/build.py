@@ -11,7 +11,7 @@ import shops,battle_ui,ui_font
 import traits
 import display_names
 import late_text
-VERSION='0.8.0'
+VERSION='0.8.1'
 OUT=WORK/'output'/f'GPO-White-v{VERSION}.iso'
 def disc_export(path):
     values=load(path)
@@ -998,6 +998,9 @@ def prepare(debug, *, preview_queue=True):
             if tuple(map(int,VERSION.split('.'))) >= (0,1,57):
                 import item_insert
                 item_insert.apply(elf)
+                if tuple(map(int,VERSION.split("."))) >= (0,8,1):
+                    import menu_labels
+                    menu_labels.install(elf,rows)
         patches[EXE]=bytes(elf)
         patches[a]=buf
     if preview_queue:
