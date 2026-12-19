@@ -25,7 +25,7 @@ def exercise(block,items,names,*,extended=None,items_only=False,menu=None,insert
         assert bytes(asm.asm(prefix,dn.CODE)[0])+header==dn.TITLE_PROGRAM
     cpu=uc.Uc(uc.UC_ARCH_MIPS,uc.UC_MODE_MIPS64+uc.UC_MODE_LITTLE_ENDIAN)
     cpu.mem_map(0,0x600000)
-    if menu:cpu.mem_write(0x39b8d0,menu)
+    if menu:cpu.mem_write(0x373420,menu)
     cpu.mem_write(dn.CODE,block)
     if extended:
         import cast_aliases as ca
@@ -182,7 +182,7 @@ def main():
         base[p:p+8]=bytes.fromhex("3700093c70b02935")
         import menu_labels
         insert_names=menu_labels.labels(rows)
-        menu=bytes(elf[0x39b8d0-ca.BIAS:0x39e500-ca.BIAS])
+        menu=bytes(elf[0x373420-ca.BIAS:0x39e500-ca.BIAS])
     if not args.preview:
         ca.verify(elf,extra)
         item_insert.apply(base,reverse=True)

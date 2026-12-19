@@ -427,6 +427,15 @@ def title_info():
         a.put(s,0,j*20,176,20,15,'info',center=True)
     return a
 
+def war_bar():
+    assert b'/COL_BAR\r\n\tcellSize\t102, 286' in slot(1324)
+    a=Atlas(1698)
+    labels=load(TR/'graphics/battle-records.en.json')
+    # Each band has a vertical strip of clean gradient above its old ink.
+    for p,y in zip(range(0x285398,0x285370,-8),(41,112,153,185,235),strict=True):
+        a.put(labels[f'ee:{p:06x}'],35,y,66,20,0,'command',center=True)
+    return a
+
 def assets(preview=False, *, details=True, loadout=True, schedule=True, hud=True, info=True, shop=True):
     labels=load(LABELS)
     assert len(labels['buttons'])==36 and len(labels['skills'])==20
@@ -442,6 +451,7 @@ def assets(preview=False, *, details=True, loadout=True, schedule=True, hud=True
         atlas[11189]=training_results()
         assert len(atlas)==77 and sum(len(a.regions) for a in atlas.values())==672
         assert sum(bool(r['text']) for a in atlas.values() for r in a.regions)==656
+        atlas[1698]=war_bar()
         if details:
             from result_details import generate as result_captions
             atlas[2273]=result_captions()

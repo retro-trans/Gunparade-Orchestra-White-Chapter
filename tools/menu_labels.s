@@ -16,21 +16,29 @@ addu $9,$9,$10
 compare:
 lbu $13,0($11)
 lbu $14,0($12)
-bne $13,$14,next
+bne $13,$14,retry
 addiu $11,$11,1
 bnez $13,compare
 addiu $12,$12,1
+addiu $9,$11,1
 jr $ra
-addu $2,$11,$zero
+addu $2,$9,$zero
 .org 136
 bridge:
 lui $9,0x39
 b next
 ori $9,$9,SECOND
 fallback:
+# Actor keys occupy the first field of each 76-byte record.
 lui $9,0x37
-j 0x37ae70
-ori $9,$9,0xb070
+ori $9,$9,0x3420
+actor_check:
+addiu $10,$10,-0x40e4
+beqz $10,legacy
+addu $11,$9,$zero
+addiu $9,$9,76
+b compare
+addu $12,$8,$zero
 .org 204
 # Construct a render-only string at a0 from the game string at a1.
 lw $10,0($5)
@@ -147,6 +155,14 @@ lw $ra,24($sp)
 jr $ra
 addiu $sp,$sp,32
 
+retry:
+# Only actor addresses end in 3420..40e4. Menu records start at Bxxx.
+andi $10,$9,0xffff
+sltiu $13,$10,0x40e5
+beqz $13,next
+nop
+b actor_check
+nop
 .org 884
 ascii_label:
 lbu $11,0($8)
@@ -157,3 +173,8 @@ beq $11,$12,items
 nop
 b original
 nop
+
+legacy:
+lui $9,0x37
+j 0x37ae70
+ori $9,$9,0xb070

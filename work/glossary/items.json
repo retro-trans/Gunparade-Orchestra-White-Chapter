@@ -3896,24 +3896,24 @@
    "item": "i474",
    "id": "10199:0177e9",
    "jp": "小口径銃弾",
-   "en": "Small-Caliber Ammo",
-   "width24": 172,
+   "en": "Sm. Cal.",
+   "width24": 70,
    "review": false
   },
   {
    "item": "i475",
    "id": "10199:017896",
    "jp": "大口径銃弾",
-   "en": "Large-Caliber Ammo",
-   "width24": 184,
+   "en": "Lg. Cal.",
+   "width24": 70,
    "review": false
   },
   {
    "item": "i476",
    "id": "10199:017944",
    "jp": "砲弾",
-   "en": "Cannon Shells",
-   "width24": 134,
+   "en": "Shells",
+   "width24": 56,
    "review": false
   },
   {
@@ -3928,16 +3928,16 @@
    "item": "i478",
    "id": "10199:017a9d",
    "jp": "熱線砲電源",
-   "en": "Heat Ray Power Supply",
-   "width24": 220,
+   "en": "Ray Cell",
+   "width24": 74,
    "review": false
   },
   {
    "item": "i479",
    "id": "10199:017b46",
    "jp": "火炎用燃料",
-   "en": "Flame Fuel",
-   "width24": 98,
+   "en": "Fuel",
+   "width24": 40,
    "review": false
   },
   {
@@ -3952,8 +3952,8 @@
    "item": "i481",
    "id": "10199:017cac",
    "jp": "煙幕弾",
-   "en": "Smoke Rounds",
-   "width24": 138,
+   "en": "Smoke",
+   "width24": 60,
    "review": false
   },
   {

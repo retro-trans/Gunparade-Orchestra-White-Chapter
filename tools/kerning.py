@@ -3,7 +3,7 @@ from addresses import EE_FILE_BIAS
 import struct
 SITE=0x2130f0
 HOOK=0x39d8b8-54*68+16
-TABLE=0x39d8b8-50*68+32
+TABLE=0x39d8b8-50*68+34
 def pairs():
     from ui_font import alphabet
     import numpy as np

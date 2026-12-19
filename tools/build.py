@@ -11,7 +11,7 @@ import shops,battle_ui,ui_font
 import traits
 import display_names
 import late_text
-VERSION='0.8.2'
+VERSION='0.8.5'
 OUT=WORK/'output'/f'GPO-White-v{VERSION}.iso'
 def disc_export(path):
     values=load(path)

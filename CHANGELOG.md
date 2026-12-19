@@ -1,5 +1,17 @@
 # White Chapter changelog
 
+## 0.8.5 - Supporting cast and promotion announcements
+
+Translated the 43 supporting actor labels, including Turner. Promotion and four award announcements now resolve the full English name before the dialogue starts drawing.
+
+## 0.8.4 (local test ISO)
+
+Translated the five War Update color bands, enemy names on battle and record screens, and terrain labels on the tactical map. Added checks for both squad rosters and the three Type 95 AA Custom variants in restock notices.
+
+## 0.8.3 (local test ISO)
+
+Fixed padded skill results, character names in English lines and pay ranks before arrows. Unit Setup can now use the 126 requisition aliases, including Type 97 Assault Rifle. Shortened six shared ammunition names to keep all eight within eight characters and shortened Impact to Imp. to leave room for its value.
+
 ## 0.8.2 - Relationship scores, activity totals and menu fixes
 
 Fixed a v0.8.1 renderer exit that skipped string cleanup and corrupted relationship score positions and result totals. Added English names to both save list formatters, separated rank from event counts and translated the Home entry on Map List. Saved data and stat calculations are unchanged.
