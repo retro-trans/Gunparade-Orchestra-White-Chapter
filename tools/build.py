@@ -11,7 +11,7 @@ import shops,battle_ui,ui_font
 import traits
 import display_names
 import late_text
-VERSION='0.8.5'
+VERSION='0.8.6'
 OUT=WORK/'output'/f'GPO-White-v{VERSION}.iso'
 def disc_export(path):
     values=load(path)
@@ -819,7 +819,7 @@ def prepare(debug, *, preview_queue=True):
         elif key.startswith('ee:'):
             assert elf[p:p+len(old)+1]==old+b'\0'
             if use_menu and requisition_menu.pooled(p):continue
-            if key=='ee:28aa58':continue
+            if key in ('ee:28aa58','ee:2844a8'):continue
             if p==0x273190:
                 import save_names
                 save_names.install(elf,en)

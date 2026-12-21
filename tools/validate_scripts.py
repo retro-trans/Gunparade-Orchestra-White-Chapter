@@ -1036,6 +1036,8 @@ def main():
         def member(i):
             x=entries[i]
             return unpack(readat(f,DATA+x.offset,x.stored),x)
+        if 'ee:28aa58' in seen:
+            activity_prompts.verify_groups(ee,member)
         traits.verify(original_ee,ee,slot(10186),member(10186),slot(10199),member(10199))
         print('Verified 336 trait pairs, 22 EE checks and 22 item prerequisites')
         for i,changes in sorted(work.items()):

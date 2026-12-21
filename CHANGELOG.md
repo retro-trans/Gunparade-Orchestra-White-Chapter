@@ -1,5 +1,9 @@
 # White Chapter changelog
 
+## 0.8.6 - Group activity freeze fix
+
+Restored the internal end marker used when group activities check for more participants. The English replacement caused an endless loop during R1 group commands. Added a build check for the marker and all five references.
+
 ## 0.8.5 - Supporting cast and promotion announcements
 
 Translated the 43 supporting actor labels, including Turner. Promotion and four award announcements now resolve the full English name before the dialogue starts drawing.

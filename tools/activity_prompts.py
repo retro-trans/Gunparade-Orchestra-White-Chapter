@@ -2,12 +2,14 @@
 import struct
 from free_ui import fixed_slot, string, u32
 
+# place.chara returns this sentinel at the end of group enumeration.
+# Scripts compare the literal bytes. "None" is a reference translation only.
+NO_CHARACTER=0x2844a8
 ROOM=0x28aa58
 COPY=0x28afa0
 SITE=0xe80e8
 COMPARE=(0xe5084,0xe5344,0xe56a0,0xe5a08,0xeaf58)
 FIELDS={
-    0x2844a8:(0x6b1dc,0x6b4fc,0x6bbac,0x6bd38,0x6bd84),
     0x28a940:(0xe2104,),0x28ad28:(0xe7f20,),0x28ad38:(0xe80b8,),
     0x28ad50:(0xe8118,),0x28af88:(0xeb828,),0x28af98:(0xeb840,),
     0x28d738:(0x10ba40,0x10ba94)}
@@ -21,6 +23,9 @@ def install(out,translations):
 
 def verify(src,out,translations):
     assert len(src)==len(out)
+    assert string(out,NO_CHARACTER)==string(src,NO_CHARACTER)==bytes.fromhex('82c882b5')
+    for site in (0x6b1dc,0x6b4fc,0x6bbac,0x6bd38,0x6bd84):
+        assert u32(out,site)==0x24a543a8
     assert string(out,ROOM)==string(src,ROOM)
     assert u32(out,SITE-4)==0xc041de8 and u32(out,SITE)==0x24a5aea0
     assert string(out,COPY)==translations['ee:28aa58'].encode('ascii')
@@ -33,11 +38,25 @@ def verify(src,out,translations):
     for i in (0xe211c,0xe81f0,0xeb980):
         assert u32(out,i)==0xc05cbe0
 
+def verify_groups(ee,member):
+    """Match both compiled invitation paths against the installed return value."""
+    import re
+    marker=string(ee,NO_CHARACTER)+b'\0'
+    for bank,extra in ((10178,{91}),(10180,{117,135})):
+        data=member(bank)
+        found=[]
+        for hit in re.finditer(rb'place\x00.{0,9}?chara\x00',data,re.S):
+            pos=hit.start()
+            command=re.findall(rb'CS_(\d{3})_001\x00',data[:pos])[-1]
+            assert marker in data[hit.end():pos+60],(bank,command)
+            found.append(int(command))
+        assert sorted(found)==sorted({22,23,32,44,138,141}|extra),(bank,found)
+
 def audit(rows,values,metrics):
     from build import SRC,TR,load,measured
     src=(SRC/'SCPS_151.04').read_bytes()
     out=bytearray(src)
-    assert values.keys()=={f'ee:{p:06x}' for p in (*FIELDS,ROOM,0x289a90,0x289aa8)}
+    assert values.keys()=={f'ee:{p:06x}' for p in (*FIELDS,ROOM,NO_CHARACTER,0x289a90,0x289aa8)}
     for k,t in values.items():
         p=rows[k]['offset']
         assert string(src,p)==rows[k]['jp'].encode('cp932')
